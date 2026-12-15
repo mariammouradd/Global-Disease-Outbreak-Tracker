@@ -1,0 +1,129 @@
+2026-12-15 19:16:40,170 - INFO - ===================================
+2026-12-15 19:16:40,170 - INFO - GLOBAL DISEASE TRACKER PIPELINE
+2026-12-15 19:16:40,170 - INFO - ===================================
+2026-12-15 19:16:40,174 - INFO - STEP 1: Collecting API data.
+2026-12-15 19:16:40,187 - INFO - Starting API collection.
+2026-12-15 19:16:40,188 - INFO - Downloading WHO GHO indicator catalogue...
+2026-12-15 19:16:46,766 - INFO - Saved JSON: C:\Users\DELL\OneDrive\Desktop\Global Disease Outbreak Tracker\data\raw\gho\who_gho_indicator_catalogue.json
+2026-12-15 19:16:46,799 - INFO - Saved 3099 WHO indicators.
+2026-12-15 19:16:46,800 - WARNING - No GHO indicator codes configured. Only the indicator catalogue will be downloaded.
+2026-12-15 19:16:46,800 - INFO - Downloading World Bank country information...
+2026-12-15 19:16:55,020 - INFO - Saved JSON: C:\Users\DELL\OneDrive\Desktop\Global Disease Outbreak Tracker\data\raw\world_bank\world_bank_countries.json
+2026-12-15 19:16:55,052 - INFO - Saved 217 World Bank country records.
+2026-12-15 19:16:55,052 - INFO - API collection completed.
+2026-12-15 19:16:55,058 - INFO - STEP 2: Scraping WHO reports.
+2026-12-15 19:16:55,072 - INFO - Starting WHO report scraping.
+2026-12-15 19:16:55,072 - INFO - Requesting WHO Disease Outbreak News listing.
+2026-12-15 19:16:56,207 - INFO - Saved JSON: C:\Users\DELL\OneDrive\Desktop\Global Disease Outbreak Tracker\data\raw\who\who_don_listing.json
+2026-12-15 19:16:56,212 - INFO - WHO API returned 50 report records.
+2026-12-15 19:16:56,212 - INFO - Starting to process 50 reports.
+2026-12-15 19:16:56,212 - INFO - Downloading report 1: https://www.who.int/emergencies/disease-outbreak-news/item/2006_03_20-en
+2026-12-15 19:16:56,694 - INFO - Successfully processed report 1 of 50.
+2026-12-15 19:16:58,201 - INFO - Downloading report 2: https://www.who.int/emergencies/disease-outbreak-news/item/2009_02_09-en
+2026-12-15 19:16:58,483 - INFO - Successfully processed report 2 of 50.
+2026-12-15 19:16:59,986 - INFO - Downloading report 3: https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON163
+2026-12-15 19:17:00,339 - INFO - Successfully processed report 3 of 50.
+2026-12-15 19:17:01,852 - INFO - Downloading report 4: https://www.who.int/emergencies/disease-outbreak-news/item/2013_06_23-en
+2026-12-15 19:17:02,315 - INFO - Successfully processed report 4 of 50.
+2026-12-15 19:17:03,822 - INFO - Downloading report 5: https://www.who.int/emergencies/disease-outbreak-news/item/2007DON075
+2026-12-15 19:17:04,126 - INFO - Successfully processed report 5 of 50.
+2026-12-15 19:17:05,630 - INFO - Downloading report 6: https://www.who.int/emergencies/disease-outbreak-news/item/2012_08_10b-en
+2026-12-15 19:17:05,907 - INFO - Successfully processed report 6 of 50.
+2026-12-15 19:17:07,410 - INFO - Downloading report 7: https://www.who.int/emergencies/disease-outbreak-news/item/2005_12_30-en
+2026-12-15 19:17:07,816 - INFO - Successfully processed report 7 of 50.
+2026-12-15 19:17:09,323 - INFO - Downloading report 8: https://www.who.int/emergencies/disease-outbreak-news/item/2001_05_16-en
+2026-12-15 19:17:09,744 - INFO - Successfully processed report 8 of 50.
+2026-12-15 19:17:11,250 - INFO - Downloading report 9: https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628
+2026-12-15 19:17:11,507 - INFO - Successfully processed report 9 of 50.
+2026-12-15 19:17:13,015 - INFO - Downloading report 10: https://www.who.int/emergencies/disease-outbreak-news/item/2006_03_08-en
+2026-12-15 19:17:13,227 - INFO - Successfully processed report 10 of 50.
+2026-12-15 19:17:14,738 - INFO - Downloading report 11: https://www.who.int/emergencies/disease-outbreak-news/item/2003_05_24-en
+2026-12-15 19:17:15,150 - INFO - Successfully processed report 11 of 50.
+2026-12-15 19:17:16,665 - INFO - Downloading report 12: https://www.who.int/emergencies/disease-outbreak-news/item/2000_04_21b-en
+2026-12-15 19:17:17,003 - INFO - Successfully processed report 12 of 50.
+2026-12-15 19:17:18,513 - INFO - Downloading report 13: https://www.who.int/emergencies/disease-outbreak-news/item/2003_06_17A-en
+2026-12-15 19:17:18,812 - INFO - Successfully processed report 13 of 50.
+2026-12-15 19:17:20,318 - INFO - Downloading report 14: https://www.who.int/emergencies/disease-outbreak-news/item/2010_11_04a-en
+2026-12-15 19:17:20,677 - INFO - Successfully processed report 14 of 50.
+2026-12-15 19:17:22,186 - INFO - Downloading report 15: https://www.who.int/emergencies/disease-outbreak-news/item/21-july-2015-mers-korea-en
+2026-12-15 19:17:22,863 - INFO - Successfully processed report 15 of 50.
+2026-12-15 19:17:24,364 - INFO - Downloading report 16: https://www.who.int/emergencies/disease-outbreak-news/item/2001_02_20-en
+2026-12-15 19:17:24,783 - INFO - Successfully processed report 16 of 50.
+2026-12-15 19:17:26,295 - INFO - Downloading report 17: https://www.who.int/emergencies/disease-outbreak-news/item/08-january-2019-poliovirus-drc-en
+2026-12-15 19:17:26,557 - INFO - Successfully processed report 17 of 50.
+2026-12-15 19:17:28,062 - INFO - Downloading report 18: https://www.who.int/emergencies/disease-outbreak-news/item/2007_02_15-en
+2026-12-15 19:17:28,352 - INFO - Successfully processed report 18 of 50.
+2026-12-15 19:17:29,862 - INFO - Downloading report 19: https://www.who.int/emergencies/disease-outbreak-news/item/2005DON106
+2026-12-15 19:17:30,183 - INFO - Successfully processed report 19 of 50.
+2026-12-15 19:17:31,685 - INFO - Downloading report 20: https://www.who.int/emergencies/disease-outbreak-news/item/2013_11_26polio-en
+2026-12-15 19:17:31,958 - INFO - Successfully processed report 20 of 50.
+2026-12-15 19:17:33,465 - INFO - Downloading report 21: https://www.who.int/emergencies/disease-outbreak-news/item/2010_05_06-en
+2026-12-15 19:17:33,798 - INFO - Successfully processed report 21 of 50.
+2026-12-15 19:17:35,302 - INFO - Downloading report 22: https://www.who.int/emergencies/disease-outbreak-news/item/2012_10_04-en
+2026-12-15 19:17:35,713 - INFO - Successfully processed report 22 of 50.
+2026-12-15 19:17:37,215 - INFO - Downloading report 23: https://www.who.int/emergencies/disease-outbreak-news/item/19-december-2017-mers-saudi-arabia-en
+2026-12-15 19:17:37,605 - INFO - Successfully processed report 23 of 50.
+2026-12-15 19:17:39,118 - INFO - Downloading report 24: https://www.who.int/emergencies/disease-outbreak-news/item/2013_12_17influenza-en
+2026-12-15 19:17:39,422 - INFO - Successfully processed report 24 of 50.
+2026-12-15 19:17:40,927 - INFO - Downloading report 25: https://www.who.int/emergencies/disease-outbreak-news/item/1997_01_09b-en
+2026-12-15 19:17:41,232 - INFO - Successfully processed report 25 of 50.
+2026-12-15 19:17:42,741 - INFO - Downloading report 26: https://www.who.int/emergencies/disease-outbreak-news/item/03-october-2018-mers-saudi-arabia-en
+2026-12-15 19:17:43,025 - INFO - Successfully processed report 26 of 50.
+2026-12-15 19:17:44,539 - INFO - Downloading report 27: https://www.who.int/emergencies/disease-outbreak-news/item/2022-DON422
+2026-12-15 19:17:44,783 - INFO - Successfully processed report 27 of 50.
+2026-12-15 19:17:46,296 - INFO - Downloading report 28: https://www.who.int/emergencies/disease-outbreak-news/item/2009_06_29-en
+2026-12-15 19:17:46,717 - INFO - Successfully processed report 28 of 50.
+2026-12-15 19:17:48,230 - INFO - Downloading report 29: https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON456
+2026-12-15 19:17:48,530 - INFO - Successfully processed report 29 of 50.
+2026-12-15 19:17:50,041 - INFO - Downloading report 30: https://www.who.int/emergencies/disease-outbreak-news/item/2014_05_15_mers-en
+2026-12-15 19:17:50,339 - INFO - Successfully processed report 30 of 50.
+2026-12-15 19:17:51,852 - INFO - Downloading report 31: https://www.who.int/emergencies/disease-outbreak-news/item/2007_07_30-en
+2026-12-15 19:17:52,336 - INFO - Successfully processed report 31 of 50.
+2026-12-15 19:17:53,846 - INFO - Downloading report 32: https://www.who.int/emergencies/disease-outbreak-news/item/1999_06_25-en
+2026-12-15 19:17:54,083 - INFO - Successfully processed report 32 of 50.
+2026-12-15 19:17:55,585 - INFO - Downloading report 33: https://www.who.int/emergencies/disease-outbreak-news/item/21-april-2016-zika-peru-en
+2026-12-15 19:17:55,943 - INFO - Successfully processed report 33 of 50.
+2026-12-15 19:17:57,444 - INFO - Downloading report 34: https://www.who.int/emergencies/disease-outbreak-news/item/17-september-2014-enterovirus-en
+2026-12-15 19:17:57,746 - INFO - Successfully processed report 34 of 50.
+2026-12-15 19:17:59,260 - INFO - Downloading report 35: https://www.who.int/emergencies/disease-outbreak-news/item/2014_08_06_ebola-en
+2026-12-15 19:17:59,560 - INFO - Successfully processed report 35 of 50.
+2026-12-15 19:18:01,071 - INFO - Downloading report 36: https://www.who.int/emergencies/disease-outbreak-news/item/2002_09_13a-en
+2026-12-15 19:18:01,504 - INFO - Successfully processed report 36 of 50.
+2026-12-15 19:18:03,005 - INFO - Downloading report 37: https://www.who.int/emergencies/disease-outbreak-news/item/1999_07_27-en
+2026-12-15 19:18:03,292 - INFO - Successfully processed report 37 of 50.
+2026-12-15 19:18:04,797 - INFO - Downloading report 38: https://www.who.int/emergencies/disease-outbreak-news/item/2007_05_24-en
+2026-12-15 19:18:05,108 - INFO - Successfully processed report 38 of 50.
+2026-12-15 19:18:06,613 - INFO - Downloading report 39: https://www.who.int/emergencies/disease-outbreak-news/item/2013_06_03-en
+2026-12-15 19:18:06,891 - INFO - Successfully processed report 39 of 50.
+2026-12-15 19:18:08,393 - INFO - Downloading report 40: https://www.who.int/emergencies/disease-outbreak-news/item/2004_04_29-en
+2026-12-15 19:18:08,738 - INFO - Successfully processed report 40 of 50.
+2026-12-15 19:18:10,249 - INFO - Downloading report 41: https://www.who.int/emergencies/disease-outbreak-news/item/2014_03_07-en
+2026-12-15 19:18:10,512 - INFO - Successfully processed report 41 of 50.
+2026-12-15 19:18:12,026 - INFO - Downloading report 42: https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON501
+2026-12-15 19:18:12,340 - INFO - Successfully processed report 42 of 50.
+2026-12-15 19:18:13,841 - INFO - Downloading report 43: https://www.who.int/emergencies/disease-outbreak-news/item/2004_02_03-en
+2026-12-15 19:18:14,141 - INFO - Successfully processed report 43 of 50.
+2026-12-15 19:18:15,657 - INFO - Downloading report 44: https://www.who.int/emergencies/disease-outbreak-news/item/2003_04_23-en
+2026-12-15 19:18:15,983 - INFO - Successfully processed report 44 of 50.
+2026-12-15 19:18:17,497 - INFO - Downloading report 45: https://www.who.int/emergencies/disease-outbreak-news/item/2004_04_28-en
+2026-12-15 19:18:17,803 - INFO - Successfully processed report 45 of 50.
+2026-12-15 19:18:19,307 - INFO - Downloading report 46: https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON555
+2026-12-15 19:18:19,763 - INFO - Successfully processed report 46 of 50.
+2026-12-15 19:18:21,279 - INFO - Downloading report 47: https://www.who.int/emergencies/disease-outbreak-news/item/2005DON123
+2026-12-15 19:18:21,588 - INFO - Successfully processed report 47 of 50.
+2026-12-15 19:18:23,090 - INFO - Downloading report 48: https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON446
+2026-12-15 19:18:23,435 - INFO - Successfully processed report 48 of 50.
+2026-12-15 19:18:24,943 - INFO - Downloading report 49: https://www.who.int/emergencies/disease-outbreak-news/item/2012_10_26-en
+2026-12-15 19:18:25,199 - INFO - Successfully processed report 49 of 50.
+2026-12-15 19:18:26,714 - INFO - Downloading report 50: https://www.who.int/emergencies/disease-outbreak-news/item/1998_02_10b-en
+2026-12-15 19:18:26,993 - INFO - Successfully processed report 50 of 50.
+2026-12-15 19:18:27,006 - INFO - Saved 50 WHO reports to C:\Users\DELL\OneDrive\Desktop\Global Disease Outbreak Tracker\data\interim\who_don_records.csv.
+2026-12-15 19:18:27,007 - INFO - ----------------------------------
+2026-12-15 19:18:27,007 - INFO - WHO SCRAPING SUMMARY
+2026-12-15 19:18:27,007 - INFO - Total reports found: 50
+2026-12-15 19:18:27,007 - INFO - Successfully processed: 50
+2026-12-15 19:18:27,008 - INFO - Failed or skipped: 0
+2026-12-15 19:18:27,009 - INFO - ----------------------------------
+2026-12-15 19:18:27,010 - INFO - STEP 3: Profiling collected datasets.
+2026-12-15 19:18:27,101 - INFO - Data quality report saved to C:\Users\DELL\OneDrive\Desktop\Global Disease Outbreak Tracker\reports\data_quality_report.md.
+2026-12-15 19:18:27,101 - INFO - Pipeline completed successfully.
