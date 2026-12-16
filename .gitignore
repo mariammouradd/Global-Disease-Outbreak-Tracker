@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Generated files
+*.log
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+desktop.ini
+logs/
+.ipynb_checkpoints/

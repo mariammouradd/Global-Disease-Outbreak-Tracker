@@ -1,0 +1,21 @@
+project:
+  name: "Global Disease Outbreak Tracker"
+  timezone: "UTC"
+
+sources:
+  who_don:
+    listing_url: "https://www.who.int/emergencies/disease-outbreak-news"
+    max_reports: 100
+    request_delay_seconds: 1.5
+
+  gho:
+    base_url: "https://ghoapi.azureedge.net/api"
+    # Add confirmed indicator codes after checking the project requirements.
+    indicator_codes: []
+
+  world_bank:
+    base_url: "https://api.worldbank.org/v2"
+
+collection:
+  timeout_seconds: 30
+  user_agent: "GlobalDiseaseOutbreakTracker/1.0 (student data-wrangling project)"
