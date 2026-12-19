@@ -1,0 +1,3 @@
+retrieved_at_utc,source,url,filename,description,format,source_row,repeat_retrieval,is_latest_retrieval
+2026-12-15T15:59:27.795333Z,GHO,https://ghoapi.azureedge.net/api/Indicator,who_gho_indicator_catalogue.json,WHO GHO indicator catalogue,JSON,2,True,False
+2026-12-15T17:16:46.766542Z,GHO,https://ghoapi.azureedge.net/api/Indicator,who_gho_indicator_catalogue.json,WHO GHO indicator catalogue,JSON,3,True,True
