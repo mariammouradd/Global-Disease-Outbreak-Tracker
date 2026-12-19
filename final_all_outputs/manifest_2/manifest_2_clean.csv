@@ -1,0 +1,258 @@
+retrieved_at_utc,source,url,filename,description,format,is_latest_retrieval,scan_countries,scan_country_iso3,scan_fuzzy_countries,scan_diseases,dq_flags,source_row
+2026-12-15T16:00:49.313090Z,WHO,https://www.who.int/api/news/diseaseoutbreaknews,who_don_listing.json,WHO Disease Outbreak News listing,JSON,false,,,,,repeat_retrieval,2
+2026-12-15T16:30:04.962940Z,WHO,https://www.who.int/api/news/diseaseoutbreaknews,who_don_listing.json,WHO Disease Outbreak News listing,JSON,false,,,,,repeat_retrieval,3
+2026-12-15T16:30:05.844473Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2006_03_20-en,who_report_0001.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,4
+2026-12-15T16:30:08.941334Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2009_02_09-en,who_report_0002.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,5
+2026-12-15T16:30:10.735591Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON163,who_report_0003.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,6
+2026-12-15T16:30:13.774455Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_06_23-en,who_report_0004.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,7
+2026-12-15T16:30:16.025380Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007DON075,who_report_0005.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,8
+2026-12-15T16:30:17.875679Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_08_10b-en,who_report_0006.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,9
+2026-12-15T16:30:20.258996Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005_12_30-en,who_report_0007.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,10
+2026-12-15T16:30:22.515092Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2001_05_16-en,who_report_0008.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,11
+2026-12-15T16:30:24.267535Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628,who_report_0009.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,12
+2026-12-15T16:30:26.432750Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2006_03_08-en,who_report_0010.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,13
+2026-12-15T16:30:28.598771Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_05_24-en,who_report_0011.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,14
+2026-12-15T16:30:30.998547Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2000_04_21b-en,who_report_0012.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,15
+2026-12-15T16:30:33.752657Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_06_17A-en,who_report_0013.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,16
+2026-12-15T16:30:36.020553Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2010_11_04a-en,who_report_0014.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,17
+2026-12-15T16:30:38.199368Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/21-july-2015-mers-korea-en,who_report_0015.html,Original WHO report HTML,HTML,false,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,18
+2026-12-15T16:30:40.351662Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2001_02_20-en,who_report_0016.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,19
+2026-12-15T16:30:42.457927Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/08-january-2019-poliovirus-drc-en,who_report_0017.html,Original WHO report HTML,HTML,false,,,,Poliomyelitis,repeat_retrieval,20
+2026-12-15T16:30:44.794233Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_02_15-en,who_report_0018.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,21
+2026-12-15T16:30:46.624645Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005DON106,who_report_0019.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,22
+2026-12-15T16:30:48.488108Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_11_26polio-en,who_report_0020.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,23
+2026-12-15T16:30:50.799889Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2010_05_06-en,who_report_0021.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,24
+2026-12-15T16:30:53.172432Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_10_04-en,who_report_0022.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,25
+2026-12-15T16:30:55.721181Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/19-december-2017-mers-saudi-arabia-en,who_report_0023.html,Original WHO report HTML,HTML,false,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,26
+2026-12-15T16:30:57.983766Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_12_17influenza-en,who_report_0024.html,Original WHO report HTML,HTML,false,,,,Influenza (subtype not specified),repeat_retrieval,27
+2026-12-15T16:31:00.826278Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1997_01_09b-en,who_report_0025.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,28
+2026-12-15T16:31:03.320073Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/03-october-2018-mers-saudi-arabia-en,who_report_0026.html,Original WHO report HTML,HTML,false,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,29
+2026-12-15T16:31:05.127085Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2022-DON422,who_report_0027.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,30
+2026-12-15T16:31:07.314469Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2009_06_29-en,who_report_0028.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,31
+2026-12-15T16:31:09.377173Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON456,who_report_0029.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,32
+2026-12-15T16:31:11.527564Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_05_15_mers-en,who_report_0030.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,33
+2026-12-15T16:31:14.235253Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_07_30-en,who_report_0031.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,34
+2026-12-15T16:31:16.492246Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1999_06_25-en,who_report_0032.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,35
+2026-12-15T16:31:18.970273Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/21-april-2016-zika-peru-en,who_report_0033.html,Original WHO report HTML,HTML,false,,,,Zika virus disease,repeat_retrieval,36
+2026-12-15T16:31:21.182061Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/17-september-2014-enterovirus-en,who_report_0034.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,37
+2026-12-15T16:31:23.197785Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_08_06_ebola-en,who_report_0035.html,Original WHO report HTML,HTML,false,,,,Ebola virus disease,repeat_retrieval,38
+2026-12-15T16:31:25.405525Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2002_09_13a-en,who_report_0036.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,39
+2026-12-15T16:31:27.694357Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1999_07_27-en,who_report_0037.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,40
+2026-12-15T16:31:30.131639Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_05_24-en,who_report_0038.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,41
+2026-12-15T16:31:32.495750Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_06_03-en,who_report_0039.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,42
+2026-12-15T16:31:34.781225Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_04_29-en,who_report_0040.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,43
+2026-12-15T16:31:37.491017Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_03_07-en,who_report_0041.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,44
+2026-12-15T16:31:39.744103Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON501,who_report_0042.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,45
+2026-12-15T16:31:42.333436Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_02_03-en,who_report_0043.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,46
+2026-12-15T16:31:44.183155Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_04_23-en,who_report_0044.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,47
+2026-12-15T16:31:46.468343Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_04_28-en,who_report_0045.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,48
+2026-12-15T16:31:48.988735Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON555,who_report_0046.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,49
+2026-12-15T16:31:51.293893Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005DON123,who_report_0047.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,50
+2026-12-15T16:31:53.741931Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON446,who_report_0048.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,51
+2026-12-15T16:31:55.698310Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_10_26-en,who_report_0049.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,52
+2026-12-15T16:31:58.100571Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1998_02_10b-en,who_report_0050.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,53
+2026-12-15T16:33:51.790785Z,WHO,https://www.who.int/api/news/diseaseoutbreaknews,who_don_listing.json,WHO Disease Outbreak News listing,JSON,false,,,,,repeat_retrieval,54
+2026-12-15T16:36:32.717557Z,WHO,https://www.who.int/api/news/diseaseoutbreaknews,who_don_listing.json,WHO Disease Outbreak News listing,JSON,false,,,,,repeat_retrieval,55
+2026-12-15T16:36:32.809601Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2006_03_20-en,who_report_0001.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,56
+2026-12-15T16:36:35.178752Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2009_02_09-en,who_report_0002.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,57
+2026-12-15T16:36:37.128774Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON163,who_report_0003.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,58
+2026-12-15T16:36:39.005315Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_06_23-en,who_report_0004.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,59
+2026-12-15T16:36:40.761789Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007DON075,who_report_0005.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,60
+2026-12-15T16:36:42.522743Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_08_10b-en,who_report_0006.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,61
+2026-12-15T16:36:44.396534Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005_12_30-en,who_report_0007.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,62
+2026-12-15T16:36:46.161803Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2001_05_16-en,who_report_0008.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,63
+2026-12-15T16:36:48.058141Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628,who_report_0009.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,64
+2026-12-15T16:36:49.774450Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2006_03_08-en,who_report_0010.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,65
+2026-12-15T16:36:51.664496Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_05_24-en,who_report_0011.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,66
+2026-12-15T16:36:53.451494Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2000_04_21b-en,who_report_0012.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,67
+2026-12-15T16:36:55.216666Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_06_17A-en,who_report_0013.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,68
+2026-12-15T16:36:57.053180Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2010_11_04a-en,who_report_0014.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,69
+2026-12-15T16:36:58.961498Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/21-july-2015-mers-korea-en,who_report_0015.html,Original WHO report HTML,HTML,false,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,70
+2026-12-15T16:37:00.770022Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2001_02_20-en,who_report_0016.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,71
+2026-12-15T16:37:02.520625Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/08-january-2019-poliovirus-drc-en,who_report_0017.html,Original WHO report HTML,HTML,false,,,,Poliomyelitis,repeat_retrieval,72
+2026-12-15T16:37:04.327719Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_02_15-en,who_report_0018.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,73
+2026-12-15T16:37:06.120073Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005DON106,who_report_0019.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,74
+2026-12-15T16:37:07.992566Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_11_26polio-en,who_report_0020.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,75
+2026-12-15T16:37:09.907538Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2010_05_06-en,who_report_0021.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,76
+2026-12-15T16:37:11.647201Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_10_04-en,who_report_0022.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,77
+2026-12-15T16:37:13.570430Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/19-december-2017-mers-saudi-arabia-en,who_report_0023.html,Original WHO report HTML,HTML,false,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,78
+2026-12-15T16:37:15.689391Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_12_17influenza-en,who_report_0024.html,Original WHO report HTML,HTML,false,,,,Influenza (subtype not specified),repeat_retrieval,79
+2026-12-15T16:37:17.543000Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1997_01_09b-en,who_report_0025.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,80
+2026-12-15T16:37:19.463607Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/03-october-2018-mers-saudi-arabia-en,who_report_0026.html,Original WHO report HTML,HTML,false,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,81
+2026-12-15T16:37:21.255660Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2022-DON422,who_report_0027.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,82
+2026-12-15T16:37:23.067905Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2009_06_29-en,who_report_0028.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,83
+2026-12-15T16:37:24.982296Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON456,who_report_0029.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,84
+2026-12-15T16:37:26.910636Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_05_15_mers-en,who_report_0030.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,85
+2026-12-15T16:37:28.707166Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_07_30-en,who_report_0031.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,86
+2026-12-15T16:37:30.562638Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1999_06_25-en,who_report_0032.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,87
+2026-12-15T16:37:32.449971Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/21-april-2016-zika-peru-en,who_report_0033.html,Original WHO report HTML,HTML,false,,,,Zika virus disease,repeat_retrieval,88
+2026-12-15T16:37:34.333344Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/17-september-2014-enterovirus-en,who_report_0034.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,89
+2026-12-15T16:37:36.355669Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_08_06_ebola-en,who_report_0035.html,Original WHO report HTML,HTML,false,,,,Ebola virus disease,repeat_retrieval,90
+2026-12-15T16:37:38.469041Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2002_09_13a-en,who_report_0036.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,91
+2026-12-15T16:37:40.394068Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1999_07_27-en,who_report_0037.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,92
+2026-12-15T16:37:42.286286Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_05_24-en,who_report_0038.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,93
+2026-12-15T16:37:44.345897Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_06_03-en,who_report_0039.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,94
+2026-12-15T16:37:46.076867Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_04_29-en,who_report_0040.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,95
+2026-12-15T16:37:47.937337Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_03_07-en,who_report_0041.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,96
+2026-12-15T16:37:49.765833Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON501,who_report_0042.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,97
+2026-12-15T16:37:51.716593Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_02_03-en,who_report_0043.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,98
+2026-12-15T16:37:53.518451Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_04_23-en,who_report_0044.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,99
+2026-12-15T16:37:55.312356Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_04_28-en,who_report_0045.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,100
+2026-12-15T16:37:57.103937Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON555,who_report_0046.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,101
+2026-12-15T16:37:58.992303Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005DON123,who_report_0047.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,102
+2026-12-15T16:38:00.925044Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON446,who_report_0048.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,103
+2026-12-15T16:38:02.766791Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_10_26-en,who_report_0049.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,104
+2026-12-15T16:38:04.693059Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1998_02_10b-en,who_report_0050.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,105
+2026-12-15T16:41:40.355163Z,WHO,https://www.who.int/api/news/diseaseoutbreaknews,who_don_listing.json,WHO Disease Outbreak News listing,JSON,false,,,,,repeat_retrieval,106
+2026-12-15T16:41:40.660449Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2006_03_20-en,who_report_0001.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,107
+2026-12-15T16:41:42.821784Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2009_02_09-en,who_report_0002.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,108
+2026-12-15T16:41:44.735434Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON163,who_report_0003.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,109
+2026-12-15T16:41:46.554106Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_06_23-en,who_report_0004.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,110
+2026-12-15T16:41:48.306288Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007DON075,who_report_0005.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,111
+2026-12-15T16:41:50.060675Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_08_10b-en,who_report_0006.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,112
+2026-12-15T16:41:51.887652Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005_12_30-en,who_report_0007.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,113
+2026-12-15T16:41:53.827253Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2001_05_16-en,who_report_0008.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,114
+2026-12-15T16:41:55.782421Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628,who_report_0009.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,115
+2026-12-15T16:41:57.559530Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2006_03_08-en,who_report_0010.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,116
+2026-12-15T16:41:59.443925Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_05_24-en,who_report_0011.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,117
+2026-12-15T16:42:01.245727Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2000_04_21b-en,who_report_0012.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,118
+2026-12-15T16:42:03.026165Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_06_17A-en,who_report_0013.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,119
+2026-12-15T16:42:04.907502Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2010_11_04a-en,who_report_0014.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,120
+2026-12-15T16:42:06.799975Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/21-july-2015-mers-korea-en,who_report_0015.html,Original WHO report HTML,HTML,false,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,121
+2026-12-15T16:42:08.606072Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2001_02_20-en,who_report_0016.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,122
+2026-12-15T16:42:10.390045Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/08-january-2019-poliovirus-drc-en,who_report_0017.html,Original WHO report HTML,HTML,false,,,,Poliomyelitis,repeat_retrieval,123
+2026-12-15T16:42:12.315672Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_02_15-en,who_report_0018.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,124
+2026-12-15T16:42:14.095389Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005DON106,who_report_0019.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,125
+2026-12-15T16:42:15.907122Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_11_26polio-en,who_report_0020.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,126
+2026-12-15T16:42:17.741185Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2010_05_06-en,who_report_0021.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,127
+2026-12-15T16:42:19.540090Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_10_04-en,who_report_0022.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,128
+2026-12-15T16:42:21.331591Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/19-december-2017-mers-saudi-arabia-en,who_report_0023.html,Original WHO report HTML,HTML,false,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,129
+2026-12-15T16:42:23.334835Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_12_17influenza-en,who_report_0024.html,Original WHO report HTML,HTML,false,,,,Influenza (subtype not specified),repeat_retrieval,130
+2026-12-15T16:42:25.168124Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1997_01_09b-en,who_report_0025.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,131
+2026-12-15T16:42:27.100593Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/03-october-2018-mers-saudi-arabia-en,who_report_0026.html,Original WHO report HTML,HTML,false,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,132
+2026-12-15T16:42:29.042432Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2022-DON422,who_report_0027.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,133
+2026-12-15T16:42:31.112189Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2009_06_29-en,who_report_0028.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,134
+2026-12-15T16:42:32.985251Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON456,who_report_0029.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,135
+2026-12-15T16:42:34.809000Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_05_15_mers-en,who_report_0030.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,136
+2026-12-15T16:42:36.630740Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_07_30-en,who_report_0031.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,137
+2026-12-15T16:42:38.573753Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1999_06_25-en,who_report_0032.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,138
+2026-12-15T16:42:40.420697Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/21-april-2016-zika-peru-en,who_report_0033.html,Original WHO report HTML,HTML,false,,,,Zika virus disease,repeat_retrieval,139
+2026-12-15T16:42:42.220247Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/17-september-2014-enterovirus-en,who_report_0034.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,140
+2026-12-15T16:42:44.039875Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_08_06_ebola-en,who_report_0035.html,Original WHO report HTML,HTML,false,,,,Ebola virus disease,repeat_retrieval,141
+2026-12-15T16:42:45.934265Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2002_09_13a-en,who_report_0036.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,142
+2026-12-15T16:42:47.746851Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1999_07_27-en,who_report_0037.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,143
+2026-12-15T16:42:49.593129Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_05_24-en,who_report_0038.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,144
+2026-12-15T16:42:51.356858Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_06_03-en,who_report_0039.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,145
+2026-12-15T16:42:53.352903Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_04_29-en,who_report_0040.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,146
+2026-12-15T16:42:55.246189Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_03_07-en,who_report_0041.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,147
+2026-12-15T16:42:57.220162Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON501,who_report_0042.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,148
+2026-12-15T16:42:59.010576Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_02_03-en,who_report_0043.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,149
+2026-12-15T16:43:00.831666Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_04_23-en,who_report_0044.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,150
+2026-12-15T16:43:02.635103Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_04_28-en,who_report_0045.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,151
+2026-12-15T16:43:04.454427Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON555,who_report_0046.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,152
+2026-12-15T16:43:06.422031Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005DON123,who_report_0047.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,153
+2026-12-15T16:43:08.216665Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON446,who_report_0048.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,154
+2026-12-15T16:43:09.999132Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_10_26-en,who_report_0049.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,155
+2026-12-15T16:43:11.842392Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1998_02_10b-en,who_report_0050.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,156
+2026-12-15T16:52:26.550048Z,WHO,https://www.who.int/api/news/diseaseoutbreaknews,who_don_listing.json,WHO Disease Outbreak News listing,JSON,false,,,,,repeat_retrieval,157
+2026-12-15T16:52:26.725388Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2006_03_20-en,who_report_0001.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,158
+2026-12-15T16:52:28.944047Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2009_02_09-en,who_report_0002.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,159
+2026-12-15T16:52:30.738524Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON163,who_report_0003.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,160
+2026-12-15T16:52:32.738713Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_06_23-en,who_report_0004.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,161
+2026-12-15T16:52:34.554212Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007DON075,who_report_0005.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,162
+2026-12-15T16:52:36.346810Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_08_10b-en,who_report_0006.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,163
+2026-12-15T16:52:38.203023Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005_12_30-en,who_report_0007.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,164
+2026-12-15T16:52:40.077532Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2001_05_16-en,who_report_0008.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,165
+2026-12-15T16:52:41.902321Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628,who_report_0009.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,166
+2026-12-15T16:52:43.711409Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2006_03_08-en,who_report_0010.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,167
+2026-12-15T16:52:45.673381Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_05_24-en,who_report_0011.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,168
+2026-12-15T16:52:47.576985Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2000_04_21b-en,who_report_0012.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,169
+2026-12-15T16:52:49.318193Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_06_17A-en,who_report_0013.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,170
+2026-12-15T16:52:51.109698Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2010_11_04a-en,who_report_0014.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,171
+2026-12-15T16:52:52.951447Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/21-july-2015-mers-korea-en,who_report_0015.html,Original WHO report HTML,HTML,false,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,172
+2026-12-15T16:52:54.741915Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2001_02_20-en,who_report_0016.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,173
+2026-12-15T16:52:56.546928Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/08-january-2019-poliovirus-drc-en,who_report_0017.html,Original WHO report HTML,HTML,false,,,,Poliomyelitis,repeat_retrieval,174
+2026-12-15T16:52:58.437558Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_02_15-en,who_report_0018.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,175
+2026-12-15T16:53:00.358860Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005DON106,who_report_0019.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,176
+2026-12-15T16:53:02.168354Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_11_26polio-en,who_report_0020.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,177
+2026-12-15T16:53:03.929495Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2010_05_06-en,who_report_0021.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,178
+2026-12-15T16:53:05.700889Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_10_04-en,who_report_0022.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,179
+2026-12-15T16:53:07.502886Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/19-december-2017-mers-saudi-arabia-en,who_report_0023.html,Original WHO report HTML,HTML,false,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,180
+2026-12-15T16:53:09.451186Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_12_17influenza-en,who_report_0024.html,Original WHO report HTML,HTML,false,,,,Influenza (subtype not specified),repeat_retrieval,181
+2026-12-15T16:53:11.215349Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1997_01_09b-en,who_report_0025.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,182
+2026-12-15T16:53:13.179877Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/03-october-2018-mers-saudi-arabia-en,who_report_0026.html,Original WHO report HTML,HTML,false,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,183
+2026-12-15T16:53:14.975585Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2022-DON422,who_report_0027.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,184
+2026-12-15T16:53:16.763882Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2009_06_29-en,who_report_0028.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,185
+2026-12-15T16:53:18.588876Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON456,who_report_0029.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,186
+2026-12-15T16:53:20.320742Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_05_15_mers-en,who_report_0030.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,187
+2026-12-15T16:53:22.231462Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_07_30-en,who_report_0031.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,188
+2026-12-15T16:53:24.074591Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1999_06_25-en,who_report_0032.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,189
+2026-12-15T16:53:25.996215Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/21-april-2016-zika-peru-en,who_report_0033.html,Original WHO report HTML,HTML,false,,,,Zika virus disease,repeat_retrieval,190
+2026-12-15T16:53:27.789298Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/17-september-2014-enterovirus-en,who_report_0034.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,191
+2026-12-15T16:53:29.670777Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_08_06_ebola-en,who_report_0035.html,Original WHO report HTML,HTML,false,,,,Ebola virus disease,repeat_retrieval,192
+2026-12-15T16:53:31.485808Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2002_09_13a-en,who_report_0036.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,193
+2026-12-15T16:53:33.312228Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1999_07_27-en,who_report_0037.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,194
+2026-12-15T16:53:35.056851Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_05_24-en,who_report_0038.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,195
+2026-12-15T16:53:36.949149Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_06_03-en,who_report_0039.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,196
+2026-12-15T16:53:38.745000Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_04_29-en,who_report_0040.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,197
+2026-12-15T16:53:40.617517Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_03_07-en,who_report_0041.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,198
+2026-12-15T16:53:42.372980Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON501,who_report_0042.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,199
+2026-12-15T16:53:44.190853Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_02_03-en,who_report_0043.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,200
+2026-12-15T16:53:46.169106Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_04_23-en,who_report_0044.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,201
+2026-12-15T16:53:48.158284Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_04_28-en,who_report_0045.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,202
+2026-12-15T16:53:50.048545Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON555,who_report_0046.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,203
+2026-12-15T16:53:51.898350Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005DON123,who_report_0047.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,204
+2026-12-15T16:53:53.715551Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON446,who_report_0048.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,205
+2026-12-15T16:53:55.486758Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_10_26-en,who_report_0049.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,206
+2026-12-15T16:53:57.446992Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1998_02_10b-en,who_report_0050.html,Original WHO report HTML,HTML,false,,,,,repeat_retrieval,207
+2026-12-15T17:16:56.212527Z,WHO,https://www.who.int/api/news/diseaseoutbreaknews,who_don_listing.json,WHO Disease Outbreak News listing,JSON,true,,,,,repeat_retrieval,208
+2026-12-15T17:16:56.317355Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2006_03_20-en,who_report_0001.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,209
+2026-12-15T17:16:58.309171Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2009_02_09-en,who_report_0002.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,210
+2026-12-15T17:17:00.084648Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON163,who_report_0003.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,211
+2026-12-15T17:17:02.138334Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_06_23-en,who_report_0004.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,212
+2026-12-15T17:17:03.910862Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007DON075,who_report_0005.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,213
+2026-12-15T17:17:05.720400Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_08_10b-en,who_report_0006.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,214
+2026-12-15T17:17:07.627664Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005_12_30-en,who_report_0007.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,215
+2026-12-15T17:17:09.526246Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2001_05_16-en,who_report_0008.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,216
+2026-12-15T17:17:11.358378Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628,who_report_0009.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,217
+2026-12-15T17:17:13.111983Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2006_03_08-en,who_report_0010.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,218
+2026-12-15T17:17:14.995622Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_05_24-en,who_report_0011.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,219
+2026-12-15T17:17:16.787709Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2000_04_21b-en,who_report_0012.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,220
+2026-12-15T17:17:18.598644Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_06_17A-en,who_report_0013.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,221
+2026-12-15T17:17:20.445886Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2010_11_04a-en,who_report_0014.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,222
+2026-12-15T17:17:22.647251Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/21-july-2015-mers-korea-en,who_report_0015.html,Original WHO report HTML,HTML,true,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,223
+2026-12-15T17:17:24.474525Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2001_02_20-en,who_report_0016.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,224
+2026-12-15T17:17:26.407815Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/08-january-2019-poliovirus-drc-en,who_report_0017.html,Original WHO report HTML,HTML,true,,,,Poliomyelitis,repeat_retrieval,225
+2026-12-15T17:17:28.165576Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_02_15-en,who_report_0018.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,226
+2026-12-15T17:17:29.964033Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005DON106,who_report_0019.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,227
+2026-12-15T17:17:31.782578Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_11_26polio-en,who_report_0020.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,228
+2026-12-15T17:17:33.585544Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2010_05_06-en,who_report_0021.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,229
+2026-12-15T17:17:35.571547Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_10_04-en,who_report_0022.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,230
+2026-12-15T17:17:37.326218Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/19-december-2017-mers-saudi-arabia-en,who_report_0023.html,Original WHO report HTML,HTML,true,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,231
+2026-12-15T17:17:39.249171Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_12_17influenza-en,who_report_0024.html,Original WHO report HTML,HTML,true,,,,Influenza (subtype not specified),repeat_retrieval,232
+2026-12-15T17:17:41.042904Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1997_01_09b-en,who_report_0025.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,233
+2026-12-15T17:17:42.826277Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/03-october-2018-mers-saudi-arabia-en,who_report_0026.html,Original WHO report HTML,HTML,true,,,,Middle East respiratory syndrome (MERS-CoV),repeat_retrieval,234
+2026-12-15T17:17:44.635820Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2022-DON422,who_report_0027.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,235
+2026-12-15T17:17:46.390233Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2009_06_29-en,who_report_0028.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,236
+2026-12-15T17:17:48.334719Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON456,who_report_0029.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,237
+2026-12-15T17:17:50.132149Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_05_15_mers-en,who_report_0030.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,238
+2026-12-15T17:17:52.107546Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_07_30-en,who_report_0031.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,239
+2026-12-15T17:17:53.950438Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1999_06_25-en,who_report_0032.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,240
+2026-12-15T17:17:55.673921Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/21-april-2016-zika-peru-en,who_report_0033.html,Original WHO report HTML,HTML,true,,,,Zika virus disease,repeat_retrieval,241
+2026-12-15T17:17:57.546992Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/17-september-2014-enterovirus-en,who_report_0034.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,242
+2026-12-15T17:17:59.356240Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_08_06_ebola-en,who_report_0035.html,Original WHO report HTML,HTML,true,,,,Ebola virus disease,repeat_retrieval,243
+2026-12-15T17:18:01.185774Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2002_09_13a-en,who_report_0036.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,244
+2026-12-15T17:18:03.105667Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1999_07_27-en,who_report_0037.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,245
+2026-12-15T17:18:04.885770Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2007_05_24-en,who_report_0038.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,246
+2026-12-15T17:18:06.708196Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2013_06_03-en,who_report_0039.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,247
+2026-12-15T17:18:08.491320Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_04_29-en,who_report_0040.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,248
+2026-12-15T17:18:10.334438Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2014_03_07-en,who_report_0041.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,249
+2026-12-15T17:18:12.133497Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON501,who_report_0042.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,250
+2026-12-15T17:18:13.933129Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_02_03-en,who_report_0043.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,251
+2026-12-15T17:18:15.766905Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2003_04_23-en,who_report_0044.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,252
+2026-12-15T17:18:17.602060Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2004_04_28-en,who_report_0045.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,253
+2026-12-15T17:18:19.446770Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON555,who_report_0046.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,254
+2026-12-15T17:18:21.390742Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2005DON123,who_report_0047.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,255
+2026-12-15T17:18:23.205455Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON446,who_report_0048.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,256
+2026-12-15T17:18:25.051711Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/2012_10_26-en,who_report_0049.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,257
+2026-12-15T17:18:26.812172Z,WHO,https://www.who.int/emergencies/disease-outbreak-news/item/1998_02_10b-en,who_report_0050.html,Original WHO report HTML,HTML,true,,,,,repeat_retrieval,258

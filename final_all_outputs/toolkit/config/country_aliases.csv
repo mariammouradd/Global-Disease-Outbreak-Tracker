@@ -1,0 +1,116 @@
+alias,iso3,note
+"Bahamas, The",BHS,World Bank style
+"Gambia, The",GMB,World Bank style
+"Congo, Dem. Rep.",COD,World Bank style
+"Democratic Republic of Congo",COD,WHO variant
+"Democratic Republic of the Congo",COD,WHO style
+"DR Congo",COD,short form
+DRC,COD,abbreviation
+"D.R. Congo",COD,short form
+"Congo, Rep.",COG,World Bank style
+"Republic of Congo",COG,WHO variant
+"Republic of the Congo",COG,official
+"Congo-Brazzaville",COG,informal
+"Congo-Kinshasa",COD,informal
+Congo,AMBIGUOUS,bare 'Congo' could be COG or COD - must be resolved by a manual exception
+Korea,AMBIGUOUS,bare 'Korea' could be KOR or PRK
+"Egypt, Arab Rep.",EGY,World Bank style
+"Iran, Islamic Rep.",IRN,World Bank style
+"Iran (Islamic Republic of)",IRN,WHO style
+"Korea, Rep.",KOR,World Bank style
+"Republic of Korea",KOR,WHO style
+"Korea, Republic of",KOR,ISO style
+"South Korea",KOR,common
+"Korea, Dem. People's Rep.",PRK,World Bank style
+"Democratic People's Republic of Korea",PRK,WHO style
+"North Korea",PRK,common
+"Kyrgyz Republic",KGZ,World Bank style
+Kyrgyzstan,KGZ,common
+"Lao PDR",LAO,World Bank style
+"Lao People's Democratic Republic",LAO,WHO style
+Laos,LAO,common
+"Hong Kong SAR, China",HKG,World Bank style
+"Hong Kong SAR",HKG,common
+"China, Hong Kong SAR",HKG,UN style
+"Macao SAR, China",MAC,World Bank style
+"Macau",MAC,variant
+"Micronesia, Fed. Sts.",FSM,World Bank style
+"Micronesia (Federated States of)",FSM,WHO style
+"Russian Federation",RUS,official
+Russia,RUS,common
+"Slovak Republic",SVK,World Bank style
+Slovakia,SVK,common
+"Somalia, Fed. Rep.",SOM,World Bank style
+"St. Kitts and Nevis",KNA,World Bank style
+"St. Lucia",LCA,World Bank style
+"St. Martin (French part)",MAF,World Bank style
+"Sint Maarten (Dutch part)",SXM,World Bank style
+"St. Vincent and the Grenadines",VCT,World Bank style
+"Syrian Arab Republic",SYR,WHO style
+Syria,SYR,common
+Turkiye,TUR,World Bank style
+Turkey,TUR,common
+Türkiye,TUR,current official
+"Venezuela, RB",VEN,World Bank style
+"Venezuela (Bolivarian Republic of)",VEN,WHO style
+"Viet Nam",VNM,WHO style
+Vietnam,VNM,common
+"Virgin Islands (U.S.)",VIR,World Bank style
+"United States Virgin Islands",VIR,common
+"British Virgin Islands",VGB,common
+"Yemen, Rep.",YEM,World Bank style
+"West Bank and Gaza",PSE,World Bank style
+"West Bank and Gaza Strip",PSE,WHO style
+"occupied Palestinian territory",PSE,UN style
+Palestine,PSE,common
+Naoero,NRU,World Bank spelling of Nauru
+Nauru,NRU,common
+"Cabo Verde",CPV,official
+"Cape Verde",CPV,common
+"Cap Verde",CPV,WHO older spelling
+"Czech Republic",CZE,older name
+Czechia,CZE,current name
+"Cote d'Ivoire",CIV,ASCII form
+"Côte d'Ivoire",CIV,accented form
+"Ivory Coast",CIV,common
+"Puerto Rico (US)",PRI,World Bank style
+"Netherlands Antilles, Curaçao *",CUW,WHO 2009 H1N1 table
+"Netherlands Antilles, Curacao",CUW,variant
+"Netherlands Antilles, Sint Maarten",SXM,WHO 2009 H1N1 table
+"United States of America",USA,WHO style
+"United States",USA,common
+USA,USA,abbreviation
+"United Kingdom of Great Britain and Northern Ireland",GBR,WHO style
+"United Kingdom",GBR,common
+UK,GBR,abbreviation
+UAE,ARE,abbreviation
+"United Arab Emirates",ARE,official
+"Kingdom of Saudi Arabia",SAU,WHO text variant
+"Swaziland",SWZ,older name
+Eswatini,SWZ,current name
+"Macedonia",MKD,older name
+"North Macedonia",MKD,current name
+"The former Yugoslav Republic of Macedonia",MKD,older WHO name
+"Timor Leste",TLS,variant
+"East Timor",TLS,common
+"Burma",MMR,older name
+"Chinese Taipei",TWN,WHO/WTO style
+Taiwan,TWN,common
+"Moldova",MDA,common
+"Republic of Moldova",MDA,WHO style
+"Tanzania",TZA,common
+"United Republic of Tanzania",TZA,WHO style
+"Bolivia (Plurinational State of)",BOL,WHO style
+Bolivia,BOL,common
+"Brunei",BRN,common
+"Brunei Darussalam",BRN,official
+"Channel Islands",CHI,World Bank group (not an ISO country)
+Kosovo,XKX,World Bank code (not an ISO country)
+"Guernsey, Crown Dependency",GGY,WHO 2009 H1N1 table
+"Isle of Man, Crown Dependency",IMN,WHO 2009 H1N1 table
+"Jersey, Crown Dependency",JEY,WHO 2009 H1N1 table
+"Bermuda, UKOT",BMU,WHO 2009 H1N1 table
+"British Virgin Islands, UKOT",VGB,WHO 2009 H1N1 table
+"Cayman Islands, UKOT",CYM,WHO 2009 H1N1 table
+"French Polynesia, FOC",PYF,WHO 2009 H1N1 table
+"Martinique, FOC",MTQ,WHO 2009 H1N1 table

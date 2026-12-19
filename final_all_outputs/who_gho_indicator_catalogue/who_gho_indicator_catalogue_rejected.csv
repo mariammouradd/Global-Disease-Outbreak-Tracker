@@ -1,0 +1,190 @@
+indicator_code,indicator_name,language,source_row,reject_rule,reason
+SA_0000001404_ARCHIVED,"Alcohol, drinkers only per capita (15+)consumption in litres of pure alcohol",EN,804,GHO-02,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, drinkers only per capita (15+) consumption in litres of pure alcohol, three-year average)"
+SA_0000001400_ARCHIVED,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol)",EN,815,GHO-02,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), by beverage type)"
+SA_0000001401_ARCHIVED,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average",EN,816,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001405_ARCHIVED,"Alcohol, tourist consumption (in litres of pure alcohol)",EN,818,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001406_ARCHIVED,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol)",EN,829,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001409_ARCHIVED,"Alcohol, abstainers lifetime (%)",EN,830,GHO-02,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, abstainers lifetime (%), age-standardized)"
+SA_0000001411_ARCHIVED,"Alcohol, abstainers past 12 months (%)",EN,831,GHO-02,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, abstainers past 12 months (%), age-standardized)"
+SA_0000001414_ARCHIVED,"Alcohol, former drinkers (%)",EN,833,GHO-02,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, former drinkers (%), age-standardized)"
+SA_0000001417_ARCHIVED,"Alcohol, patterns of drinking score",EN,838,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001398_ARCHIVED,"Alcohol, consumption of pure alcohol by type of beverage (%)",EN,881,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001402_ARCHIVED,"Alcohol, estimate of five-year change in recorded per capita (15+) consumption 2006-2010",EN,884,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001403_ARCHIVED,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol)",EN,886,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001416_ARCHIVED,"Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%)",EN,915,GHO-02,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%), age-standardized)"
+SA_0000001413_ARCHIVED,"Alcohol, consumers past 12 months (%)",EN,962,GHO-02,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, consumers past 12 months (%), age-standardized)"
+SA_0000001457_ARCHIVED,"Liver cirrhosis, age-standardized death rates (15+), per 100,000 population",EN,1014,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001459_ARCHIVED,"Road traffic crash deaths, age-standardized death rates (15+), per 100,000 population",EN,1016,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001462_ARCHIVED,"Alcohol use disorders (15+), 12 month prevalence (%) with 95%",EN,1018,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001461_ARCHIVED,"Alcohol dependence (15+ ), 12-month prevalence (%) with 95%CI",EN,1074,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001692_ARCHIVED,Framework of national alcohol policy,EN,1076,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001470_ARCHIVED,"Alcohol-related road traffic crashes, per 100,000 population",EN,1088,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001695_ARCHIVED,"Cautions and arrests for public drunkenness, per 100,000 population",EN,1096,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001463_ARCHIVED,"Alcoholic psychosis, incidence, per 100,000",EN,1097,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001474_ARCHIVED,Alcoholic excise tax revenue as a per cent of government revenue,EN,1144,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001475_ARCHIVED,Annual revenues from alcohol excise tax in millions US$,EN,1145,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001477_ARCHIVED,Social costs of alcohol use in millions US$,EN,1146,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001510_ARCHIVED,Advertising restrictions on local radio,EN,1147,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001511_ARCHIVED,Advertising restrictions in print media,EN,1148,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001476_ARCHIVED,Alcohol expenditure as a per cent of total household expenditure,EN,1150,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001691_ARCHIVED,Central coordinating entity for alcohol policy implementation,EN,1152,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001693_ARCHIVED,Level of adoption of national alcohol policy,EN,1154,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001694_ARCHIVED,Sectors represented in national alcohol policy,EN,1160,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001696_ARCHIVED,Alcohol-related road traffic crashes with fatalities (% of all road traffic crashes with fatalities),EN,1161,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001697_ARCHIVED,"Adopted written national policy on alcohol, year adopted",EN,1162,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001699_ARCHIVED,Age limits off-premise sales,EN,1163,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001719_ARCHIVED,Advertising restrictions on social media,EN,1166,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001516_ARCHIVED,Restrictions on product placement on national television,EN,1176,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001518_ARCHIVED,Age limits on-premise service,EN,1179,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001520_ARCHIVED,Legal blood alcohol concentration (BAC) limits,EN,1181,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001521_ARCHIVED,Random breath testing (RBT) use,EN,1182,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001507_ARCHIVED,Advertising restrictions on national television,EN,1189,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001509_ARCHIVED,Advertising restrictions on national radio,EN,1190,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001721_ARCHIVED,Importance of measures for enhancing compliance with age limits,EN,1199,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001502_ARCHIVED,Adopted written national policy on alcohol,EN,1200,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001503_ARCHIVED,Alcoholic beverage legally defined,EN,1201,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001506_ARCHIVED,National legislation to prevent illegal alcohol,EN,1202,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001508_ARCHIVED,Advertising restrictions on cable television,EN,1204,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001514_ARCHIVED,Advertising restrictions at point-of-sale,EN,1207,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001464_ARCHIVED,"Cautions and arrests for drink-driving, per 100,000 population",EN,1211,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001724_ARCHIVED,National guidelines for implementing effective community-based interventions,EN,1229,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001698_ARCHIVED,"Adopted written national policy on alcohol, year revised",EN,1234,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001512_ARCHIVED,Advertising restrictions at cinemas,EN,1243,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001515_ARCHIVED,Advertising restrictions on the internet,EN,1244,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001523_ARCHIVED,"Prices for alcoholic beverages (average, US$)",EN,1254,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001528_ARCHIVED,Off-premise sales restrictions on outlet density,EN,1256,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001534_ARCHIVED,On-premise sales restrictions on outlet density,EN,1259,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001526_ARCHIVED,Off-premise sales restrictions on hours,EN,1262,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001527_ARCHIVED,Off-premise sales restrictions on places,EN,1263,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001517_ARCHIVED,Restrictions on product placement on cable television,EN,1270,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001529_ARCHIVED,Off-premise sales restrictions at specific events,EN,1286,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001530_ARCHIVED,Off-premise sales restrictions at petrol stations,EN,1287,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001531_ARCHIVED,On-premise sales restrictions on days,EN,1289,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001533_ARCHIVED,On-premise sales restrictions on places,EN,1291,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001532_ARCHIVED,On-premise sales restrictions on hours,EN,1297,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001535_ARCHIVED,On-premise sales restrictions at specific events,EN,1299,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001536_ARCHIVED,On-premise sales restrictions to intoxicated persons,EN,1300,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001537_ARCHIVED,Restrictions on sponsorship of sporting events,EN,1301,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001539_ARCHIVED,"Restrictions on sales promotion from producers (parties, events)",EN,1302,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001471_ARCHIVED,Alcohol-related road traffic crashes (% of all traffic crashes),EN,1318,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001504_ARCHIVED,Alcohol use is banned,EN,1323,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001727_ARCHIVED,Sobriety checkpoints,EN,1335,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001728_ARCHIVED,Detection of marketing infringements,EN,1337,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001729_ARCHIVED,Penalties for marketing infringements,EN,1338,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001730_ARCHIVED,Price measures,EN,1339,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001720_ARCHIVED,Restrictions on product placement in films/movies,EN,1340,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001732_ARCHIVED,New types of alcoholic beverages emerging,EN,1355,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001733_ARCHIVED,"Consumer information about calories, additives, etc on containers",EN,1357,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001734_ARCHIVED,Number of standard alcoholic drinks displayed on containers,EN,1358,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001737_ARCHIVED,"Alcohol, regional per capita (15+) consumption (in litres of pure alcohol)",EN,1362,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001740_ARCHIVED,Alcohol-attributable Years of Life Lost (YLL) score,EN,1363,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001548_ARCHIVED,Excise tax as a per cent of the total retail price for 1 litre of pure alcohol,EN,1368,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001551_ARCHIVED,Value-added tax (VAT) on alcohol (%),EN,1369,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001554_ARCHIVED,Health warning labels on alcohol advertising,EN,1371,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001545_ARCHIVED,Licence required for retail sales,EN,1374,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001541_ARCHIVED,Restrictions on sales promotion from owners of pubs and bars (alcohol for free),EN,1376,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001542_ARCHIVED,Government monopoly on production,EN,1377,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001550_ARCHIVED,Excise tax on alcoholic beverages,EN,1378,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001555_ARCHIVED,Health warning labels on alcohol containers,EN,1380,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001647_ARCHIVED,Awareness activities,EN,1381,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001722_ARCHIVED,Government support for community action,EN,1384,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001723_ARCHIVED,Community-based interventions involving stakeholders,EN,1385,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001725_ARCHIVED,National alcohol policy specifically involves young people activities,EN,1386,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001726_ARCHIVED,Penalties for drink driving,EN,1387,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001731_ARCHIVED,Level of taxation adjusted for inflation,EN,1390,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001735_ARCHIVED,Alcohol content displayed on containers,EN,1393,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001513_ARCHIVED,Advertising restrictions on billboards,EN,1397,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001525_ARCHIVED,Off-premise sales restrictions on days,EN,1400,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001742_ARCHIVED,"Alcohol-attributable fractions (15+), road traffic crash deaths (%)",EN,1411,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001743_ARCHIVED,"Alcohol-attributable fractions, all-cause deaths (%)",EN,1412,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001744_ARCHIVED,"Alcohol, regional prevalence of alcohol dependence (%)",EN,1417,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001755_ARCHIVED,"15-19 years old heavy episodic drinkers (population), % with 95%CI",EN,1420,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001544_ARCHIVED,Licence required for production,EN,1423,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001547_ARCHIVED,Excise duty (average) per hectolitre in Euros,EN,1424,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001739_ARCHIVED,"Alcohol, heavy episodic drinking (15+) past 30 days (%), age-standardized with 95%CI",EN,1431,GHO-02,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, heavy episodic drinking (15+) past 30 days (%), age-standardized)"
+SA_0000001688_ARCHIVED,Total (recorded+unrecorded) alcohol per capita (15+) consumption,EN,1437,GHO-02,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, total per capita (15+) consumption (in litres of pure alcohol) (SDG Indicator 3.5.2), three-year average)"
+SA_0000001553_ARCHIVED,Restrictions on alcohol use in public places,EN,1438,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001650_ARCHIVED,"Standard drink measures, in grams per unit",EN,1439,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001538_ARCHIVED,Restrictions on sponsorship of youth events,EN,1457,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001540_ARCHIVED,Restrictions on sales promotion from retailers (sales below cost),EN,1459,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001543_ARCHIVED,Government monopoly on retail sales,EN,1461,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001546_ARCHIVED,Excise tax as a per cent of the retail price of alcoholic beverages,EN,1463,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001736_ARCHIVED,Action Plan for implementation of alcohol policy,EN,1475,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001741_ARCHIVED,"Alcohol-attributable fractions (15+), liver cirrhosis deaths (%)",EN,1477,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001745_ARCHIVED,"Alcohol, regional prevalence of alcohol use disorders (%)",EN,1480,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001746_ARCHIVED,"Alcohol, total  (recorded + unrecorded) per capita (15+) consumption with 95%CI, projections to 2025",EN,1482,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001747_ARCHIVED,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average with 95%CI",EN,1483,GHO-02,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average)"
+SA_0000001748_ARCHIVED,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol) with 95%CI",EN,1484,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001758_ARCHIVED,15-19 years old former drinkers (%),EN,1516,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001764_ARCHIVED,Server training,EN,1518,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001768_ARCHIVED,Standard drink defined,EN,1533,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001773_ARCHIVED,National surveys on adult alcohol consumption,EN,1540,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001772_ARCHIVED,Clinical guidelines for brief interventions,EN,1543,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001777_ARCHIVED,Data collected on harm from alcohol at workplace,EN,1547,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001781_ARCHIVED,"15-years old any alcoholic beverage consumed in past 12 months, (%)",EN,1548,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001762_ARCHIVED,National guidelines for alcohol problem prevention and counselling at workplaces,EN,1571,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001765_ARCHIVED,Legal obligation for schools to include alcohol use prevention,EN,1572,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001766_ARCHIVED,Legal obligation for schools to interact with parents regarding education and well-being,EN,1574,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001770_ARCHIVED,Regular reports from national monitoring systems,EN,1575,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+TB_treatment_coverage,xxx,EN,1590,EXC-02,"manual exception: Name is the placeholder 'xxx', no usable indicator description"
+SA_0000001549_ARCHIVED,Duty paid or excise stamp on alcohol container,EN,1592,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001749_ARCHIVED,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol) with 95%CI",EN,1598,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001751_ARCHIVED,"Alcohol, average daily intake in grams among drinkers with 95%CI",EN,1600,GHO-02,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, average daily intake in grams among drinkers, three-year average)"
+SA_0000001752_ARCHIVED,"Alcohol, total (recorded + unrecorded) per capita (15+) consumption, projected estimates for 2016",EN,1602,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001754_ARCHIVED,"Alcohol, harmful use (15+), 12 month prevalence (%) with 95%CI",EN,1603,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001756_ARCHIVED,"15-19 years old heavy episodic drinkers (drinkers only), %",EN,1605,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001757_ARCHIVED,"15-19 years old abstainers, lifetime (%)",EN,1607,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001759_ARCHIVED,"15-19 years old, current drinkers (%)",EN,1608,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001760_ARCHIVED,15-19 years old total alcohol consumption in litres of pure alcohol,EN,1609,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001761_ARCHIVED,National guidelines for the prevention and reduction of alcohol-related harm in schools,EN,1610,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001763_ARCHIVED,Workplace representatives nationally involved to prevent and address alcohol-related harm,EN,1611,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001767_ARCHIVED,Legislation on alcohol testing at workplaces,EN,1612,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001769_ARCHIVED,National systems for monitoring alcohol consumption and harms,EN,1614,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001786_ARCHIVED,"13-15-years old any alcoholic beverage consumed in past 30 days, (%)",EN,1629,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001774_ARCHIVED,National surveys on youth alcohol consumption,EN,1667,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001775_ARCHIVED,National surveys on heavy espisodic drinking,EN,1668,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001776_ARCHIVED,Data collection on Foetal Alcohol Syndome,EN,1670,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001782_ARCHIVED,"15-years old first drink at 13 years or younger, (%)",EN,1671,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001783_ARCHIVED,"15-years old any alcoholic beverage consumed in past 30 days, (%)",EN,1673,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001788_ARCHIVED,"Alcohol-related road traffic crashes with fatalities, per 100,000  population",EN,1676,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001789_ARCHIVED,Alcohol-related crimes (% of all crimes),EN,1677,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001771_ARCHIVED,Comprehensive and regular reporting of alcohol situation,EN,1712,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001784_ARCHIVED,"15-years old, any alcoholic beverage consumed at least once a week, (%)",EN,1714,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001787_ARCHIVED,"13-15-years old first drink before age 14, (%)",EN,1715,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001822_ARCHIVED,"Alcohol, total per capita (15+) consumption (in litres of pure alcohol) with 95%CI",EN,1720,GHO-02,archived copy of a live indicator code; live code kept (identical name)
+SA_0000001821_ARCHIVED,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol) with 95%CI",EN,1820,GHO-02,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol), three-year average)"
+SA_0000001823_ARCHIVED,"Alcohol, tourist consumption (in litres of pure alcohol)",EN,1821,GHO-02,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, tourist consumption (in litres of pure alcohol), three-year average)"
+AIR_71,"Archived, see AP_BOD_HIST mart",EN,2183,GHO-03,"placeholder or stub name, not a real indicator description"
+cpmowho,"Archived, see health inequality website",EN,2204,GHO-03,"placeholder or stub name, not a real indicator description"
+vbcg,"Archived, see health inequality website",EN,2220,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_curr_e-cig,"Archived, see TOBACCO_INDICATOR",EN,2260,GHO-03,"placeholder or stub name, not a real indicator description"
+uwgt5,"Archived, see health inequality website",EN,2279,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_daily_smokeless,"Archived, see TOBACCO_INDICATOR",EN,2304,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_curr_cig_smoking,"Archived, see TOBACCO_INDICATOR",EN,2384,GHO-03,"placeholder or stub name, not a real indicator description"
+AIR_72,"Archived, see AP_BOD_HIST mart",EN,2394,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_curr_tob_smoking,"Archived, see TOBACCO_INDICATOR",EN,2404,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_curr_tob_use,"Archived, see TOBACCO_INDICATOR",EN,2424,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_nonsmoked_svy_title,"Archived, see TOBACCO_INDICATOR",EN,2471,GHO-03,"placeholder or stub name, not a real indicator description"
+bmi30wm,"Archived, see health inequality website",EN,2489,GHO-03,"placeholder or stub name, not a real indicator description"
+AIR_75,"Archived, see AP_BOD_HIST mart",EN,2492,GHO-03,"placeholder or stub name, not a real indicator description"
+vfull,"Archived, see health inequality website",EN,2512,GHO-03,"placeholder or stub name, not a real indicator description"
+fpsmowho,"Archived, see health inequality website",EN,2563,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_svy_age_range,"Archived, see TOBACCO_INDICATOR",EN,2574,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_nonsmoked_svy_yr,"Archived, see TOBACCO_INDICATOR",EN,2601,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_nonsmoked_national,"Archived, see TOBACCO_INDICATOR",EN,2638,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_svy_national,"Archived, see TOBACCO_INDICATOR",EN,2672,GHO-03,"placeholder or stub name, not a real indicator description"
+sevwast5,"Archived, see health inequality website",EN,2792,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_daily_cig_smoking,"Archived, see TOBACCO_INDICATOR",EN,2814,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_daily_tob_use,"Archived, see TOBACCO_INDICATOR",EN,2817,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_daily_tob_smoking,"Archived, see TOBACCO_INDICATOR",EN,2824,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_daily_e-cig,"Archived, see TOBACCO_INDICATOR",EN,2826,GHO-03,"placeholder or stub name, not a real indicator description"
+vdpt,"Archived, see health inequality website",EN,2840,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_curr_smokeless,"Archived, see TOBACCO_INDICATOR",EN,2920,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_nonsmoked_age_grp,"Archived, see TOBACCO_INDICATOR",EN,2945,GHO-03,"placeholder or stub name, not a real indicator description"
+vzdpt,"Archived, see health inequality website",EN,2970,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_survey_title,"Archived, see TOBACCO_INDICATOR",EN,2997,GHO-03,"placeholder or stub name, not a real indicator description"
+AIR_73,"Archived, see AP_BOD_HIST mart",EN,3002,GHO-03,"placeholder or stub name, not a real indicator description"
+vmsl,"Archived, see health inequality website",EN,3052,GHO-03,"placeholder or stub name, not a real indicator description"
+Adult_svy_yr,"Archived, see TOBACCO_INDICATOR",EN,3066,GHO-03,"placeholder or stub name, not a real indicator description"
+AIR_74,"Archived, see AP_BOD_HIST mart",EN,3071,GHO-03,"placeholder or stub name, not a real indicator description"
+vpolio,"Archived, see health inequality website",EN,3094,GHO-03,"placeholder or stub name, not a real indicator description"

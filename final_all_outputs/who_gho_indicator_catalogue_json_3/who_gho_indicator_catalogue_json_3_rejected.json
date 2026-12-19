@@ -1,0 +1,1519 @@
+{
+  "dataset": "who_gho_indicator_catalogue_json_3",
+  "kind": "rejected",
+  "record_count": 189,
+  "value": [
+    {
+      "indicator_code": "SA_0000001404_ARCHIVED",
+      "indicator_name": "Alcohol, drinkers only per capita (15+)consumption in litres of pure alcohol",
+      "language": "EN",
+      "source_row": 804,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, drinkers only per capita (15+) consumption in litres of pure alcohol, three-year average)"
+    },
+    {
+      "indicator_code": "SA_0000001400_ARCHIVED",
+      "indicator_name": "Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol)",
+      "language": "EN",
+      "source_row": 815,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), by beverage type)"
+    },
+    {
+      "indicator_code": "SA_0000001401_ARCHIVED",
+      "indicator_name": "Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average",
+      "language": "EN",
+      "source_row": 816,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001405_ARCHIVED",
+      "indicator_name": "Alcohol, tourist consumption (in litres of pure alcohol)",
+      "language": "EN",
+      "source_row": 818,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001406_ARCHIVED",
+      "indicator_name": "Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol)",
+      "language": "EN",
+      "source_row": 829,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001409_ARCHIVED",
+      "indicator_name": "Alcohol, abstainers lifetime (%)",
+      "language": "EN",
+      "source_row": 830,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, abstainers lifetime (%), age-standardized)"
+    },
+    {
+      "indicator_code": "SA_0000001411_ARCHIVED",
+      "indicator_name": "Alcohol, abstainers past 12 months (%)",
+      "language": "EN",
+      "source_row": 831,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, abstainers past 12 months (%), age-standardized)"
+    },
+    {
+      "indicator_code": "SA_0000001414_ARCHIVED",
+      "indicator_name": "Alcohol, former drinkers (%)",
+      "language": "EN",
+      "source_row": 833,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, former drinkers (%), age-standardized)"
+    },
+    {
+      "indicator_code": "SA_0000001417_ARCHIVED",
+      "indicator_name": "Alcohol, patterns of drinking score",
+      "language": "EN",
+      "source_row": 838,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001398_ARCHIVED",
+      "indicator_name": "Alcohol, consumption of pure alcohol by type of beverage (%)",
+      "language": "EN",
+      "source_row": 881,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001402_ARCHIVED",
+      "indicator_name": "Alcohol, estimate of five-year change in recorded per capita (15+) consumption 2006-2010",
+      "language": "EN",
+      "source_row": 884,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001403_ARCHIVED",
+      "indicator_name": "Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol)",
+      "language": "EN",
+      "source_row": 886,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001416_ARCHIVED",
+      "indicator_name": "Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%)",
+      "language": "EN",
+      "source_row": 915,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%), age-standardized)"
+    },
+    {
+      "indicator_code": "SA_0000001413_ARCHIVED",
+      "indicator_name": "Alcohol, consumers past 12 months (%)",
+      "language": "EN",
+      "source_row": 962,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, consumers past 12 months (%), age-standardized)"
+    },
+    {
+      "indicator_code": "SA_0000001457_ARCHIVED",
+      "indicator_name": "Liver cirrhosis, age-standardized death rates (15+), per 100,000 population",
+      "language": "EN",
+      "source_row": 1014,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001459_ARCHIVED",
+      "indicator_name": "Road traffic crash deaths, age-standardized death rates (15+), per 100,000 population",
+      "language": "EN",
+      "source_row": 1016,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001462_ARCHIVED",
+      "indicator_name": "Alcohol use disorders (15+), 12 month prevalence (%) with 95%",
+      "language": "EN",
+      "source_row": 1018,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001461_ARCHIVED",
+      "indicator_name": "Alcohol dependence (15+ ), 12-month prevalence (%) with 95%CI",
+      "language": "EN",
+      "source_row": 1074,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001692_ARCHIVED",
+      "indicator_name": "Framework of national alcohol policy",
+      "language": "EN",
+      "source_row": 1076,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001470_ARCHIVED",
+      "indicator_name": "Alcohol-related road traffic crashes, per 100,000 population",
+      "language": "EN",
+      "source_row": 1088,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001695_ARCHIVED",
+      "indicator_name": "Cautions and arrests for public drunkenness, per 100,000 population",
+      "language": "EN",
+      "source_row": 1096,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001463_ARCHIVED",
+      "indicator_name": "Alcoholic psychosis, incidence, per 100,000",
+      "language": "EN",
+      "source_row": 1097,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001474_ARCHIVED",
+      "indicator_name": "Alcoholic excise tax revenue as a per cent of government revenue",
+      "language": "EN",
+      "source_row": 1144,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001475_ARCHIVED",
+      "indicator_name": "Annual revenues from alcohol excise tax in millions US$",
+      "language": "EN",
+      "source_row": 1145,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001477_ARCHIVED",
+      "indicator_name": "Social costs of alcohol use in millions US$",
+      "language": "EN",
+      "source_row": 1146,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001510_ARCHIVED",
+      "indicator_name": "Advertising restrictions on local radio",
+      "language": "EN",
+      "source_row": 1147,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001511_ARCHIVED",
+      "indicator_name": "Advertising restrictions in print media",
+      "language": "EN",
+      "source_row": 1148,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001476_ARCHIVED",
+      "indicator_name": "Alcohol expenditure as a per cent of total household expenditure",
+      "language": "EN",
+      "source_row": 1150,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001691_ARCHIVED",
+      "indicator_name": "Central coordinating entity for alcohol policy implementation",
+      "language": "EN",
+      "source_row": 1152,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001693_ARCHIVED",
+      "indicator_name": "Level of adoption of national alcohol policy",
+      "language": "EN",
+      "source_row": 1154,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001694_ARCHIVED",
+      "indicator_name": "Sectors represented in national alcohol policy",
+      "language": "EN",
+      "source_row": 1160,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001696_ARCHIVED",
+      "indicator_name": "Alcohol-related road traffic crashes with fatalities (% of all road traffic crashes with fatalities)",
+      "language": "EN",
+      "source_row": 1161,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001697_ARCHIVED",
+      "indicator_name": "Adopted written national policy on alcohol, year adopted",
+      "language": "EN",
+      "source_row": 1162,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001699_ARCHIVED",
+      "indicator_name": "Age limits off-premise sales",
+      "language": "EN",
+      "source_row": 1163,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001719_ARCHIVED",
+      "indicator_name": "Advertising restrictions on social media",
+      "language": "EN",
+      "source_row": 1166,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001516_ARCHIVED",
+      "indicator_name": "Restrictions on product placement on national television",
+      "language": "EN",
+      "source_row": 1176,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001518_ARCHIVED",
+      "indicator_name": "Age limits on-premise service",
+      "language": "EN",
+      "source_row": 1179,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001520_ARCHIVED",
+      "indicator_name": "Legal blood alcohol concentration (BAC) limits",
+      "language": "EN",
+      "source_row": 1181,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001521_ARCHIVED",
+      "indicator_name": "Random breath testing (RBT) use",
+      "language": "EN",
+      "source_row": 1182,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001507_ARCHIVED",
+      "indicator_name": "Advertising restrictions on national television",
+      "language": "EN",
+      "source_row": 1189,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001509_ARCHIVED",
+      "indicator_name": "Advertising restrictions on national radio",
+      "language": "EN",
+      "source_row": 1190,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001721_ARCHIVED",
+      "indicator_name": "Importance of measures for enhancing compliance with age limits",
+      "language": "EN",
+      "source_row": 1199,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001502_ARCHIVED",
+      "indicator_name": "Adopted written national policy on alcohol",
+      "language": "EN",
+      "source_row": 1200,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001503_ARCHIVED",
+      "indicator_name": "Alcoholic beverage legally defined",
+      "language": "EN",
+      "source_row": 1201,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001506_ARCHIVED",
+      "indicator_name": "National legislation to prevent illegal alcohol",
+      "language": "EN",
+      "source_row": 1202,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001508_ARCHIVED",
+      "indicator_name": "Advertising restrictions on cable television",
+      "language": "EN",
+      "source_row": 1204,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001514_ARCHIVED",
+      "indicator_name": "Advertising restrictions at point-of-sale",
+      "language": "EN",
+      "source_row": 1207,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001464_ARCHIVED",
+      "indicator_name": "Cautions and arrests for drink-driving, per 100,000 population",
+      "language": "EN",
+      "source_row": 1211,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001724_ARCHIVED",
+      "indicator_name": "National guidelines for implementing effective community-based interventions",
+      "language": "EN",
+      "source_row": 1229,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001698_ARCHIVED",
+      "indicator_name": "Adopted written national policy on alcohol, year revised",
+      "language": "EN",
+      "source_row": 1234,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001512_ARCHIVED",
+      "indicator_name": "Advertising restrictions at cinemas",
+      "language": "EN",
+      "source_row": 1243,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001515_ARCHIVED",
+      "indicator_name": "Advertising restrictions on the internet",
+      "language": "EN",
+      "source_row": 1244,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001523_ARCHIVED",
+      "indicator_name": "Prices for alcoholic beverages (average, US$)",
+      "language": "EN",
+      "source_row": 1254,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001528_ARCHIVED",
+      "indicator_name": "Off-premise sales restrictions on outlet density",
+      "language": "EN",
+      "source_row": 1256,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001534_ARCHIVED",
+      "indicator_name": "On-premise sales restrictions on outlet density",
+      "language": "EN",
+      "source_row": 1259,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001526_ARCHIVED",
+      "indicator_name": "Off-premise sales restrictions on hours",
+      "language": "EN",
+      "source_row": 1262,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001527_ARCHIVED",
+      "indicator_name": "Off-premise sales restrictions on places",
+      "language": "EN",
+      "source_row": 1263,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001517_ARCHIVED",
+      "indicator_name": "Restrictions on product placement on cable television",
+      "language": "EN",
+      "source_row": 1270,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001529_ARCHIVED",
+      "indicator_name": "Off-premise sales restrictions at specific events",
+      "language": "EN",
+      "source_row": 1286,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001530_ARCHIVED",
+      "indicator_name": "Off-premise sales restrictions at petrol stations",
+      "language": "EN",
+      "source_row": 1287,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001531_ARCHIVED",
+      "indicator_name": "On-premise sales restrictions on days",
+      "language": "EN",
+      "source_row": 1289,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001533_ARCHIVED",
+      "indicator_name": "On-premise sales restrictions on places",
+      "language": "EN",
+      "source_row": 1291,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001532_ARCHIVED",
+      "indicator_name": "On-premise sales restrictions on hours",
+      "language": "EN",
+      "source_row": 1297,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001535_ARCHIVED",
+      "indicator_name": "On-premise sales restrictions at specific events",
+      "language": "EN",
+      "source_row": 1299,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001536_ARCHIVED",
+      "indicator_name": "On-premise sales restrictions to intoxicated persons",
+      "language": "EN",
+      "source_row": 1300,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001537_ARCHIVED",
+      "indicator_name": "Restrictions on sponsorship of sporting events",
+      "language": "EN",
+      "source_row": 1301,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001539_ARCHIVED",
+      "indicator_name": "Restrictions on sales promotion from producers (parties, events)",
+      "language": "EN",
+      "source_row": 1302,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001471_ARCHIVED",
+      "indicator_name": "Alcohol-related road traffic crashes (% of all traffic crashes)",
+      "language": "EN",
+      "source_row": 1318,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001504_ARCHIVED",
+      "indicator_name": "Alcohol use is banned",
+      "language": "EN",
+      "source_row": 1323,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001727_ARCHIVED",
+      "indicator_name": "Sobriety checkpoints",
+      "language": "EN",
+      "source_row": 1335,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001728_ARCHIVED",
+      "indicator_name": "Detection of marketing infringements",
+      "language": "EN",
+      "source_row": 1337,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001729_ARCHIVED",
+      "indicator_name": "Penalties for marketing infringements",
+      "language": "EN",
+      "source_row": 1338,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001730_ARCHIVED",
+      "indicator_name": "Price measures",
+      "language": "EN",
+      "source_row": 1339,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001720_ARCHIVED",
+      "indicator_name": "Restrictions on product placement in films/movies",
+      "language": "EN",
+      "source_row": 1340,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001732_ARCHIVED",
+      "indicator_name": "New types of alcoholic beverages emerging",
+      "language": "EN",
+      "source_row": 1355,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001733_ARCHIVED",
+      "indicator_name": "Consumer information about calories, additives, etc on containers",
+      "language": "EN",
+      "source_row": 1357,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001734_ARCHIVED",
+      "indicator_name": "Number of standard alcoholic drinks displayed on containers",
+      "language": "EN",
+      "source_row": 1358,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001737_ARCHIVED",
+      "indicator_name": "Alcohol, regional per capita (15+) consumption (in litres of pure alcohol)",
+      "language": "EN",
+      "source_row": 1362,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001740_ARCHIVED",
+      "indicator_name": "Alcohol-attributable Years of Life Lost (YLL) score",
+      "language": "EN",
+      "source_row": 1363,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001548_ARCHIVED",
+      "indicator_name": "Excise tax as a per cent of the total retail price for 1 litre of pure alcohol",
+      "language": "EN",
+      "source_row": 1368,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001551_ARCHIVED",
+      "indicator_name": "Value-added tax (VAT) on alcohol (%)",
+      "language": "EN",
+      "source_row": 1369,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001554_ARCHIVED",
+      "indicator_name": "Health warning labels on alcohol advertising",
+      "language": "EN",
+      "source_row": 1371,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001545_ARCHIVED",
+      "indicator_name": "Licence required for retail sales",
+      "language": "EN",
+      "source_row": 1374,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001541_ARCHIVED",
+      "indicator_name": "Restrictions on sales promotion from owners of pubs and bars (alcohol for free)",
+      "language": "EN",
+      "source_row": 1376,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001542_ARCHIVED",
+      "indicator_name": "Government monopoly on production",
+      "language": "EN",
+      "source_row": 1377,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001550_ARCHIVED",
+      "indicator_name": "Excise tax on alcoholic beverages",
+      "language": "EN",
+      "source_row": 1378,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001555_ARCHIVED",
+      "indicator_name": "Health warning labels on alcohol containers",
+      "language": "EN",
+      "source_row": 1380,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001647_ARCHIVED",
+      "indicator_name": "Awareness activities",
+      "language": "EN",
+      "source_row": 1381,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001722_ARCHIVED",
+      "indicator_name": "Government support for community action",
+      "language": "EN",
+      "source_row": 1384,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001723_ARCHIVED",
+      "indicator_name": "Community-based interventions involving stakeholders",
+      "language": "EN",
+      "source_row": 1385,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001725_ARCHIVED",
+      "indicator_name": "National alcohol policy specifically involves young people activities",
+      "language": "EN",
+      "source_row": 1386,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001726_ARCHIVED",
+      "indicator_name": "Penalties for drink driving",
+      "language": "EN",
+      "source_row": 1387,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001731_ARCHIVED",
+      "indicator_name": "Level of taxation adjusted for inflation",
+      "language": "EN",
+      "source_row": 1390,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001735_ARCHIVED",
+      "indicator_name": "Alcohol content displayed on containers",
+      "language": "EN",
+      "source_row": 1393,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001513_ARCHIVED",
+      "indicator_name": "Advertising restrictions on billboards",
+      "language": "EN",
+      "source_row": 1397,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001525_ARCHIVED",
+      "indicator_name": "Off-premise sales restrictions on days",
+      "language": "EN",
+      "source_row": 1400,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001742_ARCHIVED",
+      "indicator_name": "Alcohol-attributable fractions (15+), road traffic crash deaths (%)",
+      "language": "EN",
+      "source_row": 1411,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001743_ARCHIVED",
+      "indicator_name": "Alcohol-attributable fractions, all-cause deaths (%)",
+      "language": "EN",
+      "source_row": 1412,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001744_ARCHIVED",
+      "indicator_name": "Alcohol, regional prevalence of alcohol dependence (%)",
+      "language": "EN",
+      "source_row": 1417,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001755_ARCHIVED",
+      "indicator_name": "15-19 years old heavy episodic drinkers (population), % with 95%CI",
+      "language": "EN",
+      "source_row": 1420,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001544_ARCHIVED",
+      "indicator_name": "Licence required for production",
+      "language": "EN",
+      "source_row": 1423,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001547_ARCHIVED",
+      "indicator_name": "Excise duty (average) per hectolitre in Euros",
+      "language": "EN",
+      "source_row": 1424,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001739_ARCHIVED",
+      "indicator_name": "Alcohol, heavy episodic drinking (15+) past 30 days (%), age-standardized with 95%CI",
+      "language": "EN",
+      "source_row": 1431,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, heavy episodic drinking (15+) past 30 days (%), age-standardized)"
+    },
+    {
+      "indicator_code": "SA_0000001688_ARCHIVED",
+      "indicator_name": "Total (recorded+unrecorded) alcohol per capita (15+) consumption",
+      "language": "EN",
+      "source_row": 1437,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, total per capita (15+) consumption (in litres of pure alcohol) (SDG Indicator 3.5.2), three-year average)"
+    },
+    {
+      "indicator_code": "SA_0000001553_ARCHIVED",
+      "indicator_name": "Restrictions on alcohol use in public places",
+      "language": "EN",
+      "source_row": 1438,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001650_ARCHIVED",
+      "indicator_name": "Standard drink measures, in grams per unit",
+      "language": "EN",
+      "source_row": 1439,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001538_ARCHIVED",
+      "indicator_name": "Restrictions on sponsorship of youth events",
+      "language": "EN",
+      "source_row": 1457,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001540_ARCHIVED",
+      "indicator_name": "Restrictions on sales promotion from retailers (sales below cost)",
+      "language": "EN",
+      "source_row": 1459,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001543_ARCHIVED",
+      "indicator_name": "Government monopoly on retail sales",
+      "language": "EN",
+      "source_row": 1461,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001546_ARCHIVED",
+      "indicator_name": "Excise tax as a per cent of the retail price of alcoholic beverages",
+      "language": "EN",
+      "source_row": 1463,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001736_ARCHIVED",
+      "indicator_name": "Action Plan for implementation of alcohol policy",
+      "language": "EN",
+      "source_row": 1475,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001741_ARCHIVED",
+      "indicator_name": "Alcohol-attributable fractions (15+), liver cirrhosis deaths (%)",
+      "language": "EN",
+      "source_row": 1477,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001745_ARCHIVED",
+      "indicator_name": "Alcohol, regional prevalence of alcohol use disorders (%)",
+      "language": "EN",
+      "source_row": 1480,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001746_ARCHIVED",
+      "indicator_name": "Alcohol, total  (recorded + unrecorded) per capita (15+) consumption with 95%CI, projections to 2025",
+      "language": "EN",
+      "source_row": 1482,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001747_ARCHIVED",
+      "indicator_name": "Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average with 95%CI",
+      "language": "EN",
+      "source_row": 1483,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average)"
+    },
+    {
+      "indicator_code": "SA_0000001748_ARCHIVED",
+      "indicator_name": "Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol) with 95%CI",
+      "language": "EN",
+      "source_row": 1484,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001758_ARCHIVED",
+      "indicator_name": "15-19 years old former drinkers (%)",
+      "language": "EN",
+      "source_row": 1516,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001764_ARCHIVED",
+      "indicator_name": "Server training",
+      "language": "EN",
+      "source_row": 1518,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001768_ARCHIVED",
+      "indicator_name": "Standard drink defined",
+      "language": "EN",
+      "source_row": 1533,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001773_ARCHIVED",
+      "indicator_name": "National surveys on adult alcohol consumption",
+      "language": "EN",
+      "source_row": 1540,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001772_ARCHIVED",
+      "indicator_name": "Clinical guidelines for brief interventions",
+      "language": "EN",
+      "source_row": 1543,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001777_ARCHIVED",
+      "indicator_name": "Data collected on harm from alcohol at workplace",
+      "language": "EN",
+      "source_row": 1547,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001781_ARCHIVED",
+      "indicator_name": "15-years old any alcoholic beverage consumed in past 12 months, (%)",
+      "language": "EN",
+      "source_row": 1548,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001762_ARCHIVED",
+      "indicator_name": "National guidelines for alcohol problem prevention and counselling at workplaces",
+      "language": "EN",
+      "source_row": 1571,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001765_ARCHIVED",
+      "indicator_name": "Legal obligation for schools to include alcohol use prevention",
+      "language": "EN",
+      "source_row": 1572,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001766_ARCHIVED",
+      "indicator_name": "Legal obligation for schools to interact with parents regarding education and well-being",
+      "language": "EN",
+      "source_row": 1574,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001770_ARCHIVED",
+      "indicator_name": "Regular reports from national monitoring systems",
+      "language": "EN",
+      "source_row": 1575,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "TB_treatment_coverage",
+      "indicator_name": "xxx",
+      "language": "EN",
+      "source_row": 1590,
+      "reject_rule": "EXC-02",
+      "reason": "manual exception: Name is the placeholder 'xxx', no usable indicator description"
+    },
+    {
+      "indicator_code": "SA_0000001549_ARCHIVED",
+      "indicator_name": "Duty paid or excise stamp on alcohol container",
+      "language": "EN",
+      "source_row": 1592,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001749_ARCHIVED",
+      "indicator_name": "Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol) with 95%CI",
+      "language": "EN",
+      "source_row": 1598,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001751_ARCHIVED",
+      "indicator_name": "Alcohol, average daily intake in grams among drinkers with 95%CI",
+      "language": "EN",
+      "source_row": 1600,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, average daily intake in grams among drinkers, three-year average)"
+    },
+    {
+      "indicator_code": "SA_0000001752_ARCHIVED",
+      "indicator_name": "Alcohol, total (recorded + unrecorded) per capita (15+) consumption, projected estimates for 2016",
+      "language": "EN",
+      "source_row": 1602,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001754_ARCHIVED",
+      "indicator_name": "Alcohol, harmful use (15+), 12 month prevalence (%) with 95%CI",
+      "language": "EN",
+      "source_row": 1603,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001756_ARCHIVED",
+      "indicator_name": "15-19 years old heavy episodic drinkers (drinkers only), %",
+      "language": "EN",
+      "source_row": 1605,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001757_ARCHIVED",
+      "indicator_name": "15-19 years old abstainers, lifetime (%)",
+      "language": "EN",
+      "source_row": 1607,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001759_ARCHIVED",
+      "indicator_name": "15-19 years old, current drinkers (%)",
+      "language": "EN",
+      "source_row": 1608,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001760_ARCHIVED",
+      "indicator_name": "15-19 years old total alcohol consumption in litres of pure alcohol",
+      "language": "EN",
+      "source_row": 1609,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001761_ARCHIVED",
+      "indicator_name": "National guidelines for the prevention and reduction of alcohol-related harm in schools",
+      "language": "EN",
+      "source_row": 1610,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001763_ARCHIVED",
+      "indicator_name": "Workplace representatives nationally involved to prevent and address alcohol-related harm",
+      "language": "EN",
+      "source_row": 1611,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001767_ARCHIVED",
+      "indicator_name": "Legislation on alcohol testing at workplaces",
+      "language": "EN",
+      "source_row": 1612,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001769_ARCHIVED",
+      "indicator_name": "National systems for monitoring alcohol consumption and harms",
+      "language": "EN",
+      "source_row": 1614,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001786_ARCHIVED",
+      "indicator_name": "13-15-years old any alcoholic beverage consumed in past 30 days, (%)",
+      "language": "EN",
+      "source_row": 1629,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001774_ARCHIVED",
+      "indicator_name": "National surveys on youth alcohol consumption",
+      "language": "EN",
+      "source_row": 1667,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001775_ARCHIVED",
+      "indicator_name": "National surveys on heavy espisodic drinking",
+      "language": "EN",
+      "source_row": 1668,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001776_ARCHIVED",
+      "indicator_name": "Data collection on Foetal Alcohol Syndome",
+      "language": "EN",
+      "source_row": 1670,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001782_ARCHIVED",
+      "indicator_name": "15-years old first drink at 13 years or younger, (%)",
+      "language": "EN",
+      "source_row": 1671,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001783_ARCHIVED",
+      "indicator_name": "15-years old any alcoholic beverage consumed in past 30 days, (%)",
+      "language": "EN",
+      "source_row": 1673,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001788_ARCHIVED",
+      "indicator_name": "Alcohol-related road traffic crashes with fatalities, per 100,000  population",
+      "language": "EN",
+      "source_row": 1676,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001789_ARCHIVED",
+      "indicator_name": "Alcohol-related crimes (% of all crimes)",
+      "language": "EN",
+      "source_row": 1677,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001771_ARCHIVED",
+      "indicator_name": "Comprehensive and regular reporting of alcohol situation",
+      "language": "EN",
+      "source_row": 1712,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001784_ARCHIVED",
+      "indicator_name": "15-years old, any alcoholic beverage consumed at least once a week, (%)",
+      "language": "EN",
+      "source_row": 1714,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001787_ARCHIVED",
+      "indicator_name": "13-15-years old first drink before age 14, (%)",
+      "language": "EN",
+      "source_row": 1715,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001822_ARCHIVED",
+      "indicator_name": "Alcohol, total per capita (15+) consumption (in litres of pure alcohol) with 95%CI",
+      "language": "EN",
+      "source_row": 1720,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (identical name)"
+    },
+    {
+      "indicator_code": "SA_0000001821_ARCHIVED",
+      "indicator_name": "Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol) with 95%CI",
+      "language": "EN",
+      "source_row": 1820,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol), three-year average)"
+    },
+    {
+      "indicator_code": "SA_0000001823_ARCHIVED",
+      "indicator_name": "Alcohol, tourist consumption (in litres of pure alcohol)",
+      "language": "EN",
+      "source_row": 1821,
+      "reject_rule": "GHO-02",
+      "reason": "archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, tourist consumption (in litres of pure alcohol), three-year average)"
+    },
+    {
+      "indicator_code": "AIR_71",
+      "indicator_name": "Archived, see AP_BOD_HIST mart",
+      "language": "EN",
+      "source_row": 2183,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "cpmowho",
+      "indicator_name": "Archived, see health inequality website",
+      "language": "EN",
+      "source_row": 2204,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "vbcg",
+      "indicator_name": "Archived, see health inequality website",
+      "language": "EN",
+      "source_row": 2220,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_curr_e-cig",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2260,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "uwgt5",
+      "indicator_name": "Archived, see health inequality website",
+      "language": "EN",
+      "source_row": 2279,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_daily_smokeless",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2304,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_curr_cig_smoking",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2384,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "AIR_72",
+      "indicator_name": "Archived, see AP_BOD_HIST mart",
+      "language": "EN",
+      "source_row": 2394,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_curr_tob_smoking",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2404,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_curr_tob_use",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2424,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_nonsmoked_svy_title",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2471,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "bmi30wm",
+      "indicator_name": "Archived, see health inequality website",
+      "language": "EN",
+      "source_row": 2489,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "AIR_75",
+      "indicator_name": "Archived, see AP_BOD_HIST mart",
+      "language": "EN",
+      "source_row": 2492,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "vfull",
+      "indicator_name": "Archived, see health inequality website",
+      "language": "EN",
+      "source_row": 2512,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "fpsmowho",
+      "indicator_name": "Archived, see health inequality website",
+      "language": "EN",
+      "source_row": 2563,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_svy_age_range",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2574,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_nonsmoked_svy_yr",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2601,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_nonsmoked_national",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2638,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_svy_national",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2672,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "sevwast5",
+      "indicator_name": "Archived, see health inequality website",
+      "language": "EN",
+      "source_row": 2792,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_daily_cig_smoking",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2814,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_daily_tob_use",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2817,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_daily_tob_smoking",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2824,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_daily_e-cig",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2826,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "vdpt",
+      "indicator_name": "Archived, see health inequality website",
+      "language": "EN",
+      "source_row": 2840,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_curr_smokeless",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2920,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_nonsmoked_age_grp",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2945,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "vzdpt",
+      "indicator_name": "Archived, see health inequality website",
+      "language": "EN",
+      "source_row": 2970,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_survey_title",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 2997,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "AIR_73",
+      "indicator_name": "Archived, see AP_BOD_HIST mart",
+      "language": "EN",
+      "source_row": 3002,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "vmsl",
+      "indicator_name": "Archived, see health inequality website",
+      "language": "EN",
+      "source_row": 3052,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "Adult_svy_yr",
+      "indicator_name": "Archived, see TOBACCO_INDICATOR",
+      "language": "EN",
+      "source_row": 3066,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "AIR_74",
+      "indicator_name": "Archived, see AP_BOD_HIST mart",
+      "language": "EN",
+      "source_row": 3071,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    },
+    {
+      "indicator_code": "vpolio",
+      "indicator_name": "Archived, see health inequality website",
+      "language": "EN",
+      "source_row": 3094,
+      "reject_rule": "GHO-03",
+      "reason": "placeholder or stub name, not a real indicator description"
+    }
+  ]
+}

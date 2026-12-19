@@ -1,0 +1,654 @@
+dataset,source_row,key,field,action,rule,old_value,new_value,method,confidence,note
+who_gho_indicator_catalogue,8,FINPROTECTION_CATA_ESTIMATE_AVAILABLE,IndicatorName,trimmed,WS-01 whitespace normalised,'Availability of estimates on large  health expenditures as a share of total expenditure or income',Availability of estimates on large health expenditures as a share of total expenditure or income,,,repeated spaces
+who_gho_indicator_catalogue,10,FINPROTECTION_IMP_NP_190_LEVEL_SH,IndicatorName,trimmed,WS-01 whitespace normalised,'Total population  pushed below the $1.90 a day  poverty line by household  health expenditures (%)',Total population pushed below the $1.90 a day poverty line by household health expenditures (%),,,repeated spaces
+who_gho_indicator_catalogue,36,FINPROTECTION_IMP_PG_190,IndicatorName,trimmed,WS-01 whitespace normalised,"'Increase in poverty gap  due to household  health expenditures at the $1.90 a day poverty line, in cents of international dollars'","Increase in poverty gap due to household health expenditures at the $1.90 a day poverty line, in cents of international dollars",,,repeated spaces
+who_gho_indicator_catalogue,37,FINPROTECTION_IMP_PG_190_STD,IndicatorName,trimmed,WS-01 whitespace normalised,"'Increase in poverty gap due to household  health expenditures, expressed as a proportion of the $1.90 a-day poverty line (%)'","Increase in poverty gap due to household health expenditures, expressed as a proportion of the $1.90 a-day poverty line (%)",,,repeated spaces
+who_gho_indicator_catalogue,54,AIR_10,IndicatorName,trimmed,WS-01 whitespace normalised,"""Ambient air pollution  attributable DALYs per 100'000 children under 5 years""",Ambient air pollution attributable DALYs per 100'000 children under 5 years,,,repeated spaces
+who_gho_indicator_catalogue,70,FINPROTECTION_IMP_PG_310,IndicatorName,trimmed,WS-01 whitespace normalised,"'Increase in poverty gap  due to household  health expenditures at the $3.10a day poverty line, in cents of international dollars'","Increase in poverty gap due to household health expenditures at the $3.10a day poverty line, in cents of international dollars",,,repeated spaces
+who_gho_indicator_catalogue,73,HWF_0016,IndicatorName,trimmed,WS-01 whitespace normalised,'Pharmaceutical Technicians and Assistants  (number)',Pharmaceutical Technicians and Assistants (number),,,repeated spaces
+who_gho_indicator_catalogue,75,HWF_0022,IndicatorName,trimmed,WS-01 whitespace normalised,'Physiotherapy Technicians and Assistants  (number)',Physiotherapy Technicians and Assistants (number),,,repeated spaces
+who_gho_indicator_catalogue,99,FINPROTECTION_IMP_NP_190_LEVEL_MILLION,IndicatorName,trimmed,WS-01 whitespace normalised,'Total population  pushed below the $1.90 a day  poverty line by household  health expenditures (millions)',Total population pushed below the $1.90 a day poverty line by household health expenditures (millions),,,repeated spaces
+who_gho_indicator_catalogue,112,GDO_q10x2_TECH,IndicatorName,trimmed,WS-01 whitespace normalised,'Availability of  atleast one assistive technology for people with dementia',Availability of atleast one assistive technology for people with dementia,,,repeated spaces
+who_gho_indicator_catalogue,146,HWF_0015,IndicatorName,trimmed,WS-01 whitespace normalised,'Pharmacists  (number)',Pharmacists (number),,,repeated spaces
+who_gho_indicator_catalogue,147,HWF_0019,IndicatorName,trimmed,WS-01 whitespace normalised,'Medical and Pathology Laboratory scientists  (number)',Medical and Pathology Laboratory scientists (number),,,repeated spaces
+who_gho_indicator_catalogue,148,HWF_0020,IndicatorName,trimmed,WS-01 whitespace normalised,'Medical and Pathology Laboratory Technicians  (number)',Medical and Pathology Laboratory Technicians (number),,,repeated spaces
+who_gho_indicator_catalogue,165,HWF_0017,IndicatorName,trimmed,WS-01 whitespace normalised,'Environmental and Occupational Health and Hygiene Professionals  (number)',Environmental and Occupational Health and Hygiene Professionals (number),,,repeated spaces
+who_gho_indicator_catalogue,185,FINPROTECTION_IMP_NP190_POP,IndicatorName,trimmed,WS-01 whitespace normalised,'Population  pushed below the $1.90 a day  poverty line by household  health expenditures (%)',Population pushed below the $1.90 a day poverty line by household health expenditures (%),,,repeated spaces
+who_gho_indicator_catalogue,205,HWF_0007,IndicatorName,trimmed,WS-01 whitespace normalised,'Nursing and midwifery personnel  (number)',Nursing and midwifery personnel (number),,,repeated spaces
+who_gho_indicator_catalogue,207,HWF_0014,IndicatorName,trimmed,WS-01 whitespace normalised,"'Pharmacists  (per 10,000)'","Pharmacists (per 10,000)",,,repeated spaces
+who_gho_indicator_catalogue,257,HWF_0018,IndicatorName,trimmed,WS-01 whitespace normalised,'Environmental and Occupational Health Inspectors and Associates  (number)',Environmental and Occupational Health Inspectors and Associates (number),,,repeated spaces
+who_gho_indicator_catalogue,258,HWF_0023,IndicatorName,trimmed,WS-01 whitespace normalised,'Traditional and Complementary Medicine Professionals  (number)',Traditional and Complementary Medicine Professionals (number),,,repeated spaces
+who_gho_indicator_catalogue,311,LEPTO_YLL100K,IndicatorName,trimmed,WS-01 whitespace normalised,'Years of life lost (YLLs)  (per 100 000 population) due to leptospirosis',Years of life lost (YLLs) (per 100 000 population) due to leptospirosis,,,repeated spaces
+who_gho_indicator_catalogue,368,GDO_q12x2x1x1_4PUB,IndicatorName,trimmed,WS-01 whitespace normalised,'Majority provider of information  on legal rights for dementia carers (Public sector)',Majority provider of information on legal rights for dementia carers (Public sector),,,repeated spaces
+who_gho_indicator_catalogue,369,GDO_q12x2x1x1_5PUB,IndicatorName,trimmed,WS-01 whitespace normalised,'Majority provider of information  on financial benefits/social protection for dementia carers (Public sector)',Majority provider of information on financial benefits/social protection for dementia carers (Public sector),,,repeated spaces
+who_gho_indicator_catalogue,617,GDO_q5x1x1_1,IndicatorName,trimmed,WS-01 whitespace normalised,'Identification of different sectors in dementia care coordination  (Health)',Identification of different sectors in dementia care coordination (Health),,,repeated spaces
+who_gho_indicator_catalogue,638,NUTRITION_WA_2,IndicatorName,trimmed,WS-01 whitespace normalised,"'Underweight prevalence among children under 5 years of age   (% weight-for-age <-2 SD), survey-based estimates'","Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,repeated spaces
+who_gho_indicator_catalogue,646,NUTRITION_WH_3,IndicatorName,trimmed,WS-01 whitespace normalised,"'Severe wasted prevalence among children under 5 years of age   (% weight-for-height <-3 SD), survey-based estimates'","Severe wasted prevalence among children under 5 years of age (% weight-for-height <-3 SD), survey-based estimates",,,repeated spaces
+who_gho_indicator_catalogue,804,SA_0000001404_ARCHIVED,row,rejected,GHO-02,"Alcohol, drinkers only per capita (15+)consumption in litres of pure alcohol",,,,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, drinkers only per capita (15+) consumption in litres of pure alcohol, three-year average)"
+who_gho_indicator_catalogue,815,SA_0000001400_ARCHIVED,row,rejected,GHO-02,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol)",,,,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), by beverage type)"
+who_gho_indicator_catalogue,816,SA_0000001401_ARCHIVED,row,rejected,GHO-02,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,818,SA_0000001405_ARCHIVED,row,rejected,GHO-02,"Alcohol, tourist consumption (in litres of pure alcohol)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,829,SA_0000001406_ARCHIVED,row,rejected,GHO-02,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,830,SA_0000001409_ARCHIVED,row,rejected,GHO-02,"Alcohol, abstainers lifetime (%)",,,,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, abstainers lifetime (%), age-standardized)"
+who_gho_indicator_catalogue,831,SA_0000001411_ARCHIVED,row,rejected,GHO-02,"Alcohol, abstainers past 12 months (%)",,,,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, abstainers past 12 months (%), age-standardized)"
+who_gho_indicator_catalogue,833,SA_0000001414_ARCHIVED,row,rejected,GHO-02,"Alcohol, former drinkers (%)",,,,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, former drinkers (%), age-standardized)"
+who_gho_indicator_catalogue,838,SA_0000001417_ARCHIVED,row,rejected,GHO-02,"Alcohol, patterns of drinking score",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,849,GOE_Q006,IndicatorName,trimmed,WS-01 whitespace normalised,'National  health information system (HIS) policy or strategy',National health information system (HIS) policy or strategy,,,repeated spaces
+who_gho_indicator_catalogue,881,SA_0000001398_ARCHIVED,row,rejected,GHO-02,"Alcohol, consumption of pure alcohol by type of beverage (%)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,884,SA_0000001402_ARCHIVED,row,rejected,GHO-02,"Alcohol, estimate of five-year change in recorded per capita (15+) consumption 2006-2010",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,886,SA_0000001403_ARCHIVED,row,rejected,GHO-02,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,914,SA_0000001415_ARCHIVED,row,manual exception,EXC-01,,kept,manual,medium,Archived code with no live twin in this file; kept so the indicator is not lost
+who_gho_indicator_catalogue,915,SA_0000001416_ARCHIVED,row,rejected,GHO-02,"Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%)",,,,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%), age-standardized)"
+who_gho_indicator_catalogue,962,SA_0000001413_ARCHIVED,row,rejected,GHO-02,"Alcohol, consumers past 12 months (%)",,,,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, consumers past 12 months (%), age-standardized)"
+who_gho_indicator_catalogue,1014,SA_0000001457_ARCHIVED,row,rejected,GHO-02,"Liver cirrhosis, age-standardized death rates (15+), per 100,000 population",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1016,SA_0000001459_ARCHIVED,row,rejected,GHO-02,"Road traffic crash deaths, age-standardized death rates (15+), per 100,000 population",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1018,SA_0000001462_ARCHIVED,row,rejected,GHO-02,"Alcohol use disorders (15+), 12 month prevalence (%) with 95%",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1055,GOE_Q196,IndicatorName,trimmed,WS-01 whitespace normalised,'Country has  national policy or strategy regulating the use of big data in the health sector',Country has national policy or strategy regulating the use of big data in the health sector,,,repeated spaces
+who_gho_indicator_catalogue,1061,GOE_Q176,IndicatorName,trimmed,WS-01 whitespace normalised,'Which allows individuals to demand that their own data be corrected  when held in an EHR if it is known to be inaccurate',Which allows individuals to demand that their own data be corrected when held in an EHR if it is known to be inaccurate,,,repeated spaces
+who_gho_indicator_catalogue,1074,SA_0000001461_ARCHIVED,row,rejected,GHO-02,"Alcohol dependence (15+ ), 12-month prevalence (%) with 95%CI",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1076,SA_0000001692_ARCHIVED,row,rejected,GHO-02,Framework of national alcohol policy,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1088,SA_0000001470_ARCHIVED,row,rejected,GHO-02,"Alcohol-related road traffic crashes, per 100,000 population",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1089,GOE_Q173,IndicatorName,trimmed,WS-01 whitespace normalised,'Which governs the sharing of digital data between health professionals  in health services in other countries through the use of an EHR',Which governs the sharing of digital data between health professionals in health services in other countries through the use of an EHR,,,repeated spaces
+who_gho_indicator_catalogue,1096,SA_0000001695_ARCHIVED,row,rejected,GHO-02,"Cautions and arrests for public drunkenness, per 100,000 population",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1097,SA_0000001463_ARCHIVED,row,rejected,GHO-02,"Alcoholic psychosis, incidence, per 100,000",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1128,GOE_Q171,IndicatorName,trimmed,WS-01 whitespace normalised,"""To protect the privacy of individuals' health-related  data held in electronic format as an EHR""",To protect the privacy of individuals' health-related data held in electronic format as an EHR,,,repeated spaces
+who_gho_indicator_catalogue,1144,SA_0000001474_ARCHIVED,row,rejected,GHO-02,Alcoholic excise tax revenue as a per cent of government revenue,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1145,SA_0000001475_ARCHIVED,row,rejected,GHO-02,Annual revenues from alcohol excise tax in millions US$,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1146,SA_0000001477_ARCHIVED,row,rejected,GHO-02,Social costs of alcohol use in millions US$,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1147,SA_0000001510_ARCHIVED,row,rejected,GHO-02,Advertising restrictions on local radio,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1148,SA_0000001511_ARCHIVED,row,rejected,GHO-02,Advertising restrictions in print media,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1150,SA_0000001476_ARCHIVED,row,rejected,GHO-02,Alcohol expenditure as a per cent of total household expenditure,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1152,SA_0000001691_ARCHIVED,row,rejected,GHO-02,Central coordinating entity for alcohol policy implementation,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1154,SA_0000001693_ARCHIVED,row,rejected,GHO-02,Level of adoption of national alcohol policy,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1160,SA_0000001694_ARCHIVED,row,rejected,GHO-02,Sectors represented in national alcohol policy,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1161,SA_0000001696_ARCHIVED,row,rejected,GHO-02,Alcohol-related road traffic crashes with fatalities (% of all road traffic crashes with fatalities),,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1162,SA_0000001697_ARCHIVED,row,rejected,GHO-02,"Adopted written national policy on alcohol, year adopted",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1163,SA_0000001699_ARCHIVED,row,rejected,GHO-02,Age limits off-premise sales,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1166,SA_0000001719_ARCHIVED,row,rejected,GHO-02,Advertising restrictions on social media,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1176,SA_0000001516_ARCHIVED,row,rejected,GHO-02,Restrictions on product placement on national television,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1179,SA_0000001518_ARCHIVED,row,rejected,GHO-02,Age limits on-premise service,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1181,SA_0000001520_ARCHIVED,row,rejected,GHO-02,Legal blood alcohol concentration (BAC) limits,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1182,SA_0000001521_ARCHIVED,row,rejected,GHO-02,Random breath testing (RBT) use,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1189,SA_0000001507_ARCHIVED,row,rejected,GHO-02,Advertising restrictions on national television,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1190,SA_0000001509_ARCHIVED,row,rejected,GHO-02,Advertising restrictions on national radio,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1199,SA_0000001721_ARCHIVED,row,rejected,GHO-02,Importance of measures for enhancing compliance with age limits,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1200,SA_0000001502_ARCHIVED,row,rejected,GHO-02,Adopted written national policy on alcohol,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1201,SA_0000001503_ARCHIVED,row,rejected,GHO-02,Alcoholic beverage legally defined,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1202,SA_0000001506_ARCHIVED,row,rejected,GHO-02,National legislation to prevent illegal alcohol,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1204,SA_0000001508_ARCHIVED,row,rejected,GHO-02,Advertising restrictions on cable television,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1207,SA_0000001514_ARCHIVED,row,rejected,GHO-02,Advertising restrictions at point-of-sale,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1211,SA_0000001464_ARCHIVED,row,rejected,GHO-02,"Cautions and arrests for drink-driving, per 100,000 population",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1229,SA_0000001724_ARCHIVED,row,rejected,GHO-02,National guidelines for implementing effective community-based interventions,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1234,SA_0000001698_ARCHIVED,row,rejected,GHO-02,"Adopted written national policy on alcohol, year revised",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1243,SA_0000001512_ARCHIVED,row,rejected,GHO-02,Advertising restrictions at cinemas,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1244,SA_0000001515_ARCHIVED,row,rejected,GHO-02,Advertising restrictions on the internet,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1254,SA_0000001523_ARCHIVED,row,rejected,GHO-02,"Prices for alcoholic beverages (average, US$)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1256,SA_0000001528_ARCHIVED,row,rejected,GHO-02,Off-premise sales restrictions on outlet density,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1259,SA_0000001534_ARCHIVED,row,rejected,GHO-02,On-premise sales restrictions on outlet density,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1262,SA_0000001526_ARCHIVED,row,rejected,GHO-02,Off-premise sales restrictions on hours,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1263,SA_0000001527_ARCHIVED,row,rejected,GHO-02,Off-premise sales restrictions on places,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1270,SA_0000001517_ARCHIVED,row,rejected,GHO-02,Restrictions on product placement on cable television,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1286,SA_0000001529_ARCHIVED,row,rejected,GHO-02,Off-premise sales restrictions at specific events,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1287,SA_0000001530_ARCHIVED,row,rejected,GHO-02,Off-premise sales restrictions at petrol stations,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1289,SA_0000001531_ARCHIVED,row,rejected,GHO-02,On-premise sales restrictions on days,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1291,SA_0000001533_ARCHIVED,row,rejected,GHO-02,On-premise sales restrictions on places,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1297,SA_0000001532_ARCHIVED,row,rejected,GHO-02,On-premise sales restrictions on hours,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1299,SA_0000001535_ARCHIVED,row,rejected,GHO-02,On-premise sales restrictions at specific events,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1300,SA_0000001536_ARCHIVED,row,rejected,GHO-02,On-premise sales restrictions to intoxicated persons,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1301,SA_0000001537_ARCHIVED,row,rejected,GHO-02,Restrictions on sponsorship of sporting events,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1302,SA_0000001539_ARCHIVED,row,rejected,GHO-02,"Restrictions on sales promotion from producers (parties, events)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1312,RSUD_20,IndicatorName,trimmed,WS-01 whitespace normalised,'Confidentiality of health records on substance use disorders  protected by law',Confidentiality of health records on substance use disorders protected by law,,,repeated spaces
+who_gho_indicator_catalogue,1318,SA_0000001471_ARCHIVED,row,rejected,GHO-02,Alcohol-related road traffic crashes (% of all traffic crashes),,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1323,SA_0000001504_ARCHIVED,row,rejected,GHO-02,Alcohol use is banned,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1335,SA_0000001727_ARCHIVED,row,rejected,GHO-02,Sobriety checkpoints,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1337,SA_0000001728_ARCHIVED,row,rejected,GHO-02,Detection of marketing infringements,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1338,SA_0000001729_ARCHIVED,row,rejected,GHO-02,Penalties for marketing infringements,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1339,SA_0000001730_ARCHIVED,row,rejected,GHO-02,Price measures,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1340,SA_0000001720_ARCHIVED,row,rejected,GHO-02,Restrictions on product placement in films/movies,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1355,SA_0000001732_ARCHIVED,row,rejected,GHO-02,New types of alcoholic beverages emerging,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1357,SA_0000001733_ARCHIVED,row,rejected,GHO-02,"Consumer information about calories, additives, etc on containers",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1358,SA_0000001734_ARCHIVED,row,rejected,GHO-02,Number of standard alcoholic drinks displayed on containers,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1362,SA_0000001737_ARCHIVED,row,rejected,GHO-02,"Alcohol, regional per capita (15+) consumption (in litres of pure alcohol)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1363,SA_0000001740_ARCHIVED,row,rejected,GHO-02,Alcohol-attributable Years of Life Lost (YLL) score,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1368,SA_0000001548_ARCHIVED,row,rejected,GHO-02,Excise tax as a per cent of the total retail price for 1 litre of pure alcohol,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1369,SA_0000001551_ARCHIVED,row,rejected,GHO-02,Value-added tax (VAT) on alcohol (%),,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1371,SA_0000001554_ARCHIVED,row,rejected,GHO-02,Health warning labels on alcohol advertising,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1374,SA_0000001545_ARCHIVED,row,rejected,GHO-02,Licence required for retail sales,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1376,SA_0000001541_ARCHIVED,row,rejected,GHO-02,Restrictions on sales promotion from owners of pubs and bars (alcohol for free),,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1377,SA_0000001542_ARCHIVED,row,rejected,GHO-02,Government monopoly on production,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1378,SA_0000001550_ARCHIVED,row,rejected,GHO-02,Excise tax on alcoholic beverages,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1380,SA_0000001555_ARCHIVED,row,rejected,GHO-02,Health warning labels on alcohol containers,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1381,SA_0000001647_ARCHIVED,row,rejected,GHO-02,Awareness activities,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1384,SA_0000001722_ARCHIVED,row,rejected,GHO-02,Government support for community action,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1385,SA_0000001723_ARCHIVED,row,rejected,GHO-02,Community-based interventions involving stakeholders,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1386,SA_0000001725_ARCHIVED,row,rejected,GHO-02,National alcohol policy specifically involves young people activities,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1387,SA_0000001726_ARCHIVED,row,rejected,GHO-02,Penalties for drink driving,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1390,SA_0000001731_ARCHIVED,row,rejected,GHO-02,Level of taxation adjusted for inflation,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1393,SA_0000001735_ARCHIVED,row,rejected,GHO-02,Alcohol content displayed on containers,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1397,SA_0000001513_ARCHIVED,row,rejected,GHO-02,Advertising restrictions on billboards,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1400,SA_0000001525_ARCHIVED,row,rejected,GHO-02,Off-premise sales restrictions on days,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1411,SA_0000001742_ARCHIVED,row,rejected,GHO-02,"Alcohol-attributable fractions (15+), road traffic crash deaths (%)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1412,SA_0000001743_ARCHIVED,row,rejected,GHO-02,"Alcohol-attributable fractions, all-cause deaths (%)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1417,SA_0000001744_ARCHIVED,row,rejected,GHO-02,"Alcohol, regional prevalence of alcohol dependence (%)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1420,SA_0000001755_ARCHIVED,row,rejected,GHO-02,"15-19 years old heavy episodic drinkers (population), % with 95%CI",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1423,SA_0000001544_ARCHIVED,row,rejected,GHO-02,Licence required for production,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1424,SA_0000001547_ARCHIVED,row,rejected,GHO-02,Excise duty (average) per hectolitre in Euros,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1426,WHS10_7,IndicatorName,trimmed,WS-01 whitespace normalised,'Number of national population surveys -  adult health',Number of national population surveys - adult health,,,repeated spaces
+who_gho_indicator_catalogue,1431,SA_0000001739_ARCHIVED,row,rejected,GHO-02,"Alcohol, heavy episodic drinking (15+) past 30 days (%), age-standardized with 95%CI",,,,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, heavy episodic drinking (15+) past 30 days (%), age-standardized)"
+who_gho_indicator_catalogue,1435,SA_0000001753_ARCHIVED,row,manual exception,EXC-01,,kept,manual,medium,Archived code with no live twin in this file; kept so the indicator is not lost
+who_gho_indicator_catalogue,1437,SA_0000001688_ARCHIVED,row,rejected,GHO-02,Total (recorded+unrecorded) alcohol per capita (15+) consumption,,,,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, total per capita (15+) consumption (in litres of pure alcohol) (SDG Indicator 3.5.2), three-year average)"
+who_gho_indicator_catalogue,1438,SA_0000001553_ARCHIVED,row,rejected,GHO-02,Restrictions on alcohol use in public places,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1439,SA_0000001650_ARCHIVED,row,rejected,GHO-02,"Standard drink measures, in grams per unit",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1457,SA_0000001538_ARCHIVED,row,rejected,GHO-02,Restrictions on sponsorship of youth events,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1459,SA_0000001540_ARCHIVED,row,rejected,GHO-02,Restrictions on sales promotion from retailers (sales below cost),,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1461,SA_0000001543_ARCHIVED,row,rejected,GHO-02,Government monopoly on retail sales,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1463,SA_0000001546_ARCHIVED,row,rejected,GHO-02,Excise tax as a per cent of the retail price of alcoholic beverages,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1475,SA_0000001736_ARCHIVED,row,rejected,GHO-02,Action Plan for implementation of alcohol policy,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1477,SA_0000001741_ARCHIVED,row,rejected,GHO-02,"Alcohol-attributable fractions (15+), liver cirrhosis deaths (%)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1480,SA_0000001745_ARCHIVED,row,rejected,GHO-02,"Alcohol, regional prevalence of alcohol use disorders (%)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1481,SA_0000001746,IndicatorName,trimmed,WS-01 whitespace normalised,"'Alcohol, total  (recorded + unrecorded) per capita (15+) consumption with 95%CI, projections to 2025'","Alcohol, total (recorded + unrecorded) per capita (15+) consumption with 95%CI, projections to 2025",,,repeated spaces
+who_gho_indicator_catalogue,1482,SA_0000001746_ARCHIVED,IndicatorName,trimmed,WS-01 whitespace normalised,"'Alcohol, total  (recorded + unrecorded) per capita (15+) consumption with 95%CI, projections to 2025'","Alcohol, total (recorded + unrecorded) per capita (15+) consumption with 95%CI, projections to 2025",,,repeated spaces
+who_gho_indicator_catalogue,1482,SA_0000001746_ARCHIVED,row,rejected,GHO-02,"Alcohol, total  (recorded + unrecorded) per capita (15+) consumption with 95%CI, projections to 2025",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1483,SA_0000001747_ARCHIVED,row,rejected,GHO-02,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average with 95%CI",,,,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average)"
+who_gho_indicator_catalogue,1484,SA_0000001748_ARCHIVED,row,rejected,GHO-02,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1516,SA_0000001758_ARCHIVED,row,rejected,GHO-02,15-19 years old former drinkers (%),,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1518,SA_0000001764_ARCHIVED,row,rejected,GHO-02,Server training,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1533,SA_0000001768_ARCHIVED,row,rejected,GHO-02,Standard drink defined,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1540,SA_0000001773_ARCHIVED,row,rejected,GHO-02,National surveys on adult alcohol consumption,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1543,SA_0000001772_ARCHIVED,row,rejected,GHO-02,Clinical guidelines for brief interventions,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1547,SA_0000001777_ARCHIVED,row,rejected,GHO-02,Data collected on harm from alcohol at workplace,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1548,SA_0000001781_ARCHIVED,row,rejected,GHO-02,"15-years old any alcoholic beverage consumed in past 12 months, (%)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1551,TB_ret_nrel,IndicatorName,trimmed,WS-01 whitespace normalised,"'Previously treated  cases, excluding relapse'","Previously treated cases, excluding relapse",,,repeated spaces
+who_gho_indicator_catalogue,1560,WHS4_100,IndicatorName,trimmed,WS-01 whitespace normalised,'Diphtheria tetanus toxoid and pertussis third-dose\xa0 (DTP3) immunization coverage among 1-year-olds (%) (WUENIC)',Diphtheria tetanus toxoid and pertussis third-dose (DTP3) immunization coverage among 1-year-olds (%) (WUENIC),,,NBSP/zero-width
+who_gho_indicator_catalogue,1571,SA_0000001762_ARCHIVED,row,rejected,GHO-02,National guidelines for alcohol problem prevention and counselling at workplaces,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1572,SA_0000001765_ARCHIVED,row,rejected,GHO-02,Legal obligation for schools to include alcohol use prevention,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1574,SA_0000001766_ARCHIVED,row,rejected,GHO-02,Legal obligation for schools to interact with parents regarding education and well-being,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1575,SA_0000001770_ARCHIVED,row,rejected,GHO-02,Regular reports from national monitoring systems,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1590,TB_treatment_coverage,row,rejected,EXC-02,xxx,,,,"manual exception: Name is the placeholder 'xxx', no usable indicator description"
+who_gho_indicator_catalogue,1592,SA_0000001549_ARCHIVED,row,rejected,GHO-02,Duty paid or excise stamp on alcohol container,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1598,SA_0000001749_ARCHIVED,row,rejected,GHO-02,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1600,SA_0000001751_ARCHIVED,row,rejected,GHO-02,"Alcohol, average daily intake in grams among drinkers with 95%CI",,,,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, average daily intake in grams among drinkers, three-year average)"
+who_gho_indicator_catalogue,1602,SA_0000001752_ARCHIVED,row,rejected,GHO-02,"Alcohol, total (recorded + unrecorded) per capita (15+) consumption, projected estimates for 2016",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1603,SA_0000001754_ARCHIVED,row,rejected,GHO-02,"Alcohol, harmful use (15+), 12 month prevalence (%) with 95%CI",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1605,SA_0000001756_ARCHIVED,row,rejected,GHO-02,"15-19 years old heavy episodic drinkers (drinkers only), %",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1607,SA_0000001757_ARCHIVED,row,rejected,GHO-02,"15-19 years old abstainers, lifetime (%)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1608,SA_0000001759_ARCHIVED,row,rejected,GHO-02,"15-19 years old, current drinkers (%)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1609,SA_0000001760_ARCHIVED,row,rejected,GHO-02,15-19 years old total alcohol consumption in litres of pure alcohol,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1610,SA_0000001761_ARCHIVED,row,rejected,GHO-02,National guidelines for the prevention and reduction of alcohol-related harm in schools,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1611,SA_0000001763_ARCHIVED,row,rejected,GHO-02,Workplace representatives nationally involved to prevent and address alcohol-related harm,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1612,SA_0000001767_ARCHIVED,row,rejected,GHO-02,Legislation on alcohol testing at workplaces,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1614,SA_0000001769_ARCHIVED,row,rejected,GHO-02,National systems for monitoring alcohol consumption and harms,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1617,WHS10_6,IndicatorName,trimmed,WS-01 whitespace normalised,'Number of national population surveys -  HIV prevalence',Number of national population surveys - HIV prevalence,,,repeated spaces
+who_gho_indicator_catalogue,1629,SA_0000001786_ARCHIVED,row,rejected,GHO-02,"13-15-years old any alcoholic beverage consumed in past 30 days, (%)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1667,SA_0000001774_ARCHIVED,row,rejected,GHO-02,National surveys on youth alcohol consumption,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1668,SA_0000001775_ARCHIVED,row,rejected,GHO-02,National surveys on heavy espisodic drinking,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1670,SA_0000001776_ARCHIVED,row,rejected,GHO-02,Data collection on Foetal Alcohol Syndome,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1671,SA_0000001782_ARCHIVED,row,rejected,GHO-02,"15-years old first drink at 13 years or younger, (%)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1673,SA_0000001783_ARCHIVED,row,rejected,GHO-02,"15-years old any alcoholic beverage consumed in past 30 days, (%)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1675,SA_0000001788,IndicatorName,trimmed,WS-01 whitespace normalised,"'Alcohol-related road traffic crashes with fatalities, per 100,000  population'","Alcohol-related road traffic crashes with fatalities, per 100,000 population",,,repeated spaces
+who_gho_indicator_catalogue,1676,SA_0000001788_ARCHIVED,IndicatorName,trimmed,WS-01 whitespace normalised,"'Alcohol-related road traffic crashes with fatalities, per 100,000  population'","Alcohol-related road traffic crashes with fatalities, per 100,000 population",,,repeated spaces
+who_gho_indicator_catalogue,1676,SA_0000001788_ARCHIVED,row,rejected,GHO-02,"Alcohol-related road traffic crashes with fatalities, per 100,000  population",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1677,SA_0000001789_ARCHIVED,row,rejected,GHO-02,Alcohol-related crimes (% of all crimes),,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1686,WHS2_131,IndicatorName,trimmed,WS-01 whitespace normalised,'Age-standardized NCD mortality rate  (per 100 000 population)',Age-standardized NCD mortality rate (per 100 000 population),,,repeated spaces
+who_gho_indicator_catalogue,1712,SA_0000001771_ARCHIVED,row,rejected,GHO-02,Comprehensive and regular reporting of alcohol situation,,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1714,SA_0000001784_ARCHIVED,row,rejected,GHO-02,"15-years old, any alcoholic beverage consumed at least once a week, (%)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1715,SA_0000001787_ARCHIVED,row,rejected,GHO-02,"13-15-years old first drink before age 14, (%)",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1720,SA_0000001822_ARCHIVED,row,rejected,GHO-02,"Alcohol, total per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,,archived copy of a live indicator code; live code kept (identical name)
+who_gho_indicator_catalogue,1726,TOTENV_8,IndicatorName,trimmed,WS-01 whitespace normalised,"""Total environment  attributable deaths per 100'000 children under 5 years""",Total environment attributable deaths per 100'000 children under 5 years,,,repeated spaces
+who_gho_indicator_catalogue,1732,TOTENV_10,IndicatorName,trimmed,WS-01 whitespace normalised,"""Total environment  attributable DALYs per 100'000 children under 5 years""",Total environment attributable DALYs per 100'000 children under 5 years,,,repeated spaces
+who_gho_indicator_catalogue,1737,TOTENV_90,IndicatorName,trimmed,WS-01 whitespace normalised,'Total environment attributable DALYs  in children under 5 years',Total environment attributable DALYs in children under 5 years,,,repeated spaces
+who_gho_indicator_catalogue,1756,WSH_4,IndicatorName,trimmed,WS-01 whitespace normalised,"""Water, sanitation and hygiene  attributable deaths per 100'000 children under 5 years""","Water, sanitation and hygiene attributable deaths per 100'000 children under 5 years",,,repeated spaces
+who_gho_indicator_catalogue,1772,VIOLENCE_EXTENTIMP_ELDERCAREGIVER,IndicatorName,trimmed,WS-01 whitespace normalised,'Elder abuse: Extent of implementation  of caregiver-support programmes',Elder abuse: Extent of implementation of caregiver-support programmes,,,repeated spaces
+who_gho_indicator_catalogue,1773,VIOLENCE_EXTENTIMP_PARTNERVIOLPREVENTION,IndicatorName,trimmed,WS-01 whitespace normalised,'Intimate partner violence: Extent of implementation  of dating violence prevention programmes',Intimate partner violence: Extent of implementation of dating violence prevention programmes,,,repeated spaces
+who_gho_indicator_catalogue,1788,SDGROADAGE,IndicatorName,trimmed,WS-01 whitespace normalised,'Age-standardized road traffic  mortality (per 100 000 population)',Age-standardized road traffic mortality (per 100 000 population),,,repeated spaces
+who_gho_indicator_catalogue,1803,VIOLENCE_EXTENTIMP_ALLTYPES,IndicatorName,trimmed,WS-01 whitespace normalised,'Extent of implementation of  mental health services for victims of all types of violence',Extent of implementation of mental health services for victims of all types of violence,,,repeated spaces
+who_gho_indicator_catalogue,1819,SA_0000001818,IndicatorName,trimmed,WS-01 whitespace normalised,"'Alcohol, total\xa0 (recorded + unrecorded) per capita (15+) consumption, projections'","Alcohol, total (recorded + unrecorded) per capita (15+) consumption, projections",,,NBSP/zero-width
+who_gho_indicator_catalogue,1820,SA_0000001821_ARCHIVED,row,rejected,GHO-02,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol), three-year average)"
+who_gho_indicator_catalogue,1821,SA_0000001823_ARCHIVED,row,rejected,GHO-02,"Alcohol, tourist consumption (in litres of pure alcohol)",,,,"archived copy of a live indicator code; live code kept (older/different name; live name: Alcohol, tourist consumption (in litres of pure alcohol), three-year average)"
+who_gho_indicator_catalogue,1827,WSH_8,IndicatorName,trimmed,WS-01 whitespace normalised,"""Water, sanitation and hygiene  attributable DALYs per 100'000 children under 5 years""","Water, sanitation and hygiene attributable DALYs per 100'000 children under 5 years",,,repeated spaces
+who_gho_indicator_catalogue,1863,SHS_9,IndicatorName,trimmed,WS-01 whitespace normalised,"""Second-hand smoke  attributable deaths per 100'000 children under 5 years""",Second-hand smoke attributable deaths per 100'000 children under 5 years,,,repeated spaces
+who_gho_indicator_catalogue,1988,TB_e_inc_tbhiv_num,IndicatorName,trimmed,WS-01 whitespace normalised,"'Number of incident tuberculosis cases,  (HIV-positive cases)'","Number of incident tuberculosis cases, (HIV-positive cases)",,,repeated spaces
+who_gho_indicator_catalogue,2001,SHS_11,IndicatorName,trimmed,WS-01 whitespace normalised,"""Second-hand smoke  attributable DALYs per 100'000 children under 5 years""",Second-hand smoke attributable DALYs per 100'000 children under 5 years,,,repeated spaces
+who_gho_indicator_catalogue,2031,AIR_18,IndicatorName,trimmed,WS-01 whitespace normalised,"""Household air pollution  attributable DALYs per 100'000 children under 5 years""",Household air pollution attributable DALYs per 100'000 children under 5 years,,,repeated spaces
+who_gho_indicator_catalogue,2036,AIR_6,IndicatorName,trimmed,WS-01 whitespace normalised,"""Ambient air pollution  attributable deaths per 100'000 children under 5 years""",Ambient air pollution attributable deaths per 100'000 children under 5 years,,,repeated spaces
+who_gho_indicator_catalogue,2042,AIR_9,IndicatorName,trimmed,WS-01 whitespace normalised,'Ambient air pollution attributable DALYs  (per 100 000 population)',Ambient air pollution attributable DALYs (per 100 000 population),,,repeated spaces
+who_gho_indicator_catalogue,2060,CC_8,IndicatorName,trimmed,WS-01 whitespace normalised,"""Climate change  attributable DALYs per 100'000 children under 5 years""",Climate change attributable DALYs per 100'000 children under 5 years,,,repeated spaces
+who_gho_indicator_catalogue,2122,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,IndicatorName,trimmed,WS-01 whitespace normalised,"'Households  impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)'","Households impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,repeated spaces
+who_gho_indicator_catalogue,2157,TOBACCO_MPOWER_R_EARMARKED,IndicatorName,trimmed,WS-01 whitespace normalised,'Tobacco Raise taxes:  Reported use of earmarked tobacco taxes',Tobacco Raise taxes: Reported use of earmarked tobacco taxes,,,repeated spaces
+who_gho_indicator_catalogue,2183,AIR_71,row,rejected,GHO-03,"Archived, see AP_BOD_HIST mart",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2204,cpmowho,row,rejected,GHO-03,"Archived, see health inequality website",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2220,vbcg,row,rejected,GHO-03,"Archived, see health inequality website",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2260,Adult_curr_e-cig,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2279,uwgt5,row,rejected,GHO-03,"Archived, see health inequality website",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2304,Adult_daily_smokeless,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2343,AIR_14,IndicatorName,trimmed,WS-01 whitespace normalised,"""Household air pollution  attributable deaths per 100'000 children under 5 years""",Household air pollution attributable deaths per 100'000 children under 5 years,,,repeated spaces
+who_gho_indicator_catalogue,2384,Adult_curr_cig_smoking,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2394,AIR_72,row,rejected,GHO-03,"Archived, see AP_BOD_HIST mart",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2404,Adult_curr_tob_smoking,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2424,Adult_curr_tob_use,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2458,MALARIA_1STLINE_TREATED,IndicatorName,trimmed,WS-01 whitespace normalised,'Number of malaria cases treated with any first\xa0 line tx courses (including artemisinin-based combination therapies (ACTs))',Number of malaria cases treated with any first line tx courses (including artemisinin-based combination therapies (ACTs)),,,NBSP/zero-width
+who_gho_indicator_catalogue,2469,NCD_CHOL_MEANTOTALCHOL_A,IndicatorName,trimmed,WS-01 whitespace normalised,"'Mean total cholesterol,  age-standardized'","Mean total cholesterol, age-standardized",,,repeated spaces
+who_gho_indicator_catalogue,2471,Adult_nonsmoked_svy_title,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2489,bmi30wm,row,rejected,GHO-03,"Archived, see health inequality website",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2492,AIR_75,row,rejected,GHO-03,"Archived, see AP_BOD_HIST mart",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2512,vfull,row,rejected,GHO-03,"Archived, see health inequality website",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2540,NUTRITION_WH_2_NUM,IndicatorName,trimmed,WS-01 whitespace normalised,"'Wasting  among children under 5 years of age (weight-for-height <-2 SD), number (in thousands), survey-based estimates'","Wasting among children under 5 years of age (weight-for-height <-2 SD), number (in thousands), survey-based estimates",,,repeated spaces
+who_gho_indicator_catalogue,2563,fpsmowho,row,rejected,GHO-03,"Archived, see health inequality website",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2574,Adult_svy_age_range,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2592,MALARIA_TOTAL_CASES,IndicatorName,trimmed,WS-01 whitespace normalised,'Total number of\xa0 malaria cases (presumed + confirmed cases)',Total number of malaria cases (presumed + confirmed cases),,,NBSP/zero-width
+who_gho_indicator_catalogue,2598,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,IndicatorName,trimmed,WS-01 whitespace normalised,"'Chronic hepatitis C (HCV) cumulative treatment rate as percentage of total infected, including cured \xa0(%)'","Chronic hepatitis C (HCV) cumulative treatment rate as percentage of total infected, including cured (%)",,,NBSP/zero-width
+who_gho_indicator_catalogue,2601,Adult_nonsmoked_svy_yr,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2638,Adult_nonsmoked_national,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2672,Adult_svy_national,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2700,NCD_CHOL_MEANTOTALCHOL_C,IndicatorName,trimmed,WS-01 whitespace normalised,"'Mean total cholesterol,  crude'","Mean total cholesterol, crude",,,repeated spaces
+who_gho_indicator_catalogue,2784,GASP_ISOLATESTESTED_NUMBER,IndicatorName,trimmed,WS-01 whitespace normalised,'Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials testing  in Neisseria gonorrhoea isolates (WHO-GASP) (number)',Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials testing in Neisseria gonorrhoea isolates (WHO-GASP) (number),,,repeated spaces
+who_gho_indicator_catalogue,2792,sevwast5,row,rejected,GHO-03,"Archived, see health inequality website",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2794,MALARIA_IPTP3_COVERAGE,IndicatorName,trimmed,WS-01 whitespace normalised,'Pregnant women attending antenatal care\xa0 at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%)',Pregnant women attending antenatal care at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,NBSP/zero-width
+who_gho_indicator_catalogue,2814,Adult_daily_cig_smoking,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2817,Adult_daily_tob_use,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2824,Adult_daily_tob_smoking,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2826,Adult_daily_e-cig,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2840,vdpt,row,rejected,GHO-03,"Archived, see health inequality website",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2848,AIR_8,IndicatorName,trimmed,WS-01 whitespace normalised,'Ambient air pollution attributable DALYs  in children under 5 years',Ambient air pollution attributable DALYs in children under 5 years,,,repeated spaces
+who_gho_indicator_catalogue,2849,AIR_90,IndicatorName,trimmed,WS-01 whitespace normalised,"'Ambient air pollution attributable DALYs  (per 100 000 population, age-standardized)'","Ambient air pollution attributable DALYs (per 100 000 population, age-standardized)",,,repeated spaces
+who_gho_indicator_catalogue,2862,CC_6,IndicatorName,trimmed,WS-01 whitespace normalised,"""Climate change  attributable deaths per 100'000 children under 5 years""",Climate change attributable deaths per 100'000 children under 5 years,,,repeated spaces
+who_gho_indicator_catalogue,2920,Adult_curr_smokeless,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2945,Adult_nonsmoked_age_grp,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2968,PRISON_F1_TOBACCO_TOT,IndicatorName,trimmed,WS-01 whitespace normalised,'In-prison people who currently use tobacco  (number of prisoners)',In-prison people who currently use tobacco (number of prisoners),,,repeated spaces
+who_gho_indicator_catalogue,2970,vzdpt,row,rejected,GHO-03,"Archived, see health inequality website",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,2997,Adult_survey_title,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,3002,AIR_73,row,rejected,GHO-03,"Archived, see AP_BOD_HIST mart",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,3052,vmsl,row,rejected,GHO-03,"Archived, see health inequality website",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,3066,Adult_svy_yr,row,rejected,GHO-03,"Archived, see TOBACCO_INDICATOR",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,3071,AIR_74,row,rejected,GHO-03,"Archived, see AP_BOD_HIST mart",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,3083,NCD_CXCA_SCREENED_WITHIN_TIMEPERIOD,IndicatorName,trimmed,WS-01 whitespace normalised,'Prevalence of cervical cancer screening  among women aged 30-49 years (%)',Prevalence of cervical cancer screening among women aged 30-49 years (%),,,repeated spaces
+who_gho_indicator_catalogue,3094,vpolio,row,rejected,GHO-03,"Archived, see health inequality website",,,,"placeholder or stub name, not a real indicator description"
+who_gho_indicator_catalogue,77,IHR01,IndicatorName,flagged,NAME-01 single generic word,Legislation,,,,
+who_gho_indicator_catalogue,78,IHR04,IndicatorName,flagged,NAME-01 single generic word,Response,,,,
+who_gho_indicator_catalogue,79,IHR10,IndicatorName,flagged,NAME-01 single generic word,Zoonosis,,,,
+who_gho_indicator_catalogue,156,IHR05,IndicatorName,flagged,NAME-01 single generic word,Preparedness,,,,
+who_gho_indicator_catalogue,166,IHR03,IndicatorName,flagged,NAME-01 single generic word,Surveillance,,,,
+who_gho_indicator_catalogue,169,IHR12,IndicatorName,flagged,NAME-01 single generic word,Chemical,,,,
+who_gho_indicator_catalogue,357,IHR02,IndicatorName,flagged,NAME-01 single generic word,Coordination,,,,
+who_gho_indicator_catalogue,359,IHR08,IndicatorName,flagged,NAME-01 single generic word,Laboratory,,,,
+who_gho_indicator_catalogue,361,IHR13,IndicatorName,flagged,NAME-01 single generic word,Radionuclear,,,,
+who_gho_indicator_catalogue,914,SA_0000001415_ARCHIVED,IndicatorCode,flagged,"GHO-04 archived code with no live twin, kept",,,,,no live version exists in this file
+who_gho_indicator_catalogue,944,GOE_Q060,IndicatorName,flagged,NAME-01 single generic word,Effectiveness,,,,
+who_gho_indicator_catalogue,945,GOE_Q062,IndicatorName,flagged,NAME-01 single generic word,Demand,,,,
+who_gho_indicator_catalogue,946,GOE_Q064,IndicatorName,flagged,NAME-01 single generic word,Policy,,,,
+who_gho_indicator_catalogue,947,GOE_Q057,IndicatorName,flagged,NAME-01 single generic word,Capacity,,,,
+who_gho_indicator_catalogue,978,GOE_Q065,IndicatorName,flagged,NAME-01 single generic word,Priorities,,,,
+who_gho_indicator_catalogue,1103,GOE_Q059,IndicatorName,flagged,NAME-01 single generic word,Funding,,,,
+who_gho_indicator_catalogue,1105,GOE_Q063,IndicatorName,flagged,NAME-01 single generic word,Legal,,,,
+who_gho_indicator_catalogue,1191,RS_1845,IndicatorName,flagged,NAME-01 single generic word,Population,,,,
+who_gho_indicator_catalogue,1407,SA_0000001651,IndicatorName,flagged,NAME-01 single generic word,Monitoring,,,,
+who_gho_indicator_catalogue,1435,SA_0000001753_ARCHIVED,IndicatorCode,flagged,"GHO-04 archived code with no live twin, kept",,,,,no live version exists in this file
+who_gho_indicator_catalogue,1442,SA_0000001655,IndicatorName,flagged,NAME-01 single generic word,Counselling,,,,
+who_gho_indicator_catalogue,2162,IHRSPAR2_C03,IndicatorName,flagged,NAME-01 single generic word,Financing,,,,
+who_gho_indicator_catalogue,2556,IHRSPAR2_C04,IndicatorName,flagged,NAME-01 single generic word,Laboratory,,,,
+who_gho_indicator_catalogue,2832,IHRSPAR2_C05,IndicatorName,flagged,NAME-01 single generic word,Surveillance,,,,
+who_gho_indicator_catalogue,1621,TOBACCO_0000000361,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as O_Quitline
+who_gho_indicator_catalogue,2430,CHILDMORT10TO19,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as MORTADO
+who_gho_indicator_catalogue,1432,SA_0000001747,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as SA_0000001401
+who_gho_indicator_catalogue,2845,AIR_43,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as AIR_7
+who_gho_indicator_catalogue,2966,RADON_Q605,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as RADON_Q604
+who_gho_indicator_catalogue,2703,E17a_csr_ban,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as E15d_csr_ban
+who_gho_indicator_catalogue,2627,E6b_ban_display_pt_of_sale,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as E25_ban_display_pt_of_sale
+who_gho_indicator_catalogue,1750,TOBACCO_0000000369,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as O_Bup_sold
+who_gho_indicator_catalogue,1680,TOBACCO_0000000370,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as O_Bup_where
+who_gho_indicator_catalogue,2724,IHRSPAR2_C14,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as IHRSPAR_CAPACITY12
+who_gho_indicator_catalogue,476,MDG_0000000013,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as itnch
+who_gho_indicator_catalogue,1774,vita,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as WHS4_124
+who_gho_indicator_catalogue,2653,W21_emissions_quant_A,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as W21_emissions_A
+who_gho_indicator_catalogue,2937,WCO_UNCOLLABORATION_GROUPED_PER100,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as WCO_UNCOLLABORATION
+who_gho_indicator_catalogue,2416,cci,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as cci2030
+who_gho_indicator_catalogue,1810,TOTENV_5,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as TOTENV_1
+who_gho_indicator_catalogue,1687,WHS2_152,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as MDG_0000000016
+who_gho_indicator_catalogue,1735,TOTENV_3,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as TOTENV_6
+who_gho_indicator_catalogue,2633,EMFLIMITELECTRIC,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as EMFLIMITELECTRICLF
+who_gho_indicator_catalogue,1110,GOE_Q104_3,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as GOE_Q119_3
+who_gho_indicator_catalogue,879,RSUD_870,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as RSUD_880
+who_gho_indicator_catalogue,2231,MALARIA_EST_CASES,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as MALARIA002
+who_gho_indicator_catalogue,2127,MALARIA_EST_DEATHS,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as MALARIA003
+who_gho_indicator_catalogue,2597,NCD_CCS_SatTransFat,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as NCD_CCS_SatFat
+who_gho_indicator_catalogue,2936,NCD_CCS_PBCR,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as NCD_CCS_CancerRegNational
+who_gho_indicator_catalogue,2899,IHRSPAR2_C13,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as IHR11
+who_gho_indicator_catalogue,2359,IHRSPAR2_C06,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as IHR07
+who_gho_indicator_catalogue,1109,GOE_Q104_2,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as GOE_Q119_2
+who_gho_indicator_catalogue,2556,IHRSPAR2_C04,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as IHR08
+who_gho_indicator_catalogue,1124,GOE_Q153,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as GOE_Q131
+who_gho_indicator_catalogue,1125,GOE_Q155,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as GOE_Q133
+who_gho_indicator_catalogue,1113,GOE_Q132,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as GOE_Q154
+who_gho_indicator_catalogue,2884,E8_direct_ad_fines,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as E26_direct_ad_fines
+who_gho_indicator_catalogue,2877,E19_indirect_ad_fines,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as E27_indirect_ad_fines
+who_gho_indicator_catalogue,2063,CCO_WHS9_85,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as WHS9_85
+who_gho_indicator_catalogue,1630,SA_0000001790,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as SA_0000001649
+who_gho_indicator_catalogue,1624,TOBACCO_0000000367,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as O_NRT_sold
+who_gho_indicator_catalogue,1625,TOBACCO_0000000368,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as O_NRT_where
+who_gho_indicator_catalogue,1704,WHS6_140,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as HRH_06
+who_gho_indicator_catalogue,1576,WHS6_123,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as HRH_21
+who_gho_indicator_catalogue,1580,WHS6_518,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as HRH_12
+who_gho_indicator_catalogue,1577,WHS6_127,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as HRH_24
+who_gho_indicator_catalogue,88,HRH_23,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as HRH_09
+who_gho_indicator_catalogue,1579,WHS6_517,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as HRH_19
+who_gho_indicator_catalogue,12,HIV_0000000016,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as HIV_0000000015
+who_gho_indicator_catalogue,2898,WCO_CORESTAFFCPCP_NUM,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as WCO_CORESTAFFCPCP_PER100
+who_gho_indicator_catalogue,2009,W21_emissions_quant_B,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as W21_emissions_B
+who_gho_indicator_catalogue,1906,SDGOOP,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as WHS7_150
+who_gho_indicator_catalogue,1995,W4_pc_back_B,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as TOBACCO_0000000391
+who_gho_indicator_catalogue,1958,W2_pc_front_back_B,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as TOBACCO_0000000386
+who_gho_indicator_catalogue,1939,W3_pc_front_B,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as TOBACCO_0000000387
+who_gho_indicator_catalogue,1993,W26_plainSPACEpackaging_A,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as W26_plain_packaging_A
+who_gho_indicator_catalogue,2642,PRETERMBIRTH_RATE,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as WHS_PBR
+who_gho_indicator_catalogue,2293,IHRSPAR2_C15,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as IHRSPAR_CAPACITY13
+who_gho_indicator_catalogue,980,GOE_Q104_1,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as GOE_Q119_1
+who_gho_indicator_catalogue,1833,TOBACCO_0000000506,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as M_svy_national_youth
+who_gho_indicator_catalogue,2832,IHRSPAR2_C05,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as IHR03
+who_gho_indicator_catalogue,2297,GHE_YLD_NUMERIC,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as bfearly
+who_gho_indicator_catalogue,2302,GHE_DALY_NUMERIC,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as bfearly
+who_gho_indicator_catalogue,2312,GHE_DEATHS_NUMERIC,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as bfearly
+who_gho_indicator_catalogue,3045,GHE_YLL_NUMERIC,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as bfearly
+who_gho_indicator_catalogue,1745,tfr,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as WHS9_95
+who_gho_indicator_catalogue,2889,WCO_TOTALSTAFFCO_PER100,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as WCO_TOTALSTAFFCO_NUM
+who_gho_indicator_catalogue,792,O_Avail_hlthSPACEclin,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as O_Avail_hlth_clin
+who_gho_indicator_catalogue,1472,RSUD_340,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as RSUD_890
+who_gho_indicator_catalogue,1473,RSUD_350,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as RSUD_900
+who_gho_indicator_catalogue,2015,TB_c_newinc,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as TB_tot_newrel
+who_gho_indicator_catalogue,1647,TOBACCO_0000000371,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as O_Varen_sold
+who_gho_indicator_catalogue,1764,TOBACCO_0000000372,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as O_Varen_where
+who_gho_indicator_catalogue,1722,TOBACCO_0000000505,IndicatorName,flagged,"DUP-01 same name as another live code, both kept",,,,,same name as M_svy_yr_youth
+who_gho_indicator_catalogue,2635,HCF_UNREL_ELECTRICITY,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to HCF_REL_ELECTRICITY (99)
+who_gho_indicator_catalogue,95,FINPROTECTION_CATA_TOT_10_LEVEL_SH,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_CATA_TOT_25_LEVEL_SH (98)
+who_gho_indicator_catalogue,97,FINPROTECTION_CATA_TOT_25_LEVEL_MILLION,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_CATA_TOT_25_LEVEL_SH (96)
+who_gho_indicator_catalogue,185,FINPROTECTION_IMP_NP190_POP,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_NP_190_LEVEL_SH (97)
+who_gho_indicator_catalogue,16,EMFLIMITELECTRICRF,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to EMFLIMITELECTRICLF (97)
+who_gho_indicator_catalogue,2633,EMFLIMITELECTRIC,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to EMFLIMITELECTRICRF (97)
+who_gho_indicator_catalogue,70,FINPROTECTION_IMP_PG_310,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_PG_190 (98)
+who_gho_indicator_catalogue,1538,WHS6_148,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to HRH_33 (98)
+who_gho_indicator_catalogue,2036,AIR_6,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to AIR_10 (97)
+who_gho_indicator_catalogue,56,AIR_16,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to AIR_12 (96)
+who_gho_indicator_catalogue,2033,AIR_50,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to AIR_42 (96)
+who_gho_indicator_catalogue,2674,FINPROTECTION_IMP_NP215_POP,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_NP310_POP (97)
+who_gho_indicator_catalogue,2782,FINPROTECTION_IMP_NP365_POP,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_NP310_POP (98)
+who_gho_indicator_catalogue,2906,FINPROTECTION_IMP_P310_POP,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_NP310_POP (96)
+who_gho_indicator_catalogue,2410,FINPROTECTION_IMP_PG_215_STD,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_PG_310_STD (98)
+who_gho_indicator_catalogue,3016,FINPROTECTION_IMP_PG_365_STD,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_PG_310_STD (99)
+who_gho_indicator_catalogue,98,FINPROTECTION_CATA_TOT_25_POP,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_CATA_TOT_10_POP (98)
+who_gho_indicator_catalogue,119,FINPROTECTION_IMP_NP_310_LEVEL_MILLION,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_NP_190_LEVEL_MILLION (98)
+who_gho_indicator_catalogue,1554,WHS6_144,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to HRH_28 (98)
+who_gho_indicator_catalogue,2618,FINPROTECTION_IMP_NP_365_LEVEL_SH,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_NP_310_LEVEL_SH (98)
+who_gho_indicator_catalogue,2989,FINPROTECTION_IMP_NP_215_LEVEL_SH,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_NP_310_LEVEL_SH (97)
+who_gho_indicator_catalogue,3007,FINPROTECTION_IMP_P310_LEVEL_SH,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_NP_310_LEVEL_SH (96)
+who_gho_indicator_catalogue,441,LEAD_2,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to LEAD_1 (98)
+who_gho_indicator_catalogue,308,LEAD_4,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to LEAD_3 (98)
+who_gho_indicator_catalogue,341,M_def_2_text_youth,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to M_def_1_text_youth (96)
+who_gho_indicator_catalogue,340,M_def_2_text_adult,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to M_def_1_text_adult (96)
+who_gho_indicator_catalogue,502,GDO_q4x1x1_SQ001,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to GDO_q4x1x1_SQ002 (97)
+who_gho_indicator_catalogue,809,OCC_18,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to OCC_17 (96)
+who_gho_indicator_catalogue,814,OCC_4,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to OCC_3 (96)
+who_gho_indicator_catalogue,842,OCC_7,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to OCC_8 (97)
+who_gho_indicator_catalogue,1739,SA_0000001821,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to SA_0000001401 (99)
+who_gho_indicator_catalogue,1036,pncall,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to pncall3 (96)
+who_gho_indicator_catalogue,975,pnchome3,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to pnchome (97)
+who_gho_indicator_catalogue,1037,pnchome5,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to pnchome (98)
+who_gho_indicator_catalogue,2201,RADON_Q202,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to RADON_Q201 (96)
+who_gho_indicator_catalogue,1290,SA_0000001532,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to SA_0000001526 (96)
+who_gho_indicator_catalogue,1260,SA_0000001535,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to SA_0000001529 (97)
+who_gho_indicator_catalogue,1285,SA_0000001528,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to SA_0000001534 (97)
+who_gho_indicator_catalogue,1288,SA_0000001531,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to SA_0000001525 (96)
+who_gho_indicator_catalogue,1298,SA_0000001533,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to SA_0000001527 (96)
+who_gho_indicator_catalogue,1636,WHS9_94,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to WHS10_8 (98)
+who_gho_indicator_catalogue,1891,UNICEF_ORS,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to WHS4_107 (98)
+who_gho_indicator_catalogue,2619,VACCINECOVERAGE_DTP1,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to WHS4_100 (96)
+who_gho_indicator_catalogue,2029,WHOSIS_000013,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TOBACCO_0000000344 (96)
+who_gho_indicator_catalogue,1874,W11_outside_pack_B,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TOBACCO_0000000392 (99)
+who_gho_indicator_catalogue,1672,SA_0000001783,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to SA_0000001786 (98)
+who_gho_indicator_catalogue,1888,WSH_7,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to WSH_3 (96)
+who_gho_indicator_catalogue,1816,W14_harm_effects_B,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TOBACCO_0000000393 (99)
+who_gho_indicator_catalogue,1799,SA_0000001795,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to SA_0000001794 (96)
+who_gho_indicator_catalogue,1682,TOBACCO_0000000387,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TOBACCO_0000000386 (96)
+who_gho_indicator_catalogue,1939,W3_pc_front_B,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TOBACCO_0000000386 (96)
+who_gho_indicator_catalogue,1831,TOBACCO_0000000391,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TOBACCO_0000000387 (96)
+who_gho_indicator_catalogue,1958,W2_pc_front_back_B,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TOBACCO_0000000387 (96)
+who_gho_indicator_catalogue,1995,W4_pc_back_B,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TOBACCO_0000000387 (96)
+who_gho_indicator_catalogue,1736,TOTENV_7,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TOTENV_70 (97)
+who_gho_indicator_catalogue,1737,TOTENV_90,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TOTENV_70 (96)
+who_gho_indicator_catalogue,1732,TOTENV_10,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TOTENV_8 (96)
+who_gho_indicator_catalogue,1805,TOTENV_11,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TOTENV_12 (96)
+who_gho_indicator_catalogue,1834,TOTENV_4,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TOTENV_2 (97)
+who_gho_indicator_catalogue,1835,TOTENV_9,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TOTENV_7 (96)
+who_gho_indicator_catalogue,1824,WSH_10,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to WSH_30 (96)
+who_gho_indicator_catalogue,1827,WSH_8,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to WSH_4 (97)
+who_gho_indicator_catalogue,1769,uweight5,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to uweight3 (98)
+who_gho_indicator_catalogue,1887,WSH_6,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to WSH_2 (97)
+who_gho_indicator_catalogue,1857,W19_colours_numbers_C,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to W19_colours_numbers_B (97)
+who_gho_indicator_catalogue,1994,W3_pc_front_C,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to W2_pc_front_back_C (96)
+who_gho_indicator_catalogue,2000,SHS_10,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to SHS_8 (96)
+who_gho_indicator_catalogue,2001,SHS_11,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to SHS_9 (96)
+who_gho_indicator_catalogue,1922,SP_DYN_MRBF18,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to SP_DYN_MRBF15 (99)
+who_gho_indicator_catalogue,1919,SHS_3,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to SHS_2 (98)
+who_gho_indicator_catalogue,1969,W21_emissions_B,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to W21_emissions_quant_C (97)
+who_gho_indicator_catalogue,2009,W21_emissions_quant_B,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to W21_emissions_quant_C (97)
+who_gho_indicator_catalogue,1956,W23_emissions_front_back_B,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to W23_emissions_front_back_C (96)
+who_gho_indicator_catalogue,2019,W26_plain_packaging_B,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to W26_plain_packaging_C (98)
+who_gho_indicator_catalogue,2024,wast5,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to wast3 (98)
+who_gho_indicator_catalogue,2005,stunt5,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to stunt3 (98)
+who_gho_indicator_catalogue,2343,AIR_14,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to AIR_18 (97)
+who_gho_indicator_catalogue,2848,AIR_8,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to AIR_4 (96)
+who_gho_indicator_catalogue,2849,AIR_90,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to AIR_50 (97)
+who_gho_indicator_catalogue,2048,anc45,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to anc15 (96)
+who_gho_indicator_catalogue,2862,CC_6,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to CC_8 (96)
+who_gho_indicator_catalogue,2105,E27_indirect_ad_fines,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to E26_direct_ad_fines (98)
+who_gho_indicator_catalogue,2877,E19_indirect_ad_fines,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to E26_direct_ad_fines (98)
+who_gho_indicator_catalogue,2884,E8_direct_ad_fines,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to E27_indirect_ad_fines (98)
+who_gho_indicator_catalogue,2142,FINPROTECTION_IMP_P_365_LEVEL_MILLION,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_P310_LEVEL_MILLION (98)
+who_gho_indicator_catalogue,2780,FINPROTECTION_IMP_P190_LEVEL_MILLION,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_P310_LEVEL_MILLION (98)
+who_gho_indicator_catalogue,2901,FINPROTECTION_IMP_P_215_LEVEL_MILLION,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_P310_LEVEL_MILLION (98)
+who_gho_indicator_catalogue,2155,TB_cc_prct_Q1,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TB_cc_prct_Q5 (97)
+who_gho_indicator_catalogue,2273,TB_cc_prct_Q4,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TB_cc_prct_Q5 (96)
+who_gho_indicator_catalogue,2560,TB_cc_prct_Q2,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TB_cc_prct_Q5 (96)
+who_gho_indicator_catalogue,2961,TB_cc_prct_Q3,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TB_cc_prct_Q5 (96)
+who_gho_indicator_catalogue,2249,FINPROTECTION_IMP_BNLFHU_P_HH,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_BNLFHU_FURIMP_HH (97)
+who_gho_indicator_catalogue,2603,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100 (97)
+who_gho_indicator_catalogue,2395,FINPROTECTION_IMP_NP_365_LEVEL_MILLION,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_P_365_LEVEL_MILLION (97)
+who_gho_indicator_catalogue,2402,FINPROTECTION_IMP_P_365_LEVEL_SH,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_P_365_LEVEL_MILLION (96)
+who_gho_indicator_catalogue,2982,TB_ps_prev_bc_100k_bysex_sp,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TB_ps_prev_bc_100k_sp (97)
+who_gho_indicator_catalogue,2513,FINPROTECTION_IMP_P215_POP,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_P365_POP (98)
+who_gho_indicator_catalogue,2783,FINPROTECTION_IMP_P190_POP,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_P365_POP (97)
+who_gho_indicator_catalogue,2505,PRISON_D4_HEPC_DIAG_TOT,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to PRISON_D4_HEPB_DIAG_TOT (98)
+who_gho_indicator_catalogue,2834,HEMOGLOBINLEVEL_NONPREGNANT_MEAN,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to HEMOGLOBINLEVEL_PREGNANT_MEAN (97)
+who_gho_indicator_catalogue,2830,NUTRITION_ANAEMIA_PREGNANT_PREV,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to NUTRITION_ANAEMIA_NONPREGNANT_PREV (96)
+who_gho_indicator_catalogue,2391,HEPATITIS_HCV_PREVALENCE_PER100,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to HEPATITIS_HBV_PREVALENCE_PER100 (97)
+who_gho_indicator_catalogue,3003,FINPROTECTION_IMP_NPRELPL_POP,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_PRELPL_POP (97)
+who_gho_indicator_catalogue,2698,GASPRSCFM,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to GASPRSCRO (97)
+who_gho_indicator_catalogue,2371,FINPROTECTION_IMP_PREL_LEVEL_MILLION,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_NP_REL_LEVEL_MILLION (98)
+who_gho_indicator_catalogue,2494,FINPROTECTION_IMP_NP_REL_LEVEL_SH,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_NP_REL_LEVEL_MILLION (97)
+who_gho_indicator_catalogue,2575,NUTRITION_ANAEMIA_NONPREGNANT_NUM,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to NUTRITION_ANAEMIA_PREGNANT_NUM (97)
+who_gho_indicator_catalogue,2576,FINPROTECTION_IMP_PREL_LEVEL_SH,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_PREL_LEVEL_MILLION (97)
+who_gho_indicator_catalogue,2591,HEPATITIS_HCV_DIAGNOSED_NUM,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to HEPATITIS_HBV_DIAGNOSED_NUM (96)
+who_gho_indicator_catalogue,2730,TB_cc_prct,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TB_cc_prct_DSTB (98)
+who_gho_indicator_catalogue,2908,TB_cc_prct_DRTB,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TB_cc_prct_DSTB (99)
+who_gho_indicator_catalogue,2602,FINPROTECTION_IMP_NP_215_LEVEL_MILLION,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_NP_365_LEVEL_MILLION (98)
+who_gho_indicator_catalogue,2535,HEPATITIS_HCV_DEATHS_NUM,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to HEPATITIS_HBV_DEATHS_NUM (96)
+who_gho_indicator_catalogue,2890,FINPROTECTION_IMP_P_215_LEVEL_SH,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_P_365_LEVEL_SH (98)
+who_gho_indicator_catalogue,2995,FINPROTECTION_IMP_P190_LEVEL_SH,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to FINPROTECTION_IMP_P_365_LEVEL_SH (97)
+who_gho_indicator_catalogue,2861,CC_5,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to CC_7 (96)
+who_gho_indicator_catalogue,2712,TB_ps_prev_bc_100k_bysex,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TB_ps_prev_bc_100k (97)
+who_gho_indicator_catalogue,2983,TAXBEV_EXCISE_UNIFORMTIERED_NONALCOHOLIC,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to TAXBEV_EXCISE_UNIFORMTIERED_ALCOHOLIC (97)
+who_gho_indicator_catalogue,2805,IHRSPAR2_C08,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to IHRSPAR_CAPACITY09 (98)
+who_gho_indicator_catalogue,2977,R_admin_covert_marking,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to R_admin_overt_marking (99)
+who_gho_indicator_catalogue,3033,PRISON_B11_VACPREV_HEPB,IndicatorName,flagged,FUZZ-01 near-duplicate name (ratio >= 96),,,,,similar to PRISON_B11_VACPREV_HEPA (97)
+who_gho_indicator_catalogue,11,HIV_0000000015,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,12,HIV_0000000016,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,18,EQ_CONDOMUSE,disease_tags,synonym mapped,DIS-02 synonym rules,AIDS,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,23,HIV_0000000006,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,26,HIV_0000000020,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,27,HIV_0000000021,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,30,HIV_ARTCOVERAGE,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,100,HIV_0000000001,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,116,HIV_0000000026,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,173,MENING_3,disease_tags,synonym mapped,DIS-02 synonym rules,meningitis,Meningococcal disease,regex,high,
+who_gho_indicator_catalogue,259,MENING_1,disease_tags,synonym mapped,DIS-02 synonym rules,meningitis,Meningococcal disease,regex,high,
+who_gho_indicator_catalogue,260,MENING_2,disease_tags,synonym mapped,DIS-02 synonym rules,meningitis,Meningococcal disease,regex,high,
+who_gho_indicator_catalogue,421,MDG_0000000018,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,421,MDG_0000000018,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,422,MDG_0000000019,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,423,MDG_0000000020,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,464,MDG_0000000021,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,465,MDG_0000000024,disease_tags,synonym mapped,DIS-02 synonym rules,Tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,467,MDG_0000000033,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,481,MDG_0000000017,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,481,MDG_0000000017,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,482,MDG_0000000022,disease_tags,synonym mapped,DIS-02 synonym rules,Tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,528,MDG_0000000023,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,529,MDG_0000000029,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,539,MDG_0000000034,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,547,MDG_0000000031,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,550,RSUD_41,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,558,RSUD_42,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,684,MDG_0000000030,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,706,RSUD_620,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,706,RSUD_620,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,929,poliov,disease_tags,synonym mapped,DIS-02 synonym rules,Polio,Poliomyelitis,regex,high,
+who_gho_indicator_catalogue,1485,WHS2_138,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,1496,WHS3_522,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1501,WHS3_47,disease_tags,synonym mapped,DIS-02 synonym rules,Meningitis,Meningococcal disease,regex,high,
+who_gho_indicator_catalogue,1502,WHS3_51,disease_tags,synonym mapped,DIS-02 synonym rules,H5N1,Avian influenza A(H5N1),regex,high,
+who_gho_indicator_catalogue,1514,WHS4_117,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,1524,TB_new_snuoth,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1534,WHS4_544,disease_tags,synonym mapped,DIS-02 synonym rules,Polio,Poliomyelitis,regex,high,
+who_gho_indicator_catalogue,1535,WHS4_99,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,1589,TB_tot_newrel,disease_tags,synonym mapped,DIS-02 synonym rules,Tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1617,WHS10_6,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,1691,WHS2_170,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,1696,WHS3_54,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1744,TB_rr_mdr,disease_tags,synonym mapped,DIS-02 synonym rules,MDR-TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1766,UHC_TB_DT,disease_tags,synonym mapped,DIS-02 synonym rules,Tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1775,SDGHIV1524,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,1851,SDGHEPHBSAGPRV,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,1904,SDGHIV,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,1927,TB_c_mdr_tsr,disease_tags,synonym mapped,DIS-02 synonym rules,Tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1928,TB_effective_treatment_coverage,disease_tags,synonym mapped,DIS-02 synonym rules,Tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1929,TB_hivtest_pct,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,1929,TB_hivtest_pct,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1946,TB_c_dst_rlt_new_pct,disease_tags,synonym mapped,DIS-02 synonym rules,MDR-TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1947,TB_c_new_tsr,disease_tags,synonym mapped,DIS-02 synonym rules,Tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1948,TB_c_tbhiv_tsr,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,1948,TB_c_tbhiv_tsr,disease_tags,synonym mapped,DIS-02 synonym rules,Tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1949,TB_e_inc_num_014,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1950,TB_e_inc_tbhiv_100k,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,1950,TB_e_inc_tbhiv_100k,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1951,TB_e_mdr_num,disease_tags,synonym mapped,DIS-02 synonym rules,MDR-TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1952,TB_e_prev_num,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1953,TB_mdr,disease_tags,synonym mapped,DIS-02 synonym rules,MDR-TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1983,TB_c_lab_sm_100k,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1984,TB_c_notified,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1985,TB_c_ret_tsr,disease_tags,synonym mapped,DIS-02 synonym rules,Tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1986,TB_c_xdr_tsr,disease_tags,synonym mapped,DIS-02 synonym rules,Tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1987,TB_conf_mdr_tx_pct,disease_tags,synonym mapped,DIS-02 synonym rules,MDR-TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1988,TB_e_inc_tbhiv_num,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,1988,TB_e_inc_tbhiv_num,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1989,TB_hiv_art_pct,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,1989,TB_hiv_art_pct,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1990,TB_hiv_cpt_pct,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,1990,TB_hiv_cpt_pct,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,1991,TB_hivtest_pos_pct,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,1991,TB_hivtest_pos_pct,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2006,TB_1,disease_tags,synonym mapped,DIS-02 synonym rules,Tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2007,TB_c_dst_rlt_ret_pct,disease_tags,synonym mapped,DIS-02 synonym rules,MDR-TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2008,TB_c_lab_cul_5m,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2013,TB_c_mdr_tx,disease_tags,synonym mapped,DIS-02 synonym rules,MDR-TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2014,TB_c_new_snep_tsr,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2015,TB_c_newinc,disease_tags,synonym mapped,DIS-02 synonym rules,Tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2016,TB_e_inc_num,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2017,TB_e_mort_exc_tbhiv_num,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,2017,TB_e_mort_exc_tbhiv_num,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2113,PRISON_D4_HIV_DIAG_TOT,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,2120,TB_cc_prct_Q5,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2125,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2126,HEPATITIS_HCV_INFECTIONS_NEW_NUM,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2139,HIV_VIRALLOADSUPPRESSED,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,2144,HEPB_HBSAG_CARRIER,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2145,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2150,TB_notif_num,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2155,TB_cc_prct_Q1,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2168,PRISON_D4_MDRTB_DIAG_TOT,disease_tags,synonym mapped,DIS-02 synonym rules,MDR-TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2172,TB_ps_prev_bc_100k_sp,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2186,PRISON_D4_HEPB_DIAG_TOT,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2202,HEPATITIS_HBV_LIVINGWITH_NUM,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2223,PRISON_D4_TB_DIAG_TOT,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2235,TB_e_inc_rr_num,disease_tags,synonym mapped,DIS-02 synonym rules,Tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2239,HIV_0000000028,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,2243,HEPATITIS_HCV_LIVINGWITH_NUM,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2247,TB_Notification_agesex_num,disease_tags,synonym mapped,DIS-02 synonym rules,tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2259,HEPATITIS_HBV_PREVALENCE_PER100,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2266,TB_notif_num_newrel_ep,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2273,TB_cc_prct_Q4,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2288,HIV_VIRALLOADSUPPRESSEDART,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,2298,HHS_LAWPOLICY,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,2298,HHS_LAWPOLICY,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2311,HIV_0000000027,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,2360,VACCINECOVERAGE_IPV1,disease_tags,synonym mapped,DIS-02 synonym rules,polio,Poliomyelitis,regex,high,
+who_gho_indicator_catalogue,2368,TB_ps_prev_bc_100k_byagegroup,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2377,HEPATITIS_HCV_TREATMENT_INITIATED_NUM,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2379,HEPATITIS_HBV_DIAGNOSED_NUM,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2381,HEP_TEST_TREAT_NUM_VOLTRON,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2383,TB_cc_prct_DSTB,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2385,TB_notif_num_agesex,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2391,HEPATITIS_HCV_PREVALENCE_PER100,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2398,HEPATITIS_HBV_DEATHS_NUM,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2419,TB_ps_prev_bc_100k,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2423,HEP_OVERVIEW_VOLTRON,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2439,HEPATITIS_HCV_TESTING_HIV_PERCENT,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,2439,HEPATITIS_HCV_TESTING_HIV_PERCENT,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2447,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,2447,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2477,TB_rdst_num_prct,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2505,PRISON_D4_HEPC_DIAG_TOT,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2532,HEP_EMTCT_VOLTRON,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2535,HEPATITIS_HCV_DEATHS_NUM,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2555,HEP_LAWPOLICY,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2560,TB_cc_prct_Q2,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2571,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2581,TB_drs_rr_prct,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2591,HEPATITIS_HCV_DIAGNOSED_NUM,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2598,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2603,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2620,HEPATITIS_HCV_TESTING_PWID_PERCENT,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,2620,HEPATITIS_HCV_TESTING_PWID_PERCENT,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2637,HIV_STATUSKNOWNHIV,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,2664,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2668,TB_ps_prev_bc_100k_byagegroup_sp,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2699,HEPATITIS_HCV_TREATMENT_HIV_PERCENT,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,2699,HEPATITIS_HCV_TREATMENT_HIV_PERCENT,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2712,TB_ps_prev_bc_100k_bysex,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2715,R_afford_inflation_adjusted_price_ppp,country_mentions,detected,CTRY-05 country named in indicator,,United States,text scan,,check for false positive
+who_gho_indicator_catalogue,2716,HEPATITIS_DEATHS_RATE,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2717,HIV_POSITIVITY,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,2730,TB_cc_prct,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2797,HIV_STATUSKNOWNART,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,2836,VACCINECOVERAGE_MENA_C,disease_tags,synonym mapped,DIS-02 synonym rules,Meningococc,Meningococcal disease,regex,high,
+who_gho_indicator_catalogue,2907,HEPATITIS_HBV_TREATMENT_NUM,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2908,TB_cc_prct_DRTB,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2930,TB_c_nrr_tsr,disease_tags,synonym mapped,DIS-02 synonym rules,Tubercul,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2943,HEPATITIS_DEATHS_NUM,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2947,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2961,TB_cc_prct_Q3,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2963,TB_notif_num_labconf,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2980,HEP_TEST_TREAT_PCT_VOLTRON,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,2982,TB_ps_prev_bc_100k_bysex_sp,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,2996,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,3015,PRISON_B11_VACPREV_HEPA,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,3033,PRISON_B11_VACPREV_HEPB,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,3055,HIV_0000000029,disease_tags,synonym mapped,DIS-02 synonym rules,HIV,HIV/AIDS,regex,high,
+who_gho_indicator_catalogue,3056,HEPATITIS_HCV_TREATMENT_CUM_NUM,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,3057,TB_notif_num_newrel_clindx,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,3075,TB_sb,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,3087,HEP_GAM_VOLTRON,disease_tags,synonym mapped,DIS-02 synonym rules,Hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,3091,TB_rdst_num,disease_tags,synonym mapped,DIS-02 synonym rules,TB,Tuberculosis,regex,high,
+who_gho_indicator_catalogue,3097,HEPATITIS_HBV_INFECTIONS_NEW_NUM,disease_tags,synonym mapped,DIS-02 synonym rules,hepatitis,Viral hepatitis,regex,high,
+who_gho_indicator_catalogue,0,-,all text fields,step run,STEP-RUN 1 standardize country names,,,,,12166 text cells scanned in 9 columns; 1 of 2910 rows name a country; canonical names + ISO3 in scan_countries/scan_country_iso3
+who_gho_indicator_catalogue,0,-,all text fields,step run,STEP-RUN 2 fuzzy matching,,,,,814 short text cells fuzzy-tested against country names (accept >= 88 and gap >= 6); 0 rows had a fuzzy hit
+who_gho_indicator_catalogue,0,-,all text fields,step run,STEP-RUN 3 disease synonyms,,,,,218 of 2910 rows mention a disease; canonical names in scan_diseases
+who_gho_indicator_catalogue,0,-,manual_exceptions.csv,step run,STEP-RUN 4 manual exceptions,,,,,3 exception entries exist for this dataset; 3 applied in this run
+who_gho_indicator_catalogue,0,-,rows,step run,STEP-RUN 5 rejected rows and decisions,,,,,189 rows rejected; 653 log entries (including this one)

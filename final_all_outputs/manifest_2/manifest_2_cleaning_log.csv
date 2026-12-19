@@ -1,0 +1,779 @@
+dataset,source_row,key,field,action,rule,old_value,new_value,method,confidence,note
+manifest_2,1,header,header,repaired,HDR-01 header fused with first record,"retrieved_at_utc,source,url,filename,description,format2026-...","retrieved_at_utc,source,url,filename,description,format",,,first record recovered as data row 1
+manifest_2,1,header,header,manual exception,EXC-01,"retrieved_at_utc,source,url,filename,description,format2026-...","retrieved_at_utc,source,url,filename,description,format",manual,high,Header and first record were fused with no line break; split at the first ISO timestamp
+manifest_2,2,who_don_listing.json,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:00:49.313090+00:00,2026-12-15T16:00:49.313090Z,,,
+manifest_2,2,who_don_listing.json,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,3,who_don_listing.json,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:04.962940+00:00,2026-12-15T16:30:04.962940Z,,,
+manifest_2,3,who_don_listing.json,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,4,who_report_0001.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:05.844473+00:00,2026-12-15T16:30:05.844473Z,,,
+manifest_2,4,who_report_0001.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,5,who_report_0002.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:08.941334+00:00,2026-12-15T16:30:08.941334Z,,,
+manifest_2,5,who_report_0002.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,6,who_report_0003.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:10.735591+00:00,2026-12-15T16:30:10.735591Z,,,
+manifest_2,6,who_report_0003.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,7,who_report_0004.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:13.774455+00:00,2026-12-15T16:30:13.774455Z,,,
+manifest_2,7,who_report_0004.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,8,who_report_0005.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:16.025380+00:00,2026-12-15T16:30:16.025380Z,,,
+manifest_2,8,who_report_0005.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,9,who_report_0006.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:17.875679+00:00,2026-12-15T16:30:17.875679Z,,,
+manifest_2,9,who_report_0006.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,10,who_report_0007.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:20.258996+00:00,2026-12-15T16:30:20.258996Z,,,
+manifest_2,10,who_report_0007.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,11,who_report_0008.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:22.515092+00:00,2026-12-15T16:30:22.515092Z,,,
+manifest_2,11,who_report_0008.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,12,who_report_0009.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:24.267535+00:00,2026-12-15T16:30:24.267535Z,,,
+manifest_2,12,who_report_0009.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,13,who_report_0010.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:26.432750+00:00,2026-12-15T16:30:26.432750Z,,,
+manifest_2,13,who_report_0010.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,14,who_report_0011.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:28.598771+00:00,2026-12-15T16:30:28.598771Z,,,
+manifest_2,14,who_report_0011.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,15,who_report_0012.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:30.998547+00:00,2026-12-15T16:30:30.998547Z,,,
+manifest_2,15,who_report_0012.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,16,who_report_0013.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:33.752657+00:00,2026-12-15T16:30:33.752657Z,,,
+manifest_2,16,who_report_0013.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,17,who_report_0014.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:36.020553+00:00,2026-12-15T16:30:36.020553Z,,,
+manifest_2,17,who_report_0014.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,18,who_report_0015.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:38.199368+00:00,2026-12-15T16:30:38.199368Z,,,
+manifest_2,18,who_report_0015.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,19,who_report_0016.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:40.351662+00:00,2026-12-15T16:30:40.351662Z,,,
+manifest_2,19,who_report_0016.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,20,who_report_0017.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:42.457927+00:00,2026-12-15T16:30:42.457927Z,,,
+manifest_2,20,who_report_0017.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,21,who_report_0018.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:44.794233+00:00,2026-12-15T16:30:44.794233Z,,,
+manifest_2,21,who_report_0018.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,22,who_report_0019.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:46.624645+00:00,2026-12-15T16:30:46.624645Z,,,
+manifest_2,22,who_report_0019.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,23,who_report_0020.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:48.488108+00:00,2026-12-15T16:30:48.488108Z,,,
+manifest_2,23,who_report_0020.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,24,who_report_0021.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:50.799889+00:00,2026-12-15T16:30:50.799889Z,,,
+manifest_2,24,who_report_0021.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,25,who_report_0022.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:53.172432+00:00,2026-12-15T16:30:53.172432Z,,,
+manifest_2,25,who_report_0022.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,26,who_report_0023.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:55.721181+00:00,2026-12-15T16:30:55.721181Z,,,
+manifest_2,26,who_report_0023.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,27,who_report_0024.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:30:57.983766+00:00,2026-12-15T16:30:57.983766Z,,,
+manifest_2,27,who_report_0024.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,28,who_report_0025.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:00.826278+00:00,2026-12-15T16:31:00.826278Z,,,
+manifest_2,28,who_report_0025.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,29,who_report_0026.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:03.320073+00:00,2026-12-15T16:31:03.320073Z,,,
+manifest_2,29,who_report_0026.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,30,who_report_0027.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:05.127085+00:00,2026-12-15T16:31:05.127085Z,,,
+manifest_2,30,who_report_0027.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,31,who_report_0028.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:07.314469+00:00,2026-12-15T16:31:07.314469Z,,,
+manifest_2,31,who_report_0028.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,32,who_report_0029.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:09.377173+00:00,2026-12-15T16:31:09.377173Z,,,
+manifest_2,32,who_report_0029.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,33,who_report_0030.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:11.527564+00:00,2026-12-15T16:31:11.527564Z,,,
+manifest_2,33,who_report_0030.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,34,who_report_0031.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:14.235253+00:00,2026-12-15T16:31:14.235253Z,,,
+manifest_2,34,who_report_0031.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,35,who_report_0032.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:16.492246+00:00,2026-12-15T16:31:16.492246Z,,,
+manifest_2,35,who_report_0032.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,36,who_report_0033.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:18.970273+00:00,2026-12-15T16:31:18.970273Z,,,
+manifest_2,36,who_report_0033.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,37,who_report_0034.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:21.182061+00:00,2026-12-15T16:31:21.182061Z,,,
+manifest_2,37,who_report_0034.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,38,who_report_0035.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:23.197785+00:00,2026-12-15T16:31:23.197785Z,,,
+manifest_2,38,who_report_0035.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,39,who_report_0036.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:25.405525+00:00,2026-12-15T16:31:25.405525Z,,,
+manifest_2,39,who_report_0036.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,40,who_report_0037.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:27.694357+00:00,2026-12-15T16:31:27.694357Z,,,
+manifest_2,40,who_report_0037.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,41,who_report_0038.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:30.131639+00:00,2026-12-15T16:31:30.131639Z,,,
+manifest_2,41,who_report_0038.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,42,who_report_0039.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:32.495750+00:00,2026-12-15T16:31:32.495750Z,,,
+manifest_2,42,who_report_0039.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,43,who_report_0040.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:34.781225+00:00,2026-12-15T16:31:34.781225Z,,,
+manifest_2,43,who_report_0040.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,44,who_report_0041.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:37.491017+00:00,2026-12-15T16:31:37.491017Z,,,
+manifest_2,44,who_report_0041.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,45,who_report_0042.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:39.744103+00:00,2026-12-15T16:31:39.744103Z,,,
+manifest_2,45,who_report_0042.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,46,who_report_0043.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:42.333436+00:00,2026-12-15T16:31:42.333436Z,,,
+manifest_2,46,who_report_0043.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,47,who_report_0044.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:44.183155+00:00,2026-12-15T16:31:44.183155Z,,,
+manifest_2,47,who_report_0044.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,48,who_report_0045.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:46.468343+00:00,2026-12-15T16:31:46.468343Z,,,
+manifest_2,48,who_report_0045.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,49,who_report_0046.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:48.988735+00:00,2026-12-15T16:31:48.988735Z,,,
+manifest_2,49,who_report_0046.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,50,who_report_0047.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:51.293893+00:00,2026-12-15T16:31:51.293893Z,,,
+manifest_2,50,who_report_0047.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,51,who_report_0048.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:53.741931+00:00,2026-12-15T16:31:53.741931Z,,,
+manifest_2,51,who_report_0048.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,52,who_report_0049.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:55.698310+00:00,2026-12-15T16:31:55.698310Z,,,
+manifest_2,52,who_report_0049.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,53,who_report_0050.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:31:58.100571+00:00,2026-12-15T16:31:58.100571Z,,,
+manifest_2,53,who_report_0050.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,54,who_don_listing.json,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:33:51.790785+00:00,2026-12-15T16:33:51.790785Z,,,
+manifest_2,54,who_don_listing.json,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,55,who_don_listing.json,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:32.717557+00:00,2026-12-15T16:36:32.717557Z,,,
+manifest_2,55,who_don_listing.json,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,56,who_report_0001.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:32.809601+00:00,2026-12-15T16:36:32.809601Z,,,
+manifest_2,56,who_report_0001.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,57,who_report_0002.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:35.178752+00:00,2026-12-15T16:36:35.178752Z,,,
+manifest_2,57,who_report_0002.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,58,who_report_0003.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:37.128774+00:00,2026-12-15T16:36:37.128774Z,,,
+manifest_2,58,who_report_0003.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,59,who_report_0004.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:39.005315+00:00,2026-12-15T16:36:39.005315Z,,,
+manifest_2,59,who_report_0004.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,60,who_report_0005.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:40.761789+00:00,2026-12-15T16:36:40.761789Z,,,
+manifest_2,60,who_report_0005.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,61,who_report_0006.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:42.522743+00:00,2026-12-15T16:36:42.522743Z,,,
+manifest_2,61,who_report_0006.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,62,who_report_0007.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:44.396534+00:00,2026-12-15T16:36:44.396534Z,,,
+manifest_2,62,who_report_0007.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,63,who_report_0008.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:46.161803+00:00,2026-12-15T16:36:46.161803Z,,,
+manifest_2,63,who_report_0008.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,64,who_report_0009.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:48.058141+00:00,2026-12-15T16:36:48.058141Z,,,
+manifest_2,64,who_report_0009.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,65,who_report_0010.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:49.774450+00:00,2026-12-15T16:36:49.774450Z,,,
+manifest_2,65,who_report_0010.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,66,who_report_0011.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:51.664496+00:00,2026-12-15T16:36:51.664496Z,,,
+manifest_2,66,who_report_0011.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,67,who_report_0012.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:53.451494+00:00,2026-12-15T16:36:53.451494Z,,,
+manifest_2,67,who_report_0012.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,68,who_report_0013.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:55.216666+00:00,2026-12-15T16:36:55.216666Z,,,
+manifest_2,68,who_report_0013.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,69,who_report_0014.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:57.053180+00:00,2026-12-15T16:36:57.053180Z,,,
+manifest_2,69,who_report_0014.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,70,who_report_0015.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:36:58.961498+00:00,2026-12-15T16:36:58.961498Z,,,
+manifest_2,70,who_report_0015.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,71,who_report_0016.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:00.770022+00:00,2026-12-15T16:37:00.770022Z,,,
+manifest_2,71,who_report_0016.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,72,who_report_0017.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:02.520625+00:00,2026-12-15T16:37:02.520625Z,,,
+manifest_2,72,who_report_0017.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,73,who_report_0018.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:04.327719+00:00,2026-12-15T16:37:04.327719Z,,,
+manifest_2,73,who_report_0018.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,74,who_report_0019.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:06.120073+00:00,2026-12-15T16:37:06.120073Z,,,
+manifest_2,74,who_report_0019.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,75,who_report_0020.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:07.992566+00:00,2026-12-15T16:37:07.992566Z,,,
+manifest_2,75,who_report_0020.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,76,who_report_0021.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:09.907538+00:00,2026-12-15T16:37:09.907538Z,,,
+manifest_2,76,who_report_0021.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,77,who_report_0022.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:11.647201+00:00,2026-12-15T16:37:11.647201Z,,,
+manifest_2,77,who_report_0022.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,78,who_report_0023.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:13.570430+00:00,2026-12-15T16:37:13.570430Z,,,
+manifest_2,78,who_report_0023.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,79,who_report_0024.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:15.689391+00:00,2026-12-15T16:37:15.689391Z,,,
+manifest_2,79,who_report_0024.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,80,who_report_0025.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:17.543000+00:00,2026-12-15T16:37:17.543000Z,,,
+manifest_2,80,who_report_0025.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,81,who_report_0026.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:19.463607+00:00,2026-12-15T16:37:19.463607Z,,,
+manifest_2,81,who_report_0026.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,82,who_report_0027.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:21.255660+00:00,2026-12-15T16:37:21.255660Z,,,
+manifest_2,82,who_report_0027.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,83,who_report_0028.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:23.067905+00:00,2026-12-15T16:37:23.067905Z,,,
+manifest_2,83,who_report_0028.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,84,who_report_0029.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:24.982296+00:00,2026-12-15T16:37:24.982296Z,,,
+manifest_2,84,who_report_0029.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,85,who_report_0030.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:26.910636+00:00,2026-12-15T16:37:26.910636Z,,,
+manifest_2,85,who_report_0030.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,86,who_report_0031.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:28.707166+00:00,2026-12-15T16:37:28.707166Z,,,
+manifest_2,86,who_report_0031.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,87,who_report_0032.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:30.562638+00:00,2026-12-15T16:37:30.562638Z,,,
+manifest_2,87,who_report_0032.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,88,who_report_0033.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:32.449971+00:00,2026-12-15T16:37:32.449971Z,,,
+manifest_2,88,who_report_0033.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,89,who_report_0034.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:34.333344+00:00,2026-12-15T16:37:34.333344Z,,,
+manifest_2,89,who_report_0034.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,90,who_report_0035.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:36.355669+00:00,2026-12-15T16:37:36.355669Z,,,
+manifest_2,90,who_report_0035.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,91,who_report_0036.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:38.469041+00:00,2026-12-15T16:37:38.469041Z,,,
+manifest_2,91,who_report_0036.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,92,who_report_0037.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:40.394068+00:00,2026-12-15T16:37:40.394068Z,,,
+manifest_2,92,who_report_0037.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,93,who_report_0038.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:42.286286+00:00,2026-12-15T16:37:42.286286Z,,,
+manifest_2,93,who_report_0038.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,94,who_report_0039.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:44.345897+00:00,2026-12-15T16:37:44.345897Z,,,
+manifest_2,94,who_report_0039.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,95,who_report_0040.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:46.076867+00:00,2026-12-15T16:37:46.076867Z,,,
+manifest_2,95,who_report_0040.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,96,who_report_0041.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:47.937337+00:00,2026-12-15T16:37:47.937337Z,,,
+manifest_2,96,who_report_0041.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,97,who_report_0042.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:49.765833+00:00,2026-12-15T16:37:49.765833Z,,,
+manifest_2,97,who_report_0042.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,98,who_report_0043.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:51.716593+00:00,2026-12-15T16:37:51.716593Z,,,
+manifest_2,98,who_report_0043.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,99,who_report_0044.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:53.518451+00:00,2026-12-15T16:37:53.518451Z,,,
+manifest_2,99,who_report_0044.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,100,who_report_0045.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:55.312356+00:00,2026-12-15T16:37:55.312356Z,,,
+manifest_2,100,who_report_0045.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,101,who_report_0046.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:57.103937+00:00,2026-12-15T16:37:57.103937Z,,,
+manifest_2,101,who_report_0046.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,102,who_report_0047.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:37:58.992303+00:00,2026-12-15T16:37:58.992303Z,,,
+manifest_2,102,who_report_0047.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,103,who_report_0048.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:38:00.925044+00:00,2026-12-15T16:38:00.925044Z,,,
+manifest_2,103,who_report_0048.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,104,who_report_0049.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:38:02.766791+00:00,2026-12-15T16:38:02.766791Z,,,
+manifest_2,104,who_report_0049.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,105,who_report_0050.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:38:04.693059+00:00,2026-12-15T16:38:04.693059Z,,,
+manifest_2,105,who_report_0050.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,106,who_don_listing.json,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:41:40.355163+00:00,2026-12-15T16:41:40.355163Z,,,
+manifest_2,106,who_don_listing.json,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,107,who_report_0001.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:41:40.660449+00:00,2026-12-15T16:41:40.660449Z,,,
+manifest_2,107,who_report_0001.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,108,who_report_0002.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:41:42.821784+00:00,2026-12-15T16:41:42.821784Z,,,
+manifest_2,108,who_report_0002.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,109,who_report_0003.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:41:44.735434+00:00,2026-12-15T16:41:44.735434Z,,,
+manifest_2,109,who_report_0003.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,110,who_report_0004.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:41:46.554106+00:00,2026-12-15T16:41:46.554106Z,,,
+manifest_2,110,who_report_0004.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,111,who_report_0005.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:41:48.306288+00:00,2026-12-15T16:41:48.306288Z,,,
+manifest_2,111,who_report_0005.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,112,who_report_0006.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:41:50.060675+00:00,2026-12-15T16:41:50.060675Z,,,
+manifest_2,112,who_report_0006.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,113,who_report_0007.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:41:51.887652+00:00,2026-12-15T16:41:51.887652Z,,,
+manifest_2,113,who_report_0007.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,114,who_report_0008.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:41:53.827253+00:00,2026-12-15T16:41:53.827253Z,,,
+manifest_2,114,who_report_0008.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,115,who_report_0009.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:41:55.782421+00:00,2026-12-15T16:41:55.782421Z,,,
+manifest_2,115,who_report_0009.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,116,who_report_0010.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:41:57.559530+00:00,2026-12-15T16:41:57.559530Z,,,
+manifest_2,116,who_report_0010.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,117,who_report_0011.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:41:59.443925+00:00,2026-12-15T16:41:59.443925Z,,,
+manifest_2,117,who_report_0011.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,118,who_report_0012.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:01.245727+00:00,2026-12-15T16:42:01.245727Z,,,
+manifest_2,118,who_report_0012.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,119,who_report_0013.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:03.026165+00:00,2026-12-15T16:42:03.026165Z,,,
+manifest_2,119,who_report_0013.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,120,who_report_0014.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:04.907502+00:00,2026-12-15T16:42:04.907502Z,,,
+manifest_2,120,who_report_0014.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,121,who_report_0015.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:06.799975+00:00,2026-12-15T16:42:06.799975Z,,,
+manifest_2,121,who_report_0015.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,122,who_report_0016.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:08.606072+00:00,2026-12-15T16:42:08.606072Z,,,
+manifest_2,122,who_report_0016.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,123,who_report_0017.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:10.390045+00:00,2026-12-15T16:42:10.390045Z,,,
+manifest_2,123,who_report_0017.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,124,who_report_0018.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:12.315672+00:00,2026-12-15T16:42:12.315672Z,,,
+manifest_2,124,who_report_0018.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,125,who_report_0019.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:14.095389+00:00,2026-12-15T16:42:14.095389Z,,,
+manifest_2,125,who_report_0019.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,126,who_report_0020.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:15.907122+00:00,2026-12-15T16:42:15.907122Z,,,
+manifest_2,126,who_report_0020.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,127,who_report_0021.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:17.741185+00:00,2026-12-15T16:42:17.741185Z,,,
+manifest_2,127,who_report_0021.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,128,who_report_0022.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:19.540090+00:00,2026-12-15T16:42:19.540090Z,,,
+manifest_2,128,who_report_0022.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,129,who_report_0023.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:21.331591+00:00,2026-12-15T16:42:21.331591Z,,,
+manifest_2,129,who_report_0023.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,130,who_report_0024.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:23.334835+00:00,2026-12-15T16:42:23.334835Z,,,
+manifest_2,130,who_report_0024.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,131,who_report_0025.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:25.168124+00:00,2026-12-15T16:42:25.168124Z,,,
+manifest_2,131,who_report_0025.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,132,who_report_0026.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:27.100593+00:00,2026-12-15T16:42:27.100593Z,,,
+manifest_2,132,who_report_0026.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,133,who_report_0027.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:29.042432+00:00,2026-12-15T16:42:29.042432Z,,,
+manifest_2,133,who_report_0027.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,134,who_report_0028.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:31.112189+00:00,2026-12-15T16:42:31.112189Z,,,
+manifest_2,134,who_report_0028.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,135,who_report_0029.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:32.985251+00:00,2026-12-15T16:42:32.985251Z,,,
+manifest_2,135,who_report_0029.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,136,who_report_0030.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:34.809000+00:00,2026-12-15T16:42:34.809000Z,,,
+manifest_2,136,who_report_0030.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,137,who_report_0031.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:36.630740+00:00,2026-12-15T16:42:36.630740Z,,,
+manifest_2,137,who_report_0031.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,138,who_report_0032.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:38.573753+00:00,2026-12-15T16:42:38.573753Z,,,
+manifest_2,138,who_report_0032.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,139,who_report_0033.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:40.420697+00:00,2026-12-15T16:42:40.420697Z,,,
+manifest_2,139,who_report_0033.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,140,who_report_0034.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:42.220247+00:00,2026-12-15T16:42:42.220247Z,,,
+manifest_2,140,who_report_0034.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,141,who_report_0035.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:44.039875+00:00,2026-12-15T16:42:44.039875Z,,,
+manifest_2,141,who_report_0035.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,142,who_report_0036.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:45.934265+00:00,2026-12-15T16:42:45.934265Z,,,
+manifest_2,142,who_report_0036.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,143,who_report_0037.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:47.746851+00:00,2026-12-15T16:42:47.746851Z,,,
+manifest_2,143,who_report_0037.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,144,who_report_0038.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:49.593129+00:00,2026-12-15T16:42:49.593129Z,,,
+manifest_2,144,who_report_0038.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,145,who_report_0039.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:51.356858+00:00,2026-12-15T16:42:51.356858Z,,,
+manifest_2,145,who_report_0039.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,146,who_report_0040.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:53.352903+00:00,2026-12-15T16:42:53.352903Z,,,
+manifest_2,146,who_report_0040.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,147,who_report_0041.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:55.246189+00:00,2026-12-15T16:42:55.246189Z,,,
+manifest_2,147,who_report_0041.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,148,who_report_0042.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:57.220162+00:00,2026-12-15T16:42:57.220162Z,,,
+manifest_2,148,who_report_0042.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,149,who_report_0043.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:42:59.010576+00:00,2026-12-15T16:42:59.010576Z,,,
+manifest_2,149,who_report_0043.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,150,who_report_0044.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:43:00.831666+00:00,2026-12-15T16:43:00.831666Z,,,
+manifest_2,150,who_report_0044.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,151,who_report_0045.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:43:02.635103+00:00,2026-12-15T16:43:02.635103Z,,,
+manifest_2,151,who_report_0045.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,152,who_report_0046.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:43:04.454427+00:00,2026-12-15T16:43:04.454427Z,,,
+manifest_2,152,who_report_0046.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,153,who_report_0047.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:43:06.422031+00:00,2026-12-15T16:43:06.422031Z,,,
+manifest_2,153,who_report_0047.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,154,who_report_0048.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:43:08.216665+00:00,2026-12-15T16:43:08.216665Z,,,
+manifest_2,154,who_report_0048.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,155,who_report_0049.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:43:09.999132+00:00,2026-12-15T16:43:09.999132Z,,,
+manifest_2,155,who_report_0049.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,156,who_report_0050.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:43:11.842392+00:00,2026-12-15T16:43:11.842392Z,,,
+manifest_2,156,who_report_0050.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,157,who_don_listing.json,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:26.550048+00:00,2026-12-15T16:52:26.550048Z,,,
+manifest_2,157,who_don_listing.json,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,158,who_report_0001.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:26.725388+00:00,2026-12-15T16:52:26.725388Z,,,
+manifest_2,158,who_report_0001.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,159,who_report_0002.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:28.944047+00:00,2026-12-15T16:52:28.944047Z,,,
+manifest_2,159,who_report_0002.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,160,who_report_0003.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:30.738524+00:00,2026-12-15T16:52:30.738524Z,,,
+manifest_2,160,who_report_0003.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,161,who_report_0004.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:32.738713+00:00,2026-12-15T16:52:32.738713Z,,,
+manifest_2,161,who_report_0004.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,162,who_report_0005.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:34.554212+00:00,2026-12-15T16:52:34.554212Z,,,
+manifest_2,162,who_report_0005.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,163,who_report_0006.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:36.346810+00:00,2026-12-15T16:52:36.346810Z,,,
+manifest_2,163,who_report_0006.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,164,who_report_0007.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:38.203023+00:00,2026-12-15T16:52:38.203023Z,,,
+manifest_2,164,who_report_0007.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,165,who_report_0008.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:40.077532+00:00,2026-12-15T16:52:40.077532Z,,,
+manifest_2,165,who_report_0008.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,166,who_report_0009.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:41.902321+00:00,2026-12-15T16:52:41.902321Z,,,
+manifest_2,166,who_report_0009.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,167,who_report_0010.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:43.711409+00:00,2026-12-15T16:52:43.711409Z,,,
+manifest_2,167,who_report_0010.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,168,who_report_0011.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:45.673381+00:00,2026-12-15T16:52:45.673381Z,,,
+manifest_2,168,who_report_0011.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,169,who_report_0012.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:47.576985+00:00,2026-12-15T16:52:47.576985Z,,,
+manifest_2,169,who_report_0012.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,170,who_report_0013.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:49.318193+00:00,2026-12-15T16:52:49.318193Z,,,
+manifest_2,170,who_report_0013.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,171,who_report_0014.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:51.109698+00:00,2026-12-15T16:52:51.109698Z,,,
+manifest_2,171,who_report_0014.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,172,who_report_0015.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:52.951447+00:00,2026-12-15T16:52:52.951447Z,,,
+manifest_2,172,who_report_0015.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,173,who_report_0016.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:54.741915+00:00,2026-12-15T16:52:54.741915Z,,,
+manifest_2,173,who_report_0016.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,174,who_report_0017.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:56.546928+00:00,2026-12-15T16:52:56.546928Z,,,
+manifest_2,174,who_report_0017.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,175,who_report_0018.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:52:58.437558+00:00,2026-12-15T16:52:58.437558Z,,,
+manifest_2,175,who_report_0018.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,176,who_report_0019.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:00.358860+00:00,2026-12-15T16:53:00.358860Z,,,
+manifest_2,176,who_report_0019.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,177,who_report_0020.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:02.168354+00:00,2026-12-15T16:53:02.168354Z,,,
+manifest_2,177,who_report_0020.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,178,who_report_0021.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:03.929495+00:00,2026-12-15T16:53:03.929495Z,,,
+manifest_2,178,who_report_0021.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,179,who_report_0022.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:05.700889+00:00,2026-12-15T16:53:05.700889Z,,,
+manifest_2,179,who_report_0022.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,180,who_report_0023.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:07.502886+00:00,2026-12-15T16:53:07.502886Z,,,
+manifest_2,180,who_report_0023.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,181,who_report_0024.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:09.451186+00:00,2026-12-15T16:53:09.451186Z,,,
+manifest_2,181,who_report_0024.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,182,who_report_0025.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:11.215349+00:00,2026-12-15T16:53:11.215349Z,,,
+manifest_2,182,who_report_0025.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,183,who_report_0026.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:13.179877+00:00,2026-12-15T16:53:13.179877Z,,,
+manifest_2,183,who_report_0026.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,184,who_report_0027.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:14.975585+00:00,2026-12-15T16:53:14.975585Z,,,
+manifest_2,184,who_report_0027.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,185,who_report_0028.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:16.763882+00:00,2026-12-15T16:53:16.763882Z,,,
+manifest_2,185,who_report_0028.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,186,who_report_0029.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:18.588876+00:00,2026-12-15T16:53:18.588876Z,,,
+manifest_2,186,who_report_0029.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,187,who_report_0030.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:20.320742+00:00,2026-12-15T16:53:20.320742Z,,,
+manifest_2,187,who_report_0030.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,188,who_report_0031.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:22.231462+00:00,2026-12-15T16:53:22.231462Z,,,
+manifest_2,188,who_report_0031.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,189,who_report_0032.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:24.074591+00:00,2026-12-15T16:53:24.074591Z,,,
+manifest_2,189,who_report_0032.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,190,who_report_0033.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:25.996215+00:00,2026-12-15T16:53:25.996215Z,,,
+manifest_2,190,who_report_0033.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,191,who_report_0034.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:27.789298+00:00,2026-12-15T16:53:27.789298Z,,,
+manifest_2,191,who_report_0034.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,192,who_report_0035.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:29.670777+00:00,2026-12-15T16:53:29.670777Z,,,
+manifest_2,192,who_report_0035.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,193,who_report_0036.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:31.485808+00:00,2026-12-15T16:53:31.485808Z,,,
+manifest_2,193,who_report_0036.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,194,who_report_0037.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:33.312228+00:00,2026-12-15T16:53:33.312228Z,,,
+manifest_2,194,who_report_0037.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,195,who_report_0038.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:35.056851+00:00,2026-12-15T16:53:35.056851Z,,,
+manifest_2,195,who_report_0038.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,196,who_report_0039.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:36.949149+00:00,2026-12-15T16:53:36.949149Z,,,
+manifest_2,196,who_report_0039.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,197,who_report_0040.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:38.745000+00:00,2026-12-15T16:53:38.745000Z,,,
+manifest_2,197,who_report_0040.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,198,who_report_0041.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:40.617517+00:00,2026-12-15T16:53:40.617517Z,,,
+manifest_2,198,who_report_0041.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,199,who_report_0042.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:42.372980+00:00,2026-12-15T16:53:42.372980Z,,,
+manifest_2,199,who_report_0042.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,200,who_report_0043.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:44.190853+00:00,2026-12-15T16:53:44.190853Z,,,
+manifest_2,200,who_report_0043.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,201,who_report_0044.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:46.169106+00:00,2026-12-15T16:53:46.169106Z,,,
+manifest_2,201,who_report_0044.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,202,who_report_0045.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:48.158284+00:00,2026-12-15T16:53:48.158284Z,,,
+manifest_2,202,who_report_0045.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,203,who_report_0046.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:50.048545+00:00,2026-12-15T16:53:50.048545Z,,,
+manifest_2,203,who_report_0046.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,204,who_report_0047.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:51.898350+00:00,2026-12-15T16:53:51.898350Z,,,
+manifest_2,204,who_report_0047.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,205,who_report_0048.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:53.715551+00:00,2026-12-15T16:53:53.715551Z,,,
+manifest_2,205,who_report_0048.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,206,who_report_0049.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:55.486758+00:00,2026-12-15T16:53:55.486758Z,,,
+manifest_2,206,who_report_0049.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,207,who_report_0050.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T16:53:57.446992+00:00,2026-12-15T16:53:57.446992Z,,,
+manifest_2,207,who_report_0050.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,208,who_don_listing.json,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:16:56.212527+00:00,2026-12-15T17:16:56.212527Z,,,
+manifest_2,208,who_don_listing.json,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,209,who_report_0001.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:16:56.317355+00:00,2026-12-15T17:16:56.317355Z,,,
+manifest_2,209,who_report_0001.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,210,who_report_0002.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:16:58.309171+00:00,2026-12-15T17:16:58.309171Z,,,
+manifest_2,210,who_report_0002.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,211,who_report_0003.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:00.084648+00:00,2026-12-15T17:17:00.084648Z,,,
+manifest_2,211,who_report_0003.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,212,who_report_0004.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:02.138334+00:00,2026-12-15T17:17:02.138334Z,,,
+manifest_2,212,who_report_0004.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,213,who_report_0005.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:03.910862+00:00,2026-12-15T17:17:03.910862Z,,,
+manifest_2,213,who_report_0005.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,214,who_report_0006.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:05.720400+00:00,2026-12-15T17:17:05.720400Z,,,
+manifest_2,214,who_report_0006.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,215,who_report_0007.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:07.627664+00:00,2026-12-15T17:17:07.627664Z,,,
+manifest_2,215,who_report_0007.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,216,who_report_0008.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:09.526246+00:00,2026-12-15T17:17:09.526246Z,,,
+manifest_2,216,who_report_0008.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,217,who_report_0009.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:11.358378+00:00,2026-12-15T17:17:11.358378Z,,,
+manifest_2,217,who_report_0009.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,218,who_report_0010.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:13.111983+00:00,2026-12-15T17:17:13.111983Z,,,
+manifest_2,218,who_report_0010.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,219,who_report_0011.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:14.995622+00:00,2026-12-15T17:17:14.995622Z,,,
+manifest_2,219,who_report_0011.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,220,who_report_0012.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:16.787709+00:00,2026-12-15T17:17:16.787709Z,,,
+manifest_2,220,who_report_0012.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,221,who_report_0013.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:18.598644+00:00,2026-12-15T17:17:18.598644Z,,,
+manifest_2,221,who_report_0013.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,222,who_report_0014.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:20.445886+00:00,2026-12-15T17:17:20.445886Z,,,
+manifest_2,222,who_report_0014.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,223,who_report_0015.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:22.647251+00:00,2026-12-15T17:17:22.647251Z,,,
+manifest_2,223,who_report_0015.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,224,who_report_0016.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:24.474525+00:00,2026-12-15T17:17:24.474525Z,,,
+manifest_2,224,who_report_0016.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,225,who_report_0017.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:26.407815+00:00,2026-12-15T17:17:26.407815Z,,,
+manifest_2,225,who_report_0017.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,226,who_report_0018.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:28.165576+00:00,2026-12-15T17:17:28.165576Z,,,
+manifest_2,226,who_report_0018.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,227,who_report_0019.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:29.964033+00:00,2026-12-15T17:17:29.964033Z,,,
+manifest_2,227,who_report_0019.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,228,who_report_0020.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:31.782578+00:00,2026-12-15T17:17:31.782578Z,,,
+manifest_2,228,who_report_0020.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,229,who_report_0021.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:33.585544+00:00,2026-12-15T17:17:33.585544Z,,,
+manifest_2,229,who_report_0021.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,230,who_report_0022.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:35.571547+00:00,2026-12-15T17:17:35.571547Z,,,
+manifest_2,230,who_report_0022.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,231,who_report_0023.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:37.326218+00:00,2026-12-15T17:17:37.326218Z,,,
+manifest_2,231,who_report_0023.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,232,who_report_0024.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:39.249171+00:00,2026-12-15T17:17:39.249171Z,,,
+manifest_2,232,who_report_0024.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,233,who_report_0025.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:41.042904+00:00,2026-12-15T17:17:41.042904Z,,,
+manifest_2,233,who_report_0025.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,234,who_report_0026.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:42.826277+00:00,2026-12-15T17:17:42.826277Z,,,
+manifest_2,234,who_report_0026.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,235,who_report_0027.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:44.635820+00:00,2026-12-15T17:17:44.635820Z,,,
+manifest_2,235,who_report_0027.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,236,who_report_0028.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:46.390233+00:00,2026-12-15T17:17:46.390233Z,,,
+manifest_2,236,who_report_0028.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,237,who_report_0029.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:48.334719+00:00,2026-12-15T17:17:48.334719Z,,,
+manifest_2,237,who_report_0029.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,238,who_report_0030.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:50.132149+00:00,2026-12-15T17:17:50.132149Z,,,
+manifest_2,238,who_report_0030.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,239,who_report_0031.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:52.107546+00:00,2026-12-15T17:17:52.107546Z,,,
+manifest_2,239,who_report_0031.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,240,who_report_0032.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:53.950438+00:00,2026-12-15T17:17:53.950438Z,,,
+manifest_2,240,who_report_0032.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,241,who_report_0033.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:55.673921+00:00,2026-12-15T17:17:55.673921Z,,,
+manifest_2,241,who_report_0033.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,242,who_report_0034.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:57.546992+00:00,2026-12-15T17:17:57.546992Z,,,
+manifest_2,242,who_report_0034.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,243,who_report_0035.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:17:59.356240+00:00,2026-12-15T17:17:59.356240Z,,,
+manifest_2,243,who_report_0035.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,244,who_report_0036.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:01.185774+00:00,2026-12-15T17:18:01.185774Z,,,
+manifest_2,244,who_report_0036.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,245,who_report_0037.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:03.105667+00:00,2026-12-15T17:18:03.105667Z,,,
+manifest_2,245,who_report_0037.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,246,who_report_0038.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:04.885770+00:00,2026-12-15T17:18:04.885770Z,,,
+manifest_2,246,who_report_0038.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,247,who_report_0039.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:06.708196+00:00,2026-12-15T17:18:06.708196Z,,,
+manifest_2,247,who_report_0039.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,248,who_report_0040.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:08.491320+00:00,2026-12-15T17:18:08.491320Z,,,
+manifest_2,248,who_report_0040.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,249,who_report_0041.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:10.334438+00:00,2026-12-15T17:18:10.334438Z,,,
+manifest_2,249,who_report_0041.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,250,who_report_0042.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:12.133497+00:00,2026-12-15T17:18:12.133497Z,,,
+manifest_2,250,who_report_0042.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,251,who_report_0043.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:13.933129+00:00,2026-12-15T17:18:13.933129Z,,,
+manifest_2,251,who_report_0043.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,252,who_report_0044.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:15.766905+00:00,2026-12-15T17:18:15.766905Z,,,
+manifest_2,252,who_report_0044.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,253,who_report_0045.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:17.602060+00:00,2026-12-15T17:18:17.602060Z,,,
+manifest_2,253,who_report_0045.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,254,who_report_0046.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:19.446770+00:00,2026-12-15T17:18:19.446770Z,,,
+manifest_2,254,who_report_0046.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,255,who_report_0047.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:21.390742+00:00,2026-12-15T17:18:21.390742Z,,,
+manifest_2,255,who_report_0047.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,256,who_report_0048.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:23.205455+00:00,2026-12-15T17:18:23.205455Z,,,
+manifest_2,256,who_report_0048.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,257,who_report_0049.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:25.051711+00:00,2026-12-15T17:18:25.051711Z,,,
+manifest_2,257,who_report_0049.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,258,who_report_0050.html,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:18:26.812172+00:00,2026-12-15T17:18:26.812172Z,,,
+manifest_2,258,who_report_0050.html,source,standardised,TXT-01 source uppercased,who,WHO,,,
+manifest_2,2,who_don_listing.json,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,3,who_don_listing.json,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,4,who_report_0001.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,5,who_report_0002.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,6,who_report_0003.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,7,who_report_0004.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,8,who_report_0005.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,9,who_report_0006.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,10,who_report_0007.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,11,who_report_0008.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,12,who_report_0009.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,13,who_report_0010.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,14,who_report_0011.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,15,who_report_0012.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,16,who_report_0013.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,17,who_report_0014.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,18,who_report_0015.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,19,who_report_0016.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,20,who_report_0017.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,21,who_report_0018.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,22,who_report_0019.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,23,who_report_0020.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,24,who_report_0021.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,25,who_report_0022.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,26,who_report_0023.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,27,who_report_0024.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,28,who_report_0025.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,29,who_report_0026.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,30,who_report_0027.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,31,who_report_0028.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,32,who_report_0029.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,33,who_report_0030.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,34,who_report_0031.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,35,who_report_0032.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,36,who_report_0033.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,37,who_report_0034.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,38,who_report_0035.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,39,who_report_0036.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,40,who_report_0037.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,41,who_report_0038.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,42,who_report_0039.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,43,who_report_0040.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,44,who_report_0041.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,45,who_report_0042.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,46,who_report_0043.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,47,who_report_0044.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,48,who_report_0045.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,49,who_report_0046.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,50,who_report_0047.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,51,who_report_0048.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,52,who_report_0049.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,53,who_report_0050.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,54,who_don_listing.json,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,55,who_don_listing.json,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,56,who_report_0001.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,57,who_report_0002.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,58,who_report_0003.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,59,who_report_0004.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,60,who_report_0005.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,61,who_report_0006.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,62,who_report_0007.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,63,who_report_0008.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,64,who_report_0009.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,65,who_report_0010.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,66,who_report_0011.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,67,who_report_0012.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,68,who_report_0013.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,69,who_report_0014.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,70,who_report_0015.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,71,who_report_0016.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,72,who_report_0017.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,73,who_report_0018.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,74,who_report_0019.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,75,who_report_0020.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,76,who_report_0021.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,77,who_report_0022.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,78,who_report_0023.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,79,who_report_0024.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,80,who_report_0025.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,81,who_report_0026.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,82,who_report_0027.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,83,who_report_0028.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,84,who_report_0029.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,85,who_report_0030.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,86,who_report_0031.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,87,who_report_0032.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,88,who_report_0033.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,89,who_report_0034.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,90,who_report_0035.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,91,who_report_0036.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,92,who_report_0037.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,93,who_report_0038.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,94,who_report_0039.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,95,who_report_0040.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,96,who_report_0041.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,97,who_report_0042.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,98,who_report_0043.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,99,who_report_0044.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,100,who_report_0045.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,101,who_report_0046.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,102,who_report_0047.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,103,who_report_0048.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,104,who_report_0049.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,105,who_report_0050.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,106,who_don_listing.json,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,107,who_report_0001.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,108,who_report_0002.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,109,who_report_0003.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,110,who_report_0004.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,111,who_report_0005.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,112,who_report_0006.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,113,who_report_0007.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,114,who_report_0008.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,115,who_report_0009.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,116,who_report_0010.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,117,who_report_0011.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,118,who_report_0012.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,119,who_report_0013.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,120,who_report_0014.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,121,who_report_0015.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,122,who_report_0016.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,123,who_report_0017.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,124,who_report_0018.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,125,who_report_0019.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,126,who_report_0020.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,127,who_report_0021.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,128,who_report_0022.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,129,who_report_0023.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,130,who_report_0024.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,131,who_report_0025.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,132,who_report_0026.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,133,who_report_0027.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,134,who_report_0028.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,135,who_report_0029.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,136,who_report_0030.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,137,who_report_0031.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,138,who_report_0032.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,139,who_report_0033.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,140,who_report_0034.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,141,who_report_0035.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,142,who_report_0036.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,143,who_report_0037.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,144,who_report_0038.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,145,who_report_0039.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,146,who_report_0040.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,147,who_report_0041.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,148,who_report_0042.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,149,who_report_0043.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,150,who_report_0044.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,151,who_report_0045.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,152,who_report_0046.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,153,who_report_0047.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,154,who_report_0048.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,155,who_report_0049.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,156,who_report_0050.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,157,who_don_listing.json,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,158,who_report_0001.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,159,who_report_0002.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,160,who_report_0003.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,161,who_report_0004.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,162,who_report_0005.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,163,who_report_0006.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,164,who_report_0007.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,165,who_report_0008.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,166,who_report_0009.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,167,who_report_0010.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,168,who_report_0011.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,169,who_report_0012.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,170,who_report_0013.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,171,who_report_0014.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,172,who_report_0015.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,173,who_report_0016.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,174,who_report_0017.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,175,who_report_0018.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,176,who_report_0019.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,177,who_report_0020.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,178,who_report_0021.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,179,who_report_0022.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,180,who_report_0023.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,181,who_report_0024.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,182,who_report_0025.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,183,who_report_0026.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,184,who_report_0027.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,185,who_report_0028.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,186,who_report_0029.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,187,who_report_0030.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,188,who_report_0031.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,189,who_report_0032.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,190,who_report_0033.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,191,who_report_0034.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,192,who_report_0035.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,193,who_report_0036.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,194,who_report_0037.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,195,who_report_0038.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,196,who_report_0039.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,197,who_report_0040.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,198,who_report_0041.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,199,who_report_0042.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,200,who_report_0043.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,201,who_report_0044.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,202,who_report_0045.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,203,who_report_0046.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,204,who_report_0047.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,205,who_report_0048.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,206,who_report_0049.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,207,who_report_0050.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,208,who_don_listing.json,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,209,who_report_0001.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,210,who_report_0002.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,211,who_report_0003.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,212,who_report_0004.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,213,who_report_0005.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,214,who_report_0006.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,215,who_report_0007.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,216,who_report_0008.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,217,who_report_0009.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,218,who_report_0010.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,219,who_report_0011.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,220,who_report_0012.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,221,who_report_0013.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,222,who_report_0014.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,223,who_report_0015.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,224,who_report_0016.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,225,who_report_0017.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,226,who_report_0018.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,227,who_report_0019.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,228,who_report_0020.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,229,who_report_0021.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,230,who_report_0022.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,231,who_report_0023.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,232,who_report_0024.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,233,who_report_0025.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,234,who_report_0026.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,235,who_report_0027.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,236,who_report_0028.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,237,who_report_0029.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,238,who_report_0030.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,239,who_report_0031.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,240,who_report_0032.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,241,who_report_0033.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,242,who_report_0034.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,243,who_report_0035.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,244,who_report_0036.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,245,who_report_0037.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,246,who_report_0038.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,247,who_report_0039.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,248,who_report_0040.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,249,who_report_0041.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,250,who_report_0042.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,251,who_report_0043.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,252,who_report_0044.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,253,who_report_0045.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,254,who_report_0046.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,255,who_report_0047.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,256,who_report_0048.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,257,who_report_0049.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,258,who_report_0050.html,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_2,0,-,all text fields,step run,STEP-RUN 1 standardize country names,,,,,1542 text cells scanned in 6 columns; 0 of 257 rows name a country; canonical names + ISO3 in scan_countries/scan_country_iso3
+manifest_2,0,-,all text fields,step run,STEP-RUN 2 fuzzy matching,,,,,507 short text cells fuzzy-tested against country names (accept >= 88 and gap >= 6); 0 rows had a fuzzy hit
+manifest_2,0,-,all text fields,step run,STEP-RUN 3 disease synonyms,,,,,35 of 257 rows mention a disease; canonical names in scan_diseases
+manifest_2,0,-,manual_exceptions.csv,step run,STEP-RUN 4 manual exceptions,,,,,1 exception entries exist for this dataset; 1 applied in this run
+manifest_2,0,-,rows,step run,STEP-RUN 5 rejected rows and decisions,,,,,0 rows rejected; 778 log entries (including this one)

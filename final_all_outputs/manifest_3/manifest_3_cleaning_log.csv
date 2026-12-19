@@ -1,0 +1,14 @@
+dataset,source_row,key,field,action,rule,old_value,new_value,method,confidence,note
+manifest_3,1,header,header,repaired,HDR-01 header fused with first record,"retrieved_at_utc,source,url,filename,description,format2026-...","retrieved_at_utc,source,url,filename,description,format",,,first record recovered as data row 1
+manifest_3,1,header,header,manual exception,EXC-01,"retrieved_at_utc,source,url,filename,description,format2026-...","retrieved_at_utc,source,url,filename,description,format",manual,high,Header and first record were fused with no line break; split at the first ISO timestamp
+manifest_3,2,world_bank_countries.json,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T15:59:29.771091+00:00,2026-12-15T15:59:29.771091Z,,,
+manifest_3,2,world_bank_countries.json,source,standardised,TXT-01 source uppercased,world_bank,WORLD_BANK,,,
+manifest_3,3,world_bank_countries.json,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:16:55.020508+00:00,2026-12-15T17:16:55.020508Z,,,
+manifest_3,3,world_bank_countries.json,source,standardised,TXT-01 source uppercased,world_bank,WORLD_BANK,,,
+manifest_3,2,world_bank_countries.json,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_3,3,world_bank_countries.json,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest_3,0,-,all text fields,step run,STEP-RUN 1 standardize country names,,,,,12 text cells scanned in 6 columns; 0 of 2 rows name a country; canonical names + ISO3 in scan_countries/scan_country_iso3
+manifest_3,0,-,all text fields,step run,STEP-RUN 2 fuzzy matching,,,,,4 short text cells fuzzy-tested against country names (accept >= 88 and gap >= 6); 0 rows had a fuzzy hit
+manifest_3,0,-,all text fields,step run,STEP-RUN 3 disease synonyms,,,,,0 of 2 rows mention a disease; canonical names in scan_diseases
+manifest_3,0,-,manual_exceptions.csv,step run,STEP-RUN 4 manual exceptions,,,,,1 exception entries exist for this dataset; 1 applied in this run
+manifest_3,0,-,rows,step run,STEP-RUN 5 rejected rows and decisions,,,,,0 rows rejected; 13 log entries (including this one)

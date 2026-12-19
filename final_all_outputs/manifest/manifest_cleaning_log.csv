@@ -1,0 +1,14 @@
+dataset,source_row,key,field,action,rule,old_value,new_value,method,confidence,note
+manifest,1,header,header,repaired,HDR-01 header fused with first record,"retrieved_at_utc,source,url,filename,description,format2026-...","retrieved_at_utc,source,url,filename,description,format",,,first record recovered as data row 1
+manifest,1,header,header,manual exception,EXC-01,"retrieved_at_utc,source,url,filename,description,format2026-...","retrieved_at_utc,source,url,filename,description,format",manual,high,Header and first record were fused with no line break; split at the first ISO timestamp
+manifest,2,who_gho_indicator_catalogue.json,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T15:59:27.795333+00:00,2026-12-15T15:59:27.795333Z,,,
+manifest,2,who_gho_indicator_catalogue.json,source,standardised,TXT-01 source uppercased,gho,GHO,,,
+manifest,3,who_gho_indicator_catalogue.json,retrieved_at_utc,standardised,DATE-01 ISO-8601 UTC with Z,2026-12-15T17:16:46.766542+00:00,2026-12-15T17:16:46.766542Z,,,
+manifest,3,who_gho_indicator_catalogue.json,source,standardised,TXT-01 source uppercased,gho,GHO,,,
+manifest,2,who_gho_indicator_catalogue.json,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest,3,who_gho_indicator_catalogue.json,row,flagged,"DUP-01 same url+filename retrieved more than once, both kept",,,,,different timestamps; later retrieval is the current one
+manifest,0,-,all text fields,step run,STEP-RUN 1 standardize country names,,,,,12 text cells scanned in 6 columns; 0 of 2 rows name a country; canonical names + ISO3 in scan_countries/scan_country_iso3
+manifest,0,-,all text fields,step run,STEP-RUN 2 fuzzy matching,,,,,4 short text cells fuzzy-tested against country names (accept >= 88 and gap >= 6); 0 rows had a fuzzy hit
+manifest,0,-,all text fields,step run,STEP-RUN 3 disease synonyms,,,,,0 of 2 rows mention a disease; canonical names in scan_diseases
+manifest,0,-,manual_exceptions.csv,step run,STEP-RUN 4 manual exceptions,,,,,1 exception entries exist for this dataset; 1 applied in this run
+manifest,0,-,rows,step run,STEP-RUN 5 rejected rows and decisions,,,,,0 rows rejected; 13 log entries (including this one)

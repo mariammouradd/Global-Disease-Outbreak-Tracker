@@ -1,0 +1,38 @@
+pattern,canonical,group,weight,note
+"Sudan virus|\bSUDV\b|Sudan ebolavirus","Sudan virus disease","Filovirus disease",3,more specific than Ebola so weighted higher
+"Ebola|\bEVD\b|\bEHF\b|Ebola h(a)?emorrhagic fever","Ebola virus disease","Filovirus disease",2,"EHF and Ebola haemorrhagic fever are older names"
+"Marburg","Marburg virus disease","Filovirus disease",3,
+"H5N1","Avian influenza A(H5N1)","Zoonotic influenza",3,
+"H7N9","Avian influenza A(H7N9)","Zoonotic influenza",3,
+"H3N8","Avian influenza A(H3N8)","Zoonotic influenza",3,
+"H5N6","Avian influenza A(H5N6)","Zoonotic influenza",3,
+"H9N2","Avian influenza A(H9N2)","Zoonotic influenza",3,
+"H1N1","Pandemic influenza A(H1N1) 2009","Influenza",2,"also swine flu in older text"
+"swine flu|swine influenza","Swine influenza","Zoonotic influenza",1,
+"\bMERS\b|MERS-CoV|Middle East respiratory syndrome","Middle East respiratory syndrome (MERS-CoV)","Coronavirus",2,
+"\bSARS\b(?!-CoV-2)|severe acute respiratory syndrome","Severe acute respiratory syndrome (SARS)","Coronavirus",2,
+"COVID-19|SARS-CoV-2|coronavirus disease 2019","COVID-19","Coronavirus",1,weight 1 because it is mentioned in passing in many unrelated texts
+"poliomyelitis|poliovirus|\bpolio\b|cVDPV|\bVDPV|\bWPV1\b","Poliomyelitis","Vaccine-preventable disease",2,
+"cholera","Cholera","Diarrhoeal disease",2,
+"meningococc|meningitis|Neisseria meningitidis","Meningococcal disease","Meningitis",2,
+"malaria","Malaria","Vector-borne disease",2,
+"\bplague\b|Yersinia pestis","Plague","Bacterial disease",2,
+"typhoid","Typhoid fever","Diarrhoeal disease",2,
+"measles","Measles","Vaccine-preventable disease",2,
+"\brubella\b","Rubella","Vaccine-preventable disease",1,
+"\bZika\b","Zika virus disease","Vector-borne disease",2,
+"enterovirus D68|EV-D68","Enterovirus D68 infection","Viral respiratory disease",2,
+"\bHIV\b|(?-i:\bAIDS\b)","HIV/AIDS","Sexually transmitted and bloodborne",2,
+"tubercul|(?-i:\bTB\b)|MDR-TB|RR-TB","Tuberculosis","Bacterial disease",2,
+"dengue","Dengue","Vector-borne disease",2,
+"yellow fever","Yellow fever","Vector-borne disease",2,
+"\bLassa\b","Lassa fever","Viral haemorrhagic fever",2,
+"\bNipah\b","Nipah virus disease","Viral haemorrhagic fever",2,
+"chikungunya","Chikungunya","Vector-borne disease",2,
+"mpox|monkeypox","Mpox","Poxvirus disease",2,
+"diphtheria","Diphtheria","Vaccine-preventable disease",2,
+"pertussis|whooping cough","Pertussis","Vaccine-preventable disease",2,
+"hepatitis","Viral hepatitis","Viral hepatitis",2,
+"rabies","Rabies","Zoonotic disease",2,
+"anthrax","Anthrax","Zoonotic disease",2,
+"influenza","Influenza (subtype not specified)","Influenza",1,generic fallback with the lowest weight

@@ -1,0 +1,218 @@
+country_id,iso2_code,country_name,country_name_original,region,income_level,capital_city,latitude,longitude,lending_type,scan_countries,scan_country_iso3,scan_fuzzy_countries,scan_diseases,dq_flags,source_row
+ABW,AW,Aruba,Aruba,Latin America & Caribbean,High income,Oranjestad,12.5167,-70.0167,Not classified,Aruba,ABW,,,,2
+AFG,AF,Afghanistan,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",Low income,Kabul,34.5228,69.1761,IDA,Afghanistan; Pakistan,AFG; PAK,,,,3
+AGO,AO,Angola,Angola,Sub-Saharan Africa,Lower middle income,Luanda,-8.81155,13.242,IBRD,Angola,AGO,,,,4
+ALB,AL,Albania,Albania,Europe & Central Asia,Upper middle income,Tirane,41.3317,19.8172,IBRD,Albania,ALB,,,,5
+AND,AD,Andorra,Andorra,Europe & Central Asia,High income,Andorra la Vella,42.5075,1.5218,Not classified,Andorra,AND,,,,6
+ARE,AE,United Arab Emirates,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",High income,Abu Dhabi,24.4764,54.3705,Not classified,United Arab Emirates; Afghanistan; Pakistan,ARE; AFG; PAK,,,,7
+ARG,AR,Argentina,Argentina,Latin America & Caribbean,Upper middle income,Buenos Aires,-34.6118,-58.4173,IBRD,Argentina,ARG,,,,8
+ARM,AM,Armenia,Armenia,Europe & Central Asia,Upper middle income,Yerevan,40.1596,44.509,IBRD,Armenia,ARM,,,,9
+ASM,AS,American Samoa,American Samoa,East Asia & Pacific,High income,Pago Pago,-14.2846,-170.691,Not classified,American Samoa,ASM,,,,10
+ATG,AG,Antigua and Barbuda,Antigua and Barbuda,Latin America & Caribbean,High income,Saint John's,17.1175,-61.8456,IBRD,Antigua and Barbuda,ATG,,,,11
+AUS,AU,Australia,Australia,East Asia & Pacific,High income,Canberra,-35.282,149.129,Not classified,Australia,AUS,,,,12
+AUT,AT,Austria,Austria,Europe & Central Asia,High income,Vienna,48.2201,16.3798,Not classified,Austria,AUT,,,,13
+AZE,AZ,Azerbaijan,Azerbaijan,Europe & Central Asia,Upper middle income,Baku,40.3834,49.8932,IBRD,Azerbaijan,AZE,,,,14
+BDI,BI,Burundi,Burundi,Sub-Saharan Africa,Low income,Bujumbura,-3.3784,29.3639,IDA,Burundi,BDI,,,,15
+BEL,BE,Belgium,Belgium,Europe & Central Asia,High income,Brussels,50.8371,4.36761,Not classified,Belgium,BEL,,,,16
+BEN,BJ,Benin,Benin,Sub-Saharan Africa,Lower middle income,Porto-Novo,6.4779,2.6323,IDA,Benin,BEN,,,,17
+BFA,BF,Burkina Faso,Burkina Faso,Sub-Saharan Africa,Low income,Ouagadougou,12.3605,-1.53395,IDA,Burkina Faso,BFA,,,,18
+BGD,BD,Bangladesh,Bangladesh,South Asia,Lower middle income,Dhaka,23.7055,90.4113,IDA,Bangladesh,BGD,,,,19
+BGR,BG,Bulgaria,Bulgaria,Europe & Central Asia,High income,Sofia,42.7105,23.3238,IBRD,Bulgaria,BGR,,,,20
+BHR,BH,Bahrain,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",High income,Manama,26.1921,50.5354,Not classified,Bahrain; Afghanistan; Pakistan,BHR; AFG; PAK,,,,21
+BHS,BS,Bahamas,"Bahamas, The",Latin America & Caribbean,High income,Nassau,25.0661,-77.339,Not classified,Bahamas,BHS,,,,22
+BIH,BA,Bosnia and Herzegovina,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,Sarajevo,43.8607,18.4214,IBRD,Bosnia and Herzegovina,BIH,,,,23
+BLR,BY,Belarus,Belarus,Europe & Central Asia,Upper middle income,Minsk,53.9678,27.5766,IBRD,Belarus,BLR,,,,24
+BLZ,BZ,Belize,Belize,Latin America & Caribbean,Upper middle income,Belmopan,17.2534,-88.7713,Blend,Belize,BLZ,,,,25
+BMU,BM,Bermuda,Bermuda,North America,High income,Hamilton,32.3293,-64.706,Not classified,Bermuda,BMU,,,,26
+BOL,BO,Bolivia,Bolivia,Latin America & Caribbean,Lower middle income,La Paz,-13.9908,-66.1936,IBRD,Bolivia,BOL,,,,27
+BRA,BR,Brazil,Brazil,Latin America & Caribbean,Upper middle income,Brasilia,-15.7801,-47.9292,IBRD,Brazil,BRA,,,,28
+BRB,BB,Barbados,Barbados,Latin America & Caribbean,High income,Bridgetown,13.0935,-59.6105,IBRD,Barbados,BRB,,,,29
+BRN,BN,Brunei,Brunei Darussalam,East Asia & Pacific,High income,Bandar Seri Begawan,4.94199,114.946,Not classified,Brunei,BRN,,,,30
+BTN,BT,Bhutan,Bhutan,South Asia,Lower middle income,Thimphu,27.5768,89.6177,IDA,Bhutan,BTN,,,,31
+BWA,BW,Botswana,Botswana,Sub-Saharan Africa,Upper middle income,Gaborone,-24.6544,25.9201,IBRD,Botswana,BWA,,,,32
+CAF,CF,Central African Republic,Central African Republic,Sub-Saharan Africa,Low income,Bangui,5.63056,21.6407,IDA,Central African Republic,CAF,,,,33
+CAN,CA,Canada,Canada,North America,High income,Ottawa,45.4215,-75.6919,Not classified,Canada,CAN,,,,34
+CHE,CH,Switzerland,Switzerland,Europe & Central Asia,High income,Bern,46.948,7.44821,Not classified,Switzerland,CHE,,,,35
+CHI,JG,Channel Islands,Channel Islands,Europe & Central Asia,High income,,,,Not classified,Channel Islands,CHI,,,missing_latitude;missing_longitude;missing_capital_city,36
+CHL,CL,Chile,Chile,Latin America & Caribbean,High income,Santiago,-33.475,-70.6475,IBRD,Chile,CHL,,,,37
+CHN,CN,China,China,East Asia & Pacific,Upper middle income,Beijing,40.0495,116.286,IBRD,China,CHN,,,,38
+CIV,CI,Cote d'Ivoire,Cote d'Ivoire,Sub-Saharan Africa,Lower middle income,Yamoussoukro,5.332,-4.0305,Blend,Cote d'Ivoire,CIV,,,,39
+CMR,CM,Cameroon,Cameroon,Sub-Saharan Africa,Lower middle income,Yaounde,3.8721,11.5174,Blend,Cameroon,CMR,,,,40
+COD,CD,Democratic Republic of the Congo,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,Kinshasa,-4.325,15.3222,IDA,Democratic Republic of the Congo,COD,,,,41
+COG,CG,Republic of the Congo,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,Brazzaville,-4.2767,15.2662,Blend,Republic of the Congo,COG,,,,42
+COL,CO,Colombia,Colombia,Latin America & Caribbean,Upper middle income,Bogota,4.60987,-74.082,IBRD,Colombia,COL,,,,43
+COM,KM,Comoros,Comoros,Sub-Saharan Africa,Lower middle income,Moroni,-11.6986,43.2418,IDA,Comoros,COM,,,,44
+CPV,CV,Cabo Verde,Cabo Verde,Sub-Saharan Africa,Upper middle income,Praia,14.9218,-23.5087,Blend,Cabo Verde,CPV,,,,45
+CRI,CR,Costa Rica,Costa Rica,Latin America & Caribbean,High income,San Jose,9.63701,-84.0089,IBRD,Costa Rica,CRI,,,,46
+CUB,CU,Cuba,Cuba,Latin America & Caribbean,Upper middle income,Havana,23.1333,-82.3667,Not classified,Cuba,CUB,,,,47
+CUW,CW,Curacao,Curacao,Latin America & Caribbean,High income,Willemstad,,,Not classified,Curacao,CUW,,,missing_latitude;missing_longitude,48
+CYM,KY,Cayman Islands,Cayman Islands,Latin America & Caribbean,High income,George Town,19.3022,-81.3857,Not classified,Cayman Islands,CYM,,,,49
+CYP,CY,Cyprus,Cyprus,Europe & Central Asia,High income,Nicosia,35.1676,33.3736,Not classified,Cyprus,CYP,,,,50
+CZE,CZ,Czechia,Czechia,Europe & Central Asia,High income,Prague,50.0878,14.4205,Not classified,Czechia,CZE,,,,51
+DEU,DE,Germany,Germany,Europe & Central Asia,High income,Berlin,52.5235,13.4115,Not classified,Germany,DEU,,,,52
+DJI,DJ,Djibouti,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Djibouti,11.5806,43.1425,IDA,Djibouti; Afghanistan; Pakistan,DJI; AFG; PAK,,,,53
+DMA,DM,Dominica,Dominica,Latin America & Caribbean,Upper middle income,Roseau,15.2976,-61.39,Blend,Dominica,DMA,,,,54
+DNK,DK,Denmark,Denmark,Europe & Central Asia,High income,Copenhagen,55.6763,12.5681,Not classified,Denmark,DNK,,,,55
+DOM,DO,Dominican Republic,Dominican Republic,Latin America & Caribbean,Upper middle income,Santo Domingo,18.479,-69.8908,IBRD,Dominican Republic,DOM,,,,56
+DZA,DZ,Algeria,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Algiers,36.7397,3.05097,IBRD,Algeria; Afghanistan; Pakistan,DZA; AFG; PAK,,,,57
+ECU,EC,Ecuador,Ecuador,Latin America & Caribbean,Upper middle income,Quito,-0.229498,-78.5243,IBRD,Ecuador,ECU,,,,58
+EGY,EG,Egypt,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Cairo,30.0982,31.2461,IBRD,Egypt; Afghanistan; Pakistan,EGY; AFG; PAK,,,,59
+ERI,ER,Eritrea,Eritrea,Sub-Saharan Africa,Low income,Asmara,15.3315,38.9183,IDA,Eritrea,ERI,,,,60
+ESP,ES,Spain,Spain,Europe & Central Asia,High income,Madrid,40.4167,-3.70327,Not classified,Spain,ESP,,,,61
+EST,EE,Estonia,Estonia,Europe & Central Asia,High income,Tallinn,59.4392,24.7586,Not classified,Estonia,EST,,,,62
+ETH,ET,Ethiopia,Ethiopia,Sub-Saharan Africa,Low income,Addis Ababa,9.02274,38.7468,IDA,Ethiopia,ETH,,,,63
+FIN,FI,Finland,Finland,Europe & Central Asia,High income,Helsinki,60.1608,24.9525,Not classified,Finland,FIN,,,,64
+FJI,FJ,Fiji,Fiji,East Asia & Pacific,Upper middle income,Suva,-18.1149,178.399,Blend,Fiji,FJI,,,,65
+FRA,FR,France,France,Europe & Central Asia,High income,Paris,48.8566,2.35097,Not classified,France,FRA,,,,66
+FRO,FO,Faroe Islands,Faroe Islands,Europe & Central Asia,High income,Torshavn,61.8926,-6.91181,Not classified,Faroe Islands,FRO,,,,67
+FSM,FM,Micronesia,"Micronesia, Fed. Sts.",East Asia & Pacific,Upper middle income,Palikir,6.91771,158.185,IDA,Micronesia,FSM,,,,68
+GAB,GA,Gabon,Gabon,Sub-Saharan Africa,Upper middle income,Libreville,0.38832,9.45162,IBRD,Gabon,GAB,,,,69
+GBR,GB,United Kingdom,United Kingdom,Europe & Central Asia,High income,London,51.5002,-0.126236,Not classified,United Kingdom,GBR,,,,70
+GEO,GE,Georgia,Georgia,Europe & Central Asia,Upper middle income,Tbilisi,41.71,44.793,IBRD,,,,,,71
+GHA,GH,Ghana,Ghana,Sub-Saharan Africa,Lower middle income,Accra,5.57045,-0.20795,IDA,Ghana,GHA,,,,72
+GIB,GI,Gibraltar,Gibraltar,Europe & Central Asia,High income,,,,Not classified,Gibraltar,GIB,,,missing_latitude;missing_longitude;missing_capital_city,73
+GIN,GN,Guinea,Guinea,Sub-Saharan Africa,Lower middle income,Conakry,9.51667,-13.7,IDA,Guinea,GIN,,,,74
+GMB,GM,Gambia,"Gambia, The",Sub-Saharan Africa,Low income,Banjul,13.4495,-16.5885,IDA,Gambia,GMB,,,,75
+GNB,GW,Guinea-Bissau,Guinea-Bissau,Sub-Saharan Africa,Low income,Bissau,11.8037,-15.1804,IDA,Guinea-Bissau,GNB,,,,76
+GNQ,GQ,Equatorial Guinea,Equatorial Guinea,Sub-Saharan Africa,Upper middle income,Malabo,3.7523,8.7741,IBRD,Equatorial Guinea,GNQ,,,,77
+GRC,GR,Greece,Greece,Europe & Central Asia,High income,Athens,37.9792,23.7166,Not classified,Greece,GRC,,,,78
+GRD,GD,Grenada,Grenada,Latin America & Caribbean,Upper middle income,Saint George's,12.0653,-61.7449,Blend,Grenada,GRD,,,,79
+GRL,GL,Greenland,Greenland,Europe & Central Asia,High income,Nuuk,64.1836,-51.7214,Not classified,Greenland,GRL,,,,80
+GTM,GT,Guatemala,Guatemala,Latin America & Caribbean,Upper middle income,Guatemala City,14.6248,-90.5328,IBRD,Guatemala,GTM,,,,81
+GUM,GU,Guam,Guam,East Asia & Pacific,High income,Agana,13.4443,144.794,Not classified,Guam,GUM,,,,82
+GUY,GY,Guyana,Guyana,Latin America & Caribbean,High income,Georgetown,6.80461,-58.1548,IDA,Guyana,GUY,,,,83
+HKG,HK,Hong Kong,"Hong Kong SAR, China",East Asia & Pacific,High income,,22.3964,114.109,Not classified,Hong Kong,HKG,,,missing_capital_city,84
+HND,HN,Honduras,Honduras,Latin America & Caribbean,Lower middle income,Tegucigalpa,15.1333,-87.4667,IDA,Honduras,HND,,,,85
+HRV,HR,Croatia,Croatia,Europe & Central Asia,High income,Zagreb,45.8069,15.9614,IBRD,Croatia,HRV,,,,86
+HTI,HT,Haiti,Haiti,Latin America & Caribbean,Lower middle income,Port-au-Prince,18.5392,-72.3288,IDA,Haiti,HTI,,,,87
+HUN,HU,Hungary,Hungary,Europe & Central Asia,High income,Budapest,47.4984,19.0408,Not classified,Hungary,HUN,,,,88
+IDN,ID,Indonesia,Indonesia,East Asia & Pacific,Upper middle income,Jakarta,-6.19752,106.83,IBRD,Indonesia,IDN,,,,89
+IMN,IM,Isle of Man,Isle of Man,Europe & Central Asia,High income,Douglas,54.1509,-4.47928,Not classified,Isle of Man,IMN,,,,90
+IND,IN,India,India,South Asia,Lower middle income,New Delhi,28.6353,77.225,IBRD,India,IND,,,,91
+IRL,IE,Ireland,Ireland,Europe & Central Asia,High income,Dublin,53.3441,-6.26749,Not classified,Ireland,IRL,,,,92
+IRN,IR,Iran,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Tehran,35.6878,51.4447,IBRD,Iran; Afghanistan; Pakistan,IRN; AFG; PAK,,,,93
+IRQ,IQ,Iraq,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Baghdad,33.3302,44.394,IBRD,Iraq; Afghanistan; Pakistan,IRQ; AFG; PAK,,,,94
+ISL,IS,Iceland,Iceland,Europe & Central Asia,High income,Reykjavik,64.1353,-21.8952,Not classified,Iceland,ISL,,,,95
+ISR,IL,Israel,Israel,"Middle East, North Africa, Afghanistan & Pakistan",High income,,31.7717,35.2035,Not classified,Israel; Afghanistan; Pakistan,ISR; AFG; PAK,,,missing_capital_city,96
+ITA,IT,Italy,Italy,Europe & Central Asia,High income,Rome,41.8955,12.4823,Not classified,Italy,ITA,,,,97
+JAM,JM,Jamaica,Jamaica,Latin America & Caribbean,Upper middle income,Kingston,17.9927,-76.792,IBRD,Jamaica,JAM,,,,98
+JOR,JO,Jordan,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Amman,31.9497,35.9263,IBRD,Jordan; Afghanistan; Pakistan,JOR; AFG; PAK,,,,99
+JPN,JP,Japan,Japan,East Asia & Pacific,High income,Tokyo,35.67,139.77,Not classified,Japan,JPN,,,,100
+KAZ,KZ,Kazakhstan,Kazakhstan,Europe & Central Asia,Upper middle income,Astana,51.1879,71.4382,IBRD,Kazakhstan,KAZ,,,,101
+KEN,KE,Kenya,Kenya,Sub-Saharan Africa,Lower middle income,Nairobi,-1.27975,36.8126,Blend,Kenya,KEN,,,,102
+KGZ,KG,Kyrgyzstan,Kyrgyz Republic,Europe & Central Asia,Lower middle income,Bishkek,42.8851,74.6057,IDA,Kyrgyzstan,KGZ,,,,103
+KHM,KH,Cambodia,Cambodia,East Asia & Pacific,Lower middle income,Phnom Penh,11.5556,104.874,IDA,Cambodia,KHM,,,,104
+KIR,KI,Kiribati,Kiribati,East Asia & Pacific,Lower middle income,Tarawa,1.32905,172.979,IDA,Kiribati,KIR,,,,105
+KNA,KN,Saint Kitts and Nevis,St. Kitts and Nevis,Latin America & Caribbean,High income,Basseterre,17.3,-62.7309,IBRD,Saint Kitts and Nevis,KNA,,,,106
+KOR,KR,South Korea,"Korea, Rep.",East Asia & Pacific,High income,Seoul,37.5323,126.957,Not classified,South Korea,KOR,,,,107
+KWT,KW,Kuwait,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",High income,Kuwait City,29.3721,47.9824,Not classified,Kuwait; Afghanistan; Pakistan,KWT; AFG; PAK,,,,108
+LAO,LA,Laos,Lao PDR,East Asia & Pacific,Lower middle income,Vientiane,18.5826,102.177,IDA,Laos,LAO,,,,109
+LBN,LB,Lebanon,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Beirut,33.8872,35.5134,IBRD,Lebanon; Afghanistan; Pakistan,LBN; AFG; PAK,,,,110
+LBR,LR,Liberia,Liberia,Sub-Saharan Africa,Low income,Monrovia,6.30039,-10.7957,IDA,Liberia,LBR,,,,111
+LBY,LY,Libya,Libya,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,Tripoli,32.8578,13.1072,IBRD,Libya; Afghanistan; Pakistan,LBY; AFG; PAK,,,,112
+LCA,LC,Saint Lucia,St. Lucia,Latin America & Caribbean,Upper middle income,Castries,14,-60.9832,Blend,Saint Lucia,LCA,,,,113
+LIE,LI,Liechtenstein,Liechtenstein,Europe & Central Asia,High income,Vaduz,47.1411,9.52148,Not classified,Liechtenstein,LIE,,,,114
+LKA,LK,Sri Lanka,Sri Lanka,South Asia,Upper middle income,Colombo,6.92148,79.8528,IDA,Sri Lanka,LKA,,,,115
+LSO,LS,Lesotho,Lesotho,Sub-Saharan Africa,Lower middle income,Maseru,-29.5208,27.7167,IDA,Lesotho,LSO,,,,116
+LTU,LT,Lithuania,Lithuania,Europe & Central Asia,High income,Vilnius,54.6896,25.2799,Not classified,Lithuania,LTU,,,,117
+LUX,LU,Luxembourg,Luxembourg,Europe & Central Asia,High income,Luxembourg,49.61,6.1296,Not classified,Luxembourg,LUX,,,,118
+LVA,LV,Latvia,Latvia,Europe & Central Asia,High income,Riga,56.9465,24.1048,Not classified,Latvia,LVA,,,,119
+MAC,MO,Macao,"Macao SAR, China",East Asia & Pacific,High income,,22.1667,113.55,Not classified,Macao,MAC,,,missing_capital_city,120
+MAF,MF,Saint Martin (French part),St. Martin (French part),Latin America & Caribbean,High income,Marigot,,,Not classified,Saint Martin (French part),MAF,,,missing_latitude;missing_longitude,121
+MAR,MA,Morocco,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Rabat,33.9905,-6.8704,IBRD,Morocco; Afghanistan; Pakistan,MAR; AFG; PAK,,,,122
+MCO,MC,Monaco,Monaco,Europe & Central Asia,High income,Monaco,43.7325,7.41891,Not classified,Monaco,MCO,,,,123
+MDA,MD,Moldova,Moldova,Europe & Central Asia,Upper middle income,Chisinau,47.0167,28.8497,IBRD,Moldova,MDA,,,,124
+MDG,MG,Madagascar,Madagascar,Sub-Saharan Africa,Low income,Antananarivo,-20.4667,45.7167,IDA,Madagascar,MDG,,,,125
+MDV,MV,Maldives,Maldives,South Asia,Upper middle income,Male,4.1742,73.5109,IDA,Maldives,MDV,,,,126
+MEX,MX,Mexico,Mexico,Latin America & Caribbean,Upper middle income,Mexico City,19.427,-99.1276,IBRD,Mexico,MEX,,,,127
+MHL,MH,Marshall Islands,Marshall Islands,East Asia & Pacific,Upper middle income,Majuro,7.11046,171.135,IDA,Marshall Islands,MHL,,,,128
+MKD,MK,North Macedonia,North Macedonia,Europe & Central Asia,Upper middle income,Skopje,42.0024,21.4361,IBRD,North Macedonia,MKD,,,,129
+MLI,ML,Mali,Mali,Sub-Saharan Africa,Low income,Bamako,13.5667,-7.50034,IDA,Mali,MLI,,,,130
+MLT,MT,Malta,Malta,"Middle East, North Africa, Afghanistan & Pakistan",High income,Valletta,35.9042,14.5189,Not classified,Malta; Afghanistan; Pakistan,MLT; AFG; PAK,,,,131
+MMR,MM,Myanmar,Myanmar,East Asia & Pacific,Lower middle income,Naypyidaw,21.914,95.9562,IDA,Myanmar,MMR,,,,132
+MNE,ME,Montenegro,Montenegro,Europe & Central Asia,Upper middle income,Podgorica,42.4602,19.2595,IBRD,Montenegro,MNE,,,,133
+MNG,MN,Mongolia,Mongolia,East Asia & Pacific,Upper middle income,Ulaanbaatar,47.9129,106.937,IBRD,Mongolia,MNG,,,,134
+MNP,MP,Northern Mariana Islands,Northern Mariana Islands,East Asia & Pacific,High income,Saipan,15.1935,145.765,Not classified,Northern Mariana Islands,MNP,,,,135
+MOZ,MZ,Mozambique,Mozambique,Sub-Saharan Africa,Low income,Maputo,-25.9664,32.5713,IDA,Mozambique,MOZ,,,,136
+MRT,MR,Mauritania,Mauritania,Sub-Saharan Africa,Lower middle income,Nouakchott,18.2367,-15.9824,IDA,Mauritania,MRT,,,,137
+MUS,MU,Mauritius,Mauritius,Sub-Saharan Africa,Upper middle income,Port Louis,-20.1605,57.4977,IBRD,Mauritius,MUS,,,,138
+MWI,MW,Malawi,Malawi,Sub-Saharan Africa,Low income,Lilongwe,-13.9899,33.7703,IDA,Malawi,MWI,,,,139
+MYS,MY,Malaysia,Malaysia,East Asia & Pacific,Upper middle income,Kuala Lumpur,3.12433,101.684,IBRD,Malaysia,MYS,,,,140
+NAM,NA,Namibia,Namibia,Sub-Saharan Africa,Lower middle income,Windhoek,-22.5648,17.0931,IBRD,Namibia,NAM,,,,141
+NCL,NC,New Caledonia,New Caledonia,East Asia & Pacific,High income,Noum'ea,-22.2677,166.464,Not classified,New Caledonia,NCL,,,,142
+NER,NE,Niger,Niger,Sub-Saharan Africa,Low income,Niamey,13.514,2.1073,IDA,Niger,NER,,,,143
+NGA,NG,Nigeria,Nigeria,Sub-Saharan Africa,Lower middle income,Abuja,9.05804,7.48906,Blend,Nigeria,NGA,,,,144
+NIC,NI,Nicaragua,Nicaragua,Latin America & Caribbean,Lower middle income,Managua,12.1475,-86.2734,IDA,Nicaragua,NIC,,,,145
+NLD,NL,Netherlands,Netherlands,Europe & Central Asia,High income,Amsterdam,52.3738,4.89095,Not classified,Netherlands,NLD,,,,146
+NOR,NO,Norway,Norway,Europe & Central Asia,High income,Oslo,59.9138,10.7387,Not classified,Norway,NOR,,,,147
+NPL,NP,Nepal,Nepal,South Asia,Lower middle income,Kathmandu,27.6939,85.3157,IDA,Nepal,NPL,,,,148
+NRU,NR,Nauru,Naoero,East Asia & Pacific,High income,Yaren District,-0.5477,166.920867,IBRD,Nauru,NRU,,,,149
+NZL,NZ,New Zealand,New Zealand,East Asia & Pacific,High income,Wellington,-41.2865,174.776,Not classified,New Zealand,NZL,,,,150
+OMN,OM,Oman,Oman,"Middle East, North Africa, Afghanistan & Pakistan",High income,Muscat,23.6105,58.5874,Not classified,Oman; Afghanistan; Pakistan,OMN; AFG; PAK,,,,151
+PAK,PK,Pakistan,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Islamabad,30.5167,72.8,Blend,Pakistan; Afghanistan,PAK; AFG,,,,152
+PAN,PA,Panama,Panama,Latin America & Caribbean,High income,Panama City,8.99427,-79.5188,IBRD,Panama,PAN,,,,153
+PER,PE,Peru,Peru,Latin America & Caribbean,Upper middle income,Lima,-12.0931,-77.0465,IBRD,Peru,PER,,,,154
+PHL,PH,Philippines,Philippines,East Asia & Pacific,Upper middle income,Manila,14.5515,121.035,IBRD,Philippines,PHL,,,,155
+PLW,PW,Palau,Palau,East Asia & Pacific,High income,Koror,7.34194,134.479,IBRD,Palau,PLW,,,,156
+PNG,PG,Papua New Guinea,Papua New Guinea,East Asia & Pacific,Lower middle income,Port Moresby,-9.47357,147.194,Blend,Papua New Guinea,PNG,,,,157
+POL,PL,Poland,Poland,Europe & Central Asia,High income,Warsaw,52.26,21.02,IBRD,Poland,POL,,,,158
+PRI,PR,Puerto Rico,Puerto Rico (US),Latin America & Caribbean,High income,San Juan,18.23,-66,Not classified,Puerto Rico,PRI,,,,159
+PRK,KP,North Korea,"Korea, Dem. People's Rep.",East Asia & Pacific,Low income,Pyongyang,39.0319,125.754,Not classified,North Korea,PRK,,,,160
+PRT,PT,Portugal,Portugal,Europe & Central Asia,High income,Lisbon,38.7072,-9.13552,Not classified,Portugal,PRT,,,,161
+PRY,PY,Paraguay,Paraguay,Latin America & Caribbean,Upper middle income,Asuncion,-25.3005,-57.6362,IBRD,Paraguay,PRY,,,,162
+PSE,PS,Palestine,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,,,,Not classified,Palestine; Afghanistan; Pakistan,PSE; AFG; PAK,,,missing_latitude;missing_longitude;missing_capital_city,163
+PYF,PF,French Polynesia,French Polynesia,East Asia & Pacific,High income,Papeete,-17.535,-149.57,Not classified,French Polynesia,PYF,,,,164
+QAT,QA,Qatar,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",High income,Doha,25.2948,51.5082,Not classified,Qatar; Afghanistan; Pakistan,QAT; AFG; PAK,,,,165
+ROU,RO,Romania,Romania,Europe & Central Asia,High income,Bucharest,44.4479,26.0979,IBRD,Romania,ROU,,,,166
+RUS,RU,Russia,Russian Federation,Europe & Central Asia,High income,Moscow,55.7558,37.6176,IBRD,Russia,RUS,,,,167
+RWA,RW,Rwanda,Rwanda,Sub-Saharan Africa,Low income,Kigali,-1.95325,30.0587,IDA,Rwanda,RWA,,,,168
+SAU,SA,Saudi Arabia,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",High income,Riyadh,24.6748,46.6977,Not classified,Saudi Arabia; Afghanistan; Pakistan,SAU; AFG; PAK,,,,169
+SDN,SD,Sudan,Sudan,Sub-Saharan Africa,Low income,Khartoum,15.5932,32.5363,IDA,Sudan,SDN,,,,170
+SEN,SN,Senegal,Senegal,Sub-Saharan Africa,Lower middle income,Dakar,14.7247,-17.4734,IDA,Senegal,SEN,,,,171
+SGP,SG,Singapore,Singapore,East Asia & Pacific,High income,Singapore,1.28941,103.85,Not classified,Singapore,SGP,,,,172
+SLB,SB,Solomon Islands,Solomon Islands,East Asia & Pacific,Lower middle income,Honiara,-9.42676,159.949,IDA,Solomon Islands,SLB,,,,173
+SLE,SL,Sierra Leone,Sierra Leone,Sub-Saharan Africa,Low income,Freetown,8.4821,-13.2134,IDA,Sierra Leone,SLE,,,,174
+SLV,SV,El Salvador,El Salvador,Latin America & Caribbean,Upper middle income,San Salvador,13.7034,-89.2073,IBRD,El Salvador,SLV,,,,175
+SMR,SM,San Marino,San Marino,Europe & Central Asia,High income,San Marino,43.9322,12.4486,Not classified,San Marino,SMR,,,,176
+SOM,SO,Somalia,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income,Mogadishu,2.07515,45.3254,IDA,Somalia,SOM,,,,177
+SRB,RS,Serbia,Serbia,Europe & Central Asia,Upper middle income,Belgrade,44.8024,20.4656,IBRD,Serbia,SRB,,,,178
+SSD,SS,South Sudan,South Sudan,Sub-Saharan Africa,Low income,Juba,4.85,31.6,IDA,South Sudan,SSD,,,,179
+STP,ST,Sao Tome and Principe,Sao Tome and Principe,Sub-Saharan Africa,Lower middle income,Sao Tome,0.20618,6.6071,IDA,Sao Tome and Principe,STP,,,,180
+SUR,SR,Suriname,Suriname,Latin America & Caribbean,Upper middle income,Paramaribo,5.8232,-55.1679,Blend,Suriname,SUR,,,,181
+SVK,SK,Slovakia,Slovak Republic,Europe & Central Asia,High income,Bratislava,48.1484,17.1073,Not classified,Slovakia,SVK,,,,182
+SVN,SI,Slovenia,Slovenia,Europe & Central Asia,High income,Ljubljana,46.0546,14.5044,Not classified,Slovenia,SVN,,,,183
+SWE,SE,Sweden,Sweden,Europe & Central Asia,High income,Stockholm,59.3327,18.0645,Not classified,Sweden,SWE,,,,184
+SWZ,SZ,Eswatini,Eswatini,Sub-Saharan Africa,Lower middle income,Mbabane,-26.5225,31.4659,Blend,Eswatini,SWZ,,,,185
+SXM,SX,Sint Maarten (Dutch part),Sint Maarten (Dutch part),Latin America & Caribbean,High income,Philipsburg,,,Not classified,Sint Maarten (Dutch part),SXM,,,missing_latitude;missing_longitude,186
+SYC,SC,Seychelles,Seychelles,Sub-Saharan Africa,High income,Victoria,-4.6309,55.4466,IBRD,Seychelles,SYC,,,,187
+SYR,SY,Syria,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",Low income,Damascus,33.5146,36.3119,IDA,Syria; Afghanistan; Pakistan,SYR; AFG; PAK,,,,188
+TCA,TC,Turks and Caicos Islands,Turks and Caicos Islands,Latin America & Caribbean,High income,Grand Turk,21.4602778,-71.141389,Not classified,Turks and Caicos Islands,TCA,,,,189
+TCD,TD,Chad,Chad,Sub-Saharan Africa,Low income,N'Djamena,12.1048,15.0445,IDA,Chad,TCD,,,,190
+TGO,TG,Togo,Togo,Sub-Saharan Africa,Lower middle income,Lome,6.1228,1.2255,IDA,Togo,TGO,,,,191
+THA,TH,Thailand,Thailand,East Asia & Pacific,Upper middle income,Bangkok,13.7308,100.521,IBRD,Thailand,THA,,,,192
+TJK,TJ,Tajikistan,Tajikistan,Europe & Central Asia,Lower middle income,Dushanbe,38.5878,68.7864,IDA,Tajikistan,TJK,,,,193
+TKM,TM,Turkmenistan,Turkmenistan,Europe & Central Asia,Upper middle income,Ashgabat,37.9509,58.3794,IBRD,Turkmenistan,TKM,,,,194
+TLS,TL,Timor-Leste,Timor-Leste,East Asia & Pacific,Lower middle income,Dili,-8.56667,125.567,Blend,Timor-Leste,TLS,,,,195
+TON,TO,Tonga,Tonga,East Asia & Pacific,Upper middle income,Nuku'alofa,-21.136,-175.216,IDA,Tonga,TON,,,,196
+TTO,TT,Trinidad and Tobago,Trinidad and Tobago,Latin America & Caribbean,High income,Port-of-Spain,10.6596,-61.4789,IBRD,Trinidad and Tobago; Spain,TTO; ESP,,,,197
+TUN,TN,Tunisia,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Tunis,36.7899,10.21,IBRD,Tunisia; Afghanistan; Pakistan,TUN; AFG; PAK,,,,198
+TUR,TR,Turkey,Turkiye,Europe & Central Asia,Upper middle income,Ankara,39.7153,32.3606,IBRD,Turkey,TUR,,,,199
+TUV,TV,Tuvalu,Tuvalu,East Asia & Pacific,Upper middle income,Funafuti,-8.6314877,179.089567,IDA,Tuvalu,TUV,,,,200
+TZA,TZ,Tanzania,Tanzania,Sub-Saharan Africa,Lower middle income,Dodoma,-6.17486,35.7382,IDA,Tanzania,TZA,,,,201
+UGA,UG,Uganda,Uganda,Sub-Saharan Africa,Low income,Kampala,0.314269,32.5729,IDA,Uganda,UGA,,,,202
+UKR,UA,Ukraine,Ukraine,Europe & Central Asia,Upper middle income,Kyiv,50.4536,30.5038,IBRD,Ukraine,UKR,,,,203
+URY,UY,Uruguay,Uruguay,Latin America & Caribbean,High income,Montevideo,-34.8941,-56.0675,IBRD,Uruguay,URY,,,,204
+USA,US,United States,United States,North America,High income,Washington D.C.,38.8895,-77.032,Not classified,United States,USA,,,,205
+UZB,UZ,Uzbekistan,Uzbekistan,Europe & Central Asia,Lower middle income,Tashkent,41.3052,69.269,Blend,Uzbekistan,UZB,,,,206
+VCT,VC,Saint Vincent and the Grenadines,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,Kingstown,13.2035,-61.2653,Blend,Saint Vincent and the Grenadines,VCT,,,,207
+VEN,VE,Venezuela,"Venezuela, RB",Latin America & Caribbean,Lower middle income,Caracas,9.08165,-69.8371,IBRD,Venezuela,VEN,,,,208
+VGB,VG,British Virgin Islands,British Virgin Islands,Latin America & Caribbean,High income,Road Town,18.431389,-64.623056,Not classified,British Virgin Islands,VGB,,,,209
+VIR,VI,US Virgin Islands,Virgin Islands (U.S.),Latin America & Caribbean,High income,Charlotte Amalie,18.3358,-64.8963,Not classified,US Virgin Islands,VIR,,,,210
+VNM,VN,Vietnam,Viet Nam,East Asia & Pacific,Upper middle income,Hanoi,21.0069,105.825,IBRD,Vietnam,VNM,,,,211
+VUT,VU,Vanuatu,Vanuatu,East Asia & Pacific,Lower middle income,Port-Vila,-17.7404,168.321,IDA,Vanuatu,VUT,,,,212
+WSM,WS,Samoa,Samoa,East Asia & Pacific,Upper middle income,Apia,-13.8314,-171.752,IDA,Samoa,WSM,,,,213
+XKX,XK,Kosovo,Kosovo,Europe & Central Asia,Upper middle income,Pristina,42.565,20.926,IDA,Kosovo,XKX,,,,214
+YEM,YE,Yemen,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",Low income,Sana'a,15.352,44.2075,IDA,Yemen; Afghanistan; Pakistan,YEM; AFG; PAK,,,,215
+ZAF,ZA,South Africa,South Africa,Sub-Saharan Africa,Upper middle income,Pretoria,-25.746,28.1871,IBRD,South Africa,ZAF,,,,216
+ZMB,ZM,Zambia,Zambia,Sub-Saharan Africa,Lower middle income,Lusaka,-15.3982,28.2937,IDA,Zambia,ZMB,,,,217
+ZWE,ZW,Zimbabwe,Zimbabwe,Sub-Saharan Africa,Lower middle income,Harare,-17.8312,31.0672,Blend,Zimbabwe,ZWE,,,,218

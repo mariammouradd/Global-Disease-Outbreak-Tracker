@@ -1,0 +1,3 @@
+retrieved_at_utc,source,url,filename,description,format,is_latest_retrieval,scan_countries,scan_country_iso3,scan_fuzzy_countries,scan_diseases,dq_flags,source_row
+2026-12-15T15:59:29.771091Z,WORLD_BANK,https://api.worldbank.org/v2/country,world_bank_countries.json,World Bank country metadata,JSON,false,,,,,repeat_retrieval,2
+2026-12-15T17:16:55.020508Z,WORLD_BANK,https://api.worldbank.org/v2/country,world_bank_countries.json,World Bank country metadata,JSON,true,,,,,repeat_retrieval,3
