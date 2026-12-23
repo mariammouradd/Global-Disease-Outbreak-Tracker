@@ -1,0 +1,51 @@
+country,iso3,disease,date_utc,iso_year,iso_week,week_start,url,written_date
+Egypt,EGY,Avian influenza A(H5N1),2006-03-20 00:00:00+00:00,2006,12,2006-03-20 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2006_03_20-en,20 March 2006
+Egypt,EGY,Avian influenza A(H5N1),2009-02-09 00:00:00+00:00,2009,7,2009-02-09 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2009_02_09-en,9 February 2009
+Pakistan,PAK,HIV/AIDS,2019-07-03 00:00:00+00:00,2019,27,2019-07-01 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2019-DON163,3 July 2019
+Saudi Arabia,SAU,Middle East respiratory syndrome (MERS-CoV),2013-06-23 00:00:00+00:00,2013,25,2013-06-17 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2013_06_23-en,23 June 2013
+China,CHN,Avian influenza A(H5N1),2007-05-30 00:00:00+00:00,2007,22,2007-05-28 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2007DON075,30 May 2007
+Indonesia,IDN,Avian influenza A(H5N1),2012-08-10 00:00:00+00:00,2012,32,2012-08-06 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2012_08_10b-en,10 August 2012
+China,CHN,Avian influenza A(H5N1),2005-12-30 00:00:00+00:00,2005,52,2005-12-26 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2005_12_30-en,30 December 2005
+Saudi Arabia,SAU,Meningococcal disease,2001-05-16 00:00:00+00:00,2001,20,2001-05-14 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2001_05_16-en,16 May 2001
+Syria,SYR,Poliomyelitis,2026-11-23 00:00:00+00:00,2026,48,2026-11-23 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628,23 November 2026
+China,CHN,Avian influenza A(H5N1),2006-03-08 00:00:00+00:00,2006,10,2006-03-06 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2006_03_08-en,8 March 2006
+China,CHN,Severe acute respiratory syndrome (SARS),2003-05-24 00:00:00+00:00,2003,21,2003-05-19 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2003_05_24-en,24 May 2003
+Saudi Arabia,SAU,Meningococcal disease,2000-04-21 00:00:00+00:00,2000,16,2000-04-17 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2000_04_21b-en,21 April 2000
+Iraq,IRQ,Cholera,2003-06-19 00:00:00+00:00,2003,25,2003-06-16 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2003_06_17A-en,19 June 2003
+Republic of the Congo,COG,Poliomyelitis,2010-11-04 00:00:00+00:00,2010,44,2010-11-01 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2010_11_04a-en,4 November 2010
+South Korea,KOR,Middle East respiratory syndrome (MERS-CoV),2015-07-21 00:00:00+00:00,2015,30,2015-07-20 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/21-july-2015-mers-korea-en,21 July 2015
+Ethiopia,ETH,Meningococcal disease,2001-02-20 00:00:00+00:00,2001,8,2001-02-19 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2001_02_20-en,20 February 2001
+Democratic Republic of the Congo,COD,Poliomyelitis,2019-01-08 00:00:00+00:00,2019,2,2019-01-07 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/08-january-2019-poliovirus-drc-en,8 January 2019
+Egypt,EGY,Avian influenza A(H5N1),2007-02-15 00:00:00+00:00,2007,7,2007-02-12 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2007_02_15-en,15 February 2007
+Democratic Republic of the Congo,COD,Typhoid fever,2005-01-19 00:00:00+00:00,2005,3,2005-01-17 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2005DON106,19 January 2005
+Syria,SYR,Poliomyelitis,2013-11-26 00:00:00+00:00,2013,48,2013-11-25 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2013_11_26polio-en,26 November 2013
+Indonesia,IDN,Avian influenza A(H5N1),2010-05-06 00:00:00+00:00,2010,18,2010-05-03 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2010_05_06-en,6 May 2010
+Uganda,UGA,Ebola virus disease,2012-10-04 00:00:00+00:00,2012,40,2012-10-01 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2012_10_04-en,4 October 2012
+Saudi Arabia,SAU,Middle East respiratory syndrome (MERS-CoV),2017-12-19 00:00:00+00:00,2017,51,2017-12-18 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/19-december-2017-mers-saudi-arabia-en,19 December 2017
+China,CHN,Avian influenza A(H7N9),2013-12-17 00:00:00+00:00,2013,51,2013-12-16 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2013_12_17influenza-en,17 December 2013
+Gabon,GAB,Ebola virus disease,1997-01-08 00:00:00+00:00,1997,2,1997-01-06 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/1997_01_09b-en,8 January 1997
+Saudi Arabia,SAU,Middle East respiratory syndrome (MERS-CoV),2018-10-03 00:00:00+00:00,2018,40,2018-10-01 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/03-october-2018-mers-saudi-arabia-en,3 October 2018
+Saudi Arabia,SAU,Middle East respiratory syndrome (MERS-CoV),2022-11-16 00:00:00+00:00,2022,46,2022-11-14 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2022-DON422,16 November 2022
+Netherlands,NLD,Pandemic influenza A(H1N1) 2009,2009-06-29 00:00:00+00:00,2009,27,2009-06-29 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2009_06_29-en,29 June 2009
+China,CHN,Avian influenza A(H3N8),2023-04-11 00:00:00+00:00,2023,15,2023-04-10 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON456,11 April 2023
+Netherlands,NLD,Middle East respiratory syndrome (MERS-CoV),2014-05-15 00:00:00+00:00,2014,20,2014-05-12 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2014_05_15_mers-en,15 May 2014
+Angola,AGO,Poliomyelitis,2007-07-30 00:00:00+00:00,2007,31,2007-07-30 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2007_07_30-en,30 July 2007
+Burundi,BDI,Malaria,1999-06-25 00:00:00+00:00,1999,25,1999-06-21 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/1999_06_25-en,25 June 1999
+Peru,PER,Zika virus disease,2016-04-21 00:00:00+00:00,2016,16,2016-04-18 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/21-april-2016-zika-peru-en,21 April 2016
+United States,USA,Enterovirus D68 infection,2014-09-17 00:00:00+00:00,2014,38,2014-09-15 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/17-september-2014-enterovirus-en,17 September 2014
+Sierra Leone,SLE,Ebola virus disease,2014-08-06 00:00:00+00:00,2014,32,2014-08-04 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2014_08_06_ebola-en,6 August 2014
+Liberia,LBR,Cholera,2002-09-13 00:00:00+00:00,2002,37,2002-09-09 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2002_09_13a-en,13 September 2002
+Malawi,MWI,Plague,1999-07-27 00:00:00+00:00,1999,30,1999-07-26 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/1999_07_27-en,27 July 1999
+Indonesia,IDN,Avian influenza A(H5N1),2007-05-24 00:00:00+00:00,2007,21,2007-05-21 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2007_05_24-en,24 May 2007
+Israel,ISR,Poliomyelitis,2013-06-03 00:00:00+00:00,2013,23,2013-06-03 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2013_06_03-en,3 June 2013
+China,CHN,Severe acute respiratory syndrome (SARS),2004-04-29 00:00:00+00:00,2004,18,2004-04-26 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2004_04_29-en,29 April 2004
+China,CHN,Avian influenza A(H7N9),2014-03-07 00:00:00+00:00,2014,10,2014-03-03 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2014_03_07-en,7 March 2014
+Cambodia,KHM,Avian influenza A(H5N1),2024-02-08 00:00:00+00:00,2024,6,2024-02-05 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON501,8 February 2024
+Vietnam,VNM,Avian influenza A(H5N1),2004-02-03 00:00:00+00:00,2004,6,2004-02-02 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2004_02_03-en,3 February 2004
+China,CHN,Severe acute respiratory syndrome (SARS),2003-04-23 00:00:00+00:00,2003,17,2003-04-21 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2003_04_23-en,23 April 2003
+China,CHN,Severe acute respiratory syndrome (SARS),2004-04-28 00:00:00+00:00,2004,18,2004-04-26 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2004_04_28-en,28 April 2004
+Uganda,UGA,Sudan virus disease,2025-02-01 00:00:00+00:00,2025,5,2025-01-27 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON555,1 February 2025
+Indonesia,IDN,Poliomyelitis,2005-07-08 00:00:00+00:00,2005,27,2005-07-04 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2005DON123,8 July 2005
+Nepal,NPL,Measles,2023-03-14 00:00:00+00:00,2023,11,2023-03-13 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON446,14 March 2023
+Democratic Republic of the Congo,COD,Ebola virus disease,2012-10-26 00:00:00+00:00,2012,43,2012-10-22 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/2012_10_26-en,26 October 2012
+Comoros,COM,Cholera,1998-03-10 00:00:00+00:00,1998,11,1998-03-09 00:00:00+00:00,https://www.who.int/emergencies/disease-outbreak-news/item/1998_02_10b-en,10 March 1998

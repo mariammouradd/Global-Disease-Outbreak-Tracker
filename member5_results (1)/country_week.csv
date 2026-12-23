@@ -1,0 +1,50 @@
+iso3,country,iso_year,iso_week,income_level,total_reports,Avian influenza A(H3N8),Avian influenza A(H5N1),Avian influenza A(H7N9),Cholera,Ebola virus disease,Enterovirus D68 infection,HIV/AIDS,Malaria,Measles,Meningococcal disease,Middle East respiratory syndrome (MERS-CoV),Pandemic influenza A(H1N1) 2009,Plague,Poliomyelitis,Severe acute respiratory syndrome (SARS),Sudan virus disease,Typhoid fever,Zika virus disease
+GAB,Gabon,1997,2,Upper middle income,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+COM,Comoros,1998,11,Lower middle income,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+BDI,Burundi,1999,25,Low income,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+MWI,Malawi,1999,30,Low income,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+SAU,Saudi Arabia,2000,16,High income,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+ETH,Ethiopia,2001,8,Low income,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+SAU,Saudi Arabia,2001,20,High income,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+LBR,Liberia,2002,37,Low income,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CHN,China,2003,17,Upper middle income,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+CHN,China,2003,21,Upper middle income,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+IRQ,Iraq,2003,25,Upper middle income,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+VNM,Vietnam,2004,6,Upper middle income,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CHN,China,2004,18,Upper middle income,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0
+COD,Democratic Republic of the Congo,2005,3,Low income,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+IDN,Indonesia,2005,27,Upper middle income,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+CHN,China,2005,52,Upper middle income,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CHN,China,2006,10,Upper middle income,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+EGY,Egypt,2006,12,Lower middle income,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+EGY,Egypt,2007,7,Lower middle income,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+IDN,Indonesia,2007,21,Upper middle income,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CHN,China,2007,22,Upper middle income,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+AGO,Angola,2007,31,Lower middle income,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+EGY,Egypt,2009,7,Lower middle income,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NLD,Netherlands,2009,27,High income,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+IDN,Indonesia,2010,18,Upper middle income,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+COG,Republic of the Congo,2010,44,Lower middle income,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+IDN,Indonesia,2012,32,Upper middle income,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+UGA,Uganda,2012,40,Low income,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+COD,Democratic Republic of the Congo,2012,43,Low income,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+ISR,Israel,2013,23,High income,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+SAU,Saudi Arabia,2013,25,High income,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+SYR,Syria,2013,48,Low income,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+CHN,China,2013,51,Upper middle income,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CHN,China,2014,10,Upper middle income,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NLD,Netherlands,2014,20,High income,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+SLE,Sierra Leone,2014,32,Low income,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+USA,United States,2014,38,High income,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+KOR,South Korea,2015,30,High income,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+PER,Peru,2016,16,Upper middle income,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+SAU,Saudi Arabia,2017,51,High income,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+SAU,Saudi Arabia,2018,40,High income,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+COD,Democratic Republic of the Congo,2019,2,Low income,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+PAK,Pakistan,2019,27,Lower middle income,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+SAU,Saudi Arabia,2022,46,High income,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NPL,Nepal,2023,11,Lower middle income,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+CHN,China,2023,15,Upper middle income,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+KHM,Cambodia,2024,6,Lower middle income,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+UGA,Uganda,2025,5,Low income,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+SYR,Syria,2026,48,Low income,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
